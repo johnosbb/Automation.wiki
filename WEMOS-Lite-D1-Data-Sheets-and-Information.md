@@ -11,7 +11,7 @@ https://wiki.wemos.cc/products:d1:d1_mini_lite
     <td class="tg-yw4l">D4	IO	</td>
     <td class="tg-yw4l">10k Pull-up, BUILTIN_LED</td>
     <td class="tg-yw4l">GPIO2</td>
-    <td class="tg-yw4l">/mode/2 /digital/2/0/o</td>
+    <td class="tg-yw4l">{{ArduinoIPAddress}}/digital/2/1</td>
 
   </tr>
 

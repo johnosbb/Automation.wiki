@@ -1,6 +1,6 @@
-Arduino Setup
+# Arduino Setup
 
-## # Installing Libraries
+##  Installing Libraries
 https://www.arduino.cc/en/Guide/Libraries
 
 ## Rest API for Arduino

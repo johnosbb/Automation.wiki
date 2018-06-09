@@ -1,13 +1,13 @@
-Installing Libraries
+# Installing Libraries
 https://www.arduino.cc/en/Guide/Libraries
 
-Rest API for Arduino
+# Rest API for Arduino
 https://github.com/marcoschwartz/aREST
 
-Simple REST example
+# Simple REST example
 http://local/led?params=1
 
-Adding support for the WEMOS Lite D1
+# **Adding support for the WEMOS Lite D1**
 1) Go to File->Preferences
 
 2) In the window that opens up find the text box labelled 'Additional Boards Manager URLs:' and paste the following line into it:

@@ -14,6 +14,15 @@ https://wiki.wemos.cc/products:d1:d1_mini_lite
     <td class="tg-yw4l">{{ArduinoIPAddress}}/digital/2/1</td>
 
   </tr>
+  <tr>
+    <td class="tg-yw4l">D0	IO	</td>
+    <td class="tg-yw4l">No pull-up resistor, but pull-down instead,Should be connected to RST to wake up</td>
+    <td class="tg-yw4l">GPIO16</td>
+    <td class="tg-yw4l">{{ArduinoIPAddress}}/digital/16/1</td>
+
+  </tr>
+ 
+
 
 </table>
 ***/

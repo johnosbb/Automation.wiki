@@ -5,8 +5,8 @@
 [https://www.arduino.cc/en/Guide/Libraries](https://www.arduino.cc/en/Guide/Libraries)
 
 ## Rest API for Arduino
-#[https://github.com/marcoschwartz/aREST](https://github.com/marcoschwartz/aREST)
-#[https://arest.io/get-started](https://arest.io/get-started) 
+##[https://github.com/marcoschwartz/aREST](https://github.com/marcoschwartz/aREST)
+##[https://arest.io/get-started](https://arest.io/get-started) 
 
 ## Simple REST example
 http://local/led?params=1

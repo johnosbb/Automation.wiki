@@ -8,7 +8,8 @@
 [https://github.com/marcoschwartz/aREST](https://github.com/marcoschwartz/aREST)
 ### Getting started
 [https://arest.io/get-started](https://arest.io/get-started) 
-
+###TCP Client
+[https://diyprojects.io/esp8266-web-client-tcp-ip-communication-examples-esp8266wifi-esp866httpclient/#.WzqDd9JKhhF](https://diyprojects.io/esp8266-web-client-tcp-ip-communication-examples-esp8266wifi-esp866httpclient/#.WzqDd9JKhhF)
 ## Simple REST example
 http://local/led?params=1
 

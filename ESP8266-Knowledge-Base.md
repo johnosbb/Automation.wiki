@@ -2,5 +2,7 @@
 
 ## ESP8266 Wifi Modes
 [https://42bots.com/tutorials/esp8266-wifi-tutorial-arduino-ide/](https://42bots.com/tutorials/esp8266-wifi-tutorial-arduino-ide/)
+## ESP8266 As access point
+[https://arduino.stackexchange.com/questions/18176/peer-to-peer-communication](https://arduino.stackexchange.com/questions/18176/peer-to-peer-communication)
 ## Hardware Guide
 [https://tttapa.github.io/ESP8266/Chap04%20-%20Microcontroller.html](https://tttapa.github.io/ESP8266/Chap04%20-%20Microcontroller.html)

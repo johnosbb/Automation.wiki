@@ -19,3 +19,5 @@
         0:
         1: ram
         3: flash
+
+See [Here](https://www.esp8266.com/viewtopic.php?p=2096#p2112) for more details

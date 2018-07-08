@@ -1,1 +1,2 @@
-Welcome to the arduino_automation wiki!
+# Arduino Exception Decoder
+[Arduino Exception Decoder](https://github.com/janLo/EspArduinoExceptionDecoder)

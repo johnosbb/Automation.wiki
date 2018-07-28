@@ -25,4 +25,6 @@ https://wiki.wemos.cc/products:d1:d1_mini_lite
 
 
 </table>
-***/
+
+Programming the Wemos with a FTDI Programmer (see [here](http://modtronix.com/pgm-ftdi-basic.html))
+

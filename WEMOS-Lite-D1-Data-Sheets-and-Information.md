@@ -33,3 +33,4 @@ Programming the Wemos with a FTDI Programmer (see [here](http://modtronix.com/pg
 * 4 ----> TXO
 * 5 ----> RXI
 * 6 ----> DTR 
+A driver is available [here](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/all).

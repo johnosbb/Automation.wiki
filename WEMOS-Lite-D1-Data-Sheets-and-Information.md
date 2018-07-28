@@ -37,3 +37,13 @@ Programming the Wemos with a FTDI Programmer (see [here](http://modtronix.com/pg
 ***
 
 A driver is available [here](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/all).
+
+***
+
+## Programming Mode
+* Power the module (3.3 Volts)
+* Connect the RESET pin to the GND
+* Connect the GPIO-0 pin to the GND
+* Disconnect the Reset pin from the GND
+* Disconnect the GPIO-0 pin from the GND
+* Upload your sketch

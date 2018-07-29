@@ -18,6 +18,7 @@ https://wiki.wemos.cc/products:d1:d1_mini_lite
 * 3V3	3.3V	3.3V
 * RST	Reset	RST
 
+* [Pinouts](http://forum.hobbycomponents.com/viewtopic.php?f=111&t=2191&hilit=HCWEMO0012)
 
 /***
 <table class="tg">

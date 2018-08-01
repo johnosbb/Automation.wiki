@@ -26,4 +26,4 @@ See [Here](https://www.esp8266.com/viewtopic.php?p=2096#p2112) for more details
 
 [Information on the Watchdog itself](https://techtutorialsx.com/2017/01/21/esp8266-watchdog-functions/)
 
-
+Additional Information on the Watchdog [Here](https://github.com/esp8266/Arduino/issues/1017)

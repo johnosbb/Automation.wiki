@@ -1,5 +1,5 @@
 # Arches
 
 ## Wiring from second arch:
-+ Brown Pos  Green
-- Blue  Neg  white/blue
++ Brown/Green Pos
+- Blue/white/blue  Neg  

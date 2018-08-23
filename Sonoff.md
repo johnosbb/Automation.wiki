@@ -1,1 +1,2 @@
-[Sonoff Boilerplate](https://github.com/tzapu/SonoffBoilerplate)
+* [Sonoff Boilerplate](https://github.com/tzapu/SonoffBoilerplate)
+* [Flashing an Image](https://randomnerdtutorials.com/how-to-flash-a-custom-firmware-to-sonoff/)

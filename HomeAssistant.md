@@ -12,5 +12,6 @@ Controlling SonOff devices from HomeAssistant
 * Installing Samba in Hasbian
 * sudo hassbian-config install samba
 
-
+-----------------------------------------
+Node Red ([Install Guide](http://bitluni.net/how-to-node-red/))
 

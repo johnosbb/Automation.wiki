@@ -14,4 +14,5 @@ Controlling SonOff devices from HomeAssistant
 
 -----------------------------------------
 Node Red ([Install Guide](http://bitluni.net/how-to-node-red/))
-
+*  node-red-start
+*  Then point your browser to localhost:1880 

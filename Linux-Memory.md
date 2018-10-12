@@ -1,0 +1,1 @@
+[Checking Linux Memory](https://www.linuxquestions.org/questions/linux-embedded-and-single-board-computer-78/how-to-check-the-memory-usage-in-an-embedded-linux-system-654595/)

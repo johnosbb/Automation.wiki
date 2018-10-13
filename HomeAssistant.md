@@ -2,6 +2,10 @@ Controlling SonOff devices from HomeAssistant
 
 [SonOff HomeAssistant Control](https://github.com/misperry/SonOff_HASS_MQTT)
 
+Controlling Home Assistant
+* sudo systemctl stop home-assistant@homeassistant.service
+* sudo systemctl start home-assistant@homeassistant.service
+* sudo systemctl restart home-assistant@homeassistant.service
 
 Installing components in Hassbian (not HASIO)
 * sudo apt update && sudo apt upgrade

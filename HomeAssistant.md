@@ -20,7 +20,14 @@ Node Red ([Install Guide](http://bitluni.net/how-to-node-red/))
 *  node-red-start
 *  Then point your browser to localhost:1880 
 *  To start nodered as a service use: sudo systemctl enable nodered.service
-
+-------------------------------------------------
+Integrating with HomeAssistant
+* Open nodered in a browser
+* Got to the menu selector on the top right
+* select mange pallette
+* select the install tab
+* select and install the 'node-red-contrib-home-assistant' package
+* Restart nodered service with - sudo systemctl restart nodered.service
 -------------------------------------------------
 Setting up DuckDNS
 * mkdir duckdns

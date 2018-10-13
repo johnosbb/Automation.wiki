@@ -45,4 +45,6 @@ Setting up DuckDNS
 * cat duck.log, confirm* it says 'OK'
 * sudo service cron start
 
-
+-----------------------------------------------------
+Managing Systems Services
+* systemctl list-units

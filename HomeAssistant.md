@@ -13,6 +13,8 @@ Installing components in Hassbian (not HASIO)
 ---------------------------------------
 * Installing mosquitto in Hassbian
 * sudo hassbian-config install mosquitto
+* Adding a user: sudo mosquitto_passwd -c /etc/mosquitto/pwfile yourusername
+
 
 -----------------------------------------------
 * Installing Samba in Hassbian

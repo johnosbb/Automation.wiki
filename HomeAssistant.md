@@ -20,3 +20,18 @@ Node Red ([Install Guide](http://bitluni.net/how-to-node-red/))
 *  node-red-start
 *  Then point your browser to localhost:1880 
 *  To start nodered as a service use: sudo systemctl enable nodered.service
+
+-------------------------------------------------
+Setting up DuckDNS
+* mkdir duckdns
+* cd duckdns
+* vi duck.sh
+* echo url="https://www.duckdns.org/update?domains=YOURDOMAINz&token=YOURTOKEN&ip=" | curl -k -o ~/duckdns/duck.log -K -
+* chmod 700 duck.sh
+* crontab -e
+* */5 * * * * ~/duckdns/duck.sh >/dev/null 2>&1
+* ./duck.sh
+* cat duck.log, confirm* it says 'OK'
+* sudo service cron start
+
+

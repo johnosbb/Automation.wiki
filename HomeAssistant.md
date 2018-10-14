@@ -20,26 +20,26 @@ Installing components in Hassbian (not HASIO)
 * sudo systemctl status mosquitto.service
 
 Controlling under systemd
-You need to add the following to create file called /lib/systemd/system/mosquitto.service
-Add this content to it:
-[Unit]
-Description=Mosquitto MQTT Broker daemon
-ConditionPathExists=/etc/mosquitto/mosquitto.conf
-After=network.target
-Requires=network.target
+* You need to add the following to create file called /lib/systemd/system/mosquitto.service
+* Add this content to it:
+`[Unit]`
+`Description=Mosquitto MQTT Broker daemon`
+`ConditionPathExists=/etc/mosquitto/mosquitto.conf`
+`After=network.target`
+`Requires=network.target`
 
-[Service]
-Type=forking
-RemainAfterExit=no
-StartLimitInterval=0
-PIDFile=/var/run/mosquitto.pid
-ExecStart=/bin/sh -c "/usr/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf -d"
-ExecReload=/bin/kill -HUP $MAINPID
-Restart=on-failure
-RestartSec=2
+`[Service]`
+`Type=forking`
+`RemainAfterExit=no`
+`StartLimitInterval=0`
+`PIDFile=/var/run/mosquitto.pid`
+`ExecStart=/bin/sh -c "/usr/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf -d"`
+`ExecReload=/bin/kill -HUP $MAINPID`
+`Restart=on-failure`
+`RestartSec=2`
 
-[Install]
-WantedBy=multi-user.target
+`[Install]`
+`WantedBy=multi-user.target`
 
 -----------------------------------------------
 * Installing Samba in Hassbian

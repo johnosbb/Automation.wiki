@@ -14,7 +14,32 @@ Installing components in Hassbian (not HASIO)
 * Installing mosquitto in Hassbian
 * sudo hassbian-config install mosquitto
 * Adding a user: sudo mosquitto_passwd -c /etc/mosquitto/pwfile yourusername
+* sudo systemctl stop mosquitto.service
+* sudo systemctl start mosquitto.service
+* sudo systemctl restart mosquitto.service
+* sudo systemctl status mosquitto.service
 
+Controlling under systemd
+You need to add the following to create file called /lib/systemd/system/mosquitto.service
+Add this content to it:
+[Unit]
+Description=Mosquitto MQTT Broker daemon
+ConditionPathExists=/etc/mosquitto/mosquitto.conf
+After=network.target
+Requires=network.target
+
+[Service]
+Type=forking
+RemainAfterExit=no
+StartLimitInterval=0
+PIDFile=/var/run/mosquitto.pid
+ExecStart=/bin/sh -c "/usr/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf -d"
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
 
 -----------------------------------------------
 * Installing Samba in Hassbian

@@ -1,17 +1,17 @@
-Controlling SonOff devices from HomeAssistant
+# Controlling SonOff devices from HomeAssistant
 
 [SonOff HomeAssistant Control](https://github.com/misperry/SonOff_HASS_MQTT)
 
-Controlling Home Assistant
+# Controlling Home Assistant
 * sudo systemctl stop home-assistant@homeassistant.service
 * sudo systemctl start home-assistant@homeassistant.service
 * sudo systemctl restart home-assistant@homeassistant.service
 
-Installing components in Hassbian (not HASIO)
+# Installing components in Hassbian (not HASIO)
 * sudo apt update && sudo apt upgrade
 * sudo hassbian-config upgrade hassbian-script
 ---------------------------------------
-* Installing mosquitto in Hassbian
+# Installing mosquitto in Hassbian
 * sudo hassbian-config install mosquitto
 * Adding a user: sudo mosquitto_passwd -c /etc/mosquitto/pwfile yourusername
 * sudo systemctl stop mosquitto.service

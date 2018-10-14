@@ -24,8 +24,6 @@ Controlling under systemd
 * You need to add the following to create file called /lib/systemd/system/mosquitto.service
 * Add this content to it:
 
-You need to add the following to create file called /lib/systemd/system/mosquitto.service
-Add this content to it:
 [Unit]
 Description=Mosquitto MQTT Broker daemon
 ConditionPathExists=/etc/mosquitto/mosquitto.conf

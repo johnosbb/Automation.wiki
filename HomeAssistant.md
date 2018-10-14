@@ -24,24 +24,24 @@ Controlling under systemd
 * You need to add the following to create file called /lib/systemd/system/mosquitto.service
 * Add this content to it:
 
-[Unit]
-Description=Mosquitto MQTT Broker daemon
-ConditionPathExists=/etc/mosquitto/mosquitto.conf
-After=network.target
-Requires=network.target
+> > [Unit]
+> > Description=Mosquitto MQTT Broker daemon
+> > ConditionPathExists=/etc/mosquitto/mosquitto.conf
+> > After=network.target
+> > Requires=network.target
 
-[Service]
-Type=forking
-RemainAfterExit=no
-StartLimitInterval=0
-PIDFile=/var/run/mosquitto.pid
-ExecStart=/bin/sh -c "/usr/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf -d"
-ExecReload=/bin/kill -HUP $MAINPID
-Restart=on-failure
-RestartSec=2
+> > [Service]
+> > Type=forking
+> > RemainAfterExit=no
+> > StartLimitInterval=0
+> > PIDFile=/var/run/mosquitto.pid
+> > ExecStart=/bin/sh -c "/usr/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf -d"
+> > ExecReload=/bin/kill -HUP $MAINPID
+> > Restart=on-failure
+> > RestartSec=2
 
-[Install]
-WantedBy=multi-user.target
+> > [Install]
+> > WantedBy=multi-user.target
 
 -----------------------------------------------
 * Installing Samba in Hassbian
@@ -61,7 +61,7 @@ Integrating with HomeAssistant
 * select the install tab
 * select and install the 'node-red-contrib-home-assistant' package
 * Restart nodered service with - sudo systemctl restart nodered.service
-See [Here (HASS & Node-Red - Integrating Them Together)](https://www.youtube.com/watch?v=oBbTwpezHv8&t=425s)
+* See [Here (HASS & Node-Red - Integrating Them Together)](https://www.youtube.com/watch?v=oBbTwpezHv8&t=425s)
 -------------------------------------------------
 Setting up DuckDNS
 * mkdir duckdns

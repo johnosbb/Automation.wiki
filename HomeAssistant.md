@@ -61,6 +61,7 @@ Integrating with HomeAssistant
 * select the install tab
 * select and install the 'node-red-contrib-home-assistant' package
 * Restart nodered service with - sudo systemctl restart nodered.service
+See [Here (HASS & Node-Red - Integrating Them Together)](https://www.youtube.com/watch?v=oBbTwpezHv8&t=425s)
 -------------------------------------------------
 Setting up DuckDNS
 * mkdir duckdns

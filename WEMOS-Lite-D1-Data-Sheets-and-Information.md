@@ -48,11 +48,11 @@ https://wiki.wemos.cc/products:d1:d1_mini_lite
 </table>
 
 Programming the Wemos with a FTDI Programmer (see [here](http://modtronix.com/pgm-ftdi-basic.html))
-* 1 ----> GND
-* 2 ----> CTS
-* 3 ----> 5V/3.3V
-* 4 ----> TXO
-* 5 ----> RXI
+* 1 ----> GND ----->   black ---->
+* 2 ----> CTS ----->   
+* 3 ----> 5V/3.3V ---> red
+* 4 ----> TXO    ----> blue    
+* 5 ----> RXI    ----> white
 * 6 ----> DTR 
 
 ***

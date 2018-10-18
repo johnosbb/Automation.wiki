@@ -42,12 +42,30 @@ Installing a pre-compiled toolchain
 * It locates the (First Stage Boot Loader) FSBL, copies it to ram and then passes control to it. 
 * Second Stage Boot Loader (SSBL) is copied to ram, FSBL then passes control to the second stage boot loader. (By 'Passes Control' we mean previous program ceases to exit, i.e. not a call from the first stage)
 * The second stage Boot Loader (normally uboot) will decompress the kernel and device tree and load into ram and then start the kernel and pass it the boot arguments.
-* The kernel parses the passed parameters, looks for the root file system, mounts that file system and then launches the init system.
+* The kernel parses the passed parameters, looks for the root file system, mounts that file system and then launches the init system (pid 0).
 
 ## Linux kernel parameters 
+See [here](https://www.kernel.org/doc/html/v4.14/admin-guide/kernel-parameters.html) for details
 ### The Linux startup sequence 
 #### The SystemV initialization system 
-* Booting Linux through the network using TFTP and NFS 
+
+## Booting Linux through the network using TFTP and NFS 
+* Set up a TFTP server
+* * sudo apt-get update && sudo apt-get install xinetd tftpd tftp
+* * Create file `/etc/xinetd.d/tftp' with the following contents:
+
+`service tftp`
+`{`
+     `protocol = udp`
+     `port = 69`
+     `socket_type = dgram`
+     `wait = yes`
+     `user = nobody`
+     `server = /usr/sbin/in.tftpd`
+     `server_args = /tftpboot`
+     `disable = no`
+`}`
+ 
 
 Creating the embedded Linux kernel 1 hour 
 Downloading stable source code 

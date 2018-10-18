@@ -123,6 +123,32 @@ normally tries to keep some free pages around in order to fulfill atomic allocat
 When GFP_ATOMIC is used, kmalloc can use even the last free page. If that last
 page does not exist, however, the allocation fails.
 
+The allocation flags listed above can be augmented by an ORing with additional flags, which change how the allocation is carried out, for example __GFP_DMA,__GFP_REPEAT,__GFP_NOFAIL,__GFP_NORETRY
+
+The kernel manages the system’s physical memory, which is available only in pagesized
+chunks. As a result, kmalloc looks rather different from a typical user-space
+malloc implementation. A simple, heap-oriented allocation technique would quickly
+run into trouble; it would have a hard time working around the page boundaries.
+Thus, the kernel uses a special page-oriented allocation technique to get the best use
+from the system’s RAM.
+
+Linux handles memory allocation by creating a set of pools of memory objects of
+fixed sizes. Allocation requests are handled by going to a pool that holds sufficiently
+large objects and handing an entire memory chunk back to the requester. The memory
+management scheme is quite complex, and the details of it are not normally all
+that interesting to device driver writers.
+
+The one thing driver developers should keep in mind, though, is that the kernel can
+allocate only certain predefined, fixed-size byte arrays. If you ask for an arbitrary
+amount of memory, you’re likely to get slightly more than you asked for, up to twice
+as much. Also, programmers should remember that the smallest allocation that
+kmalloc can handle is as big as 32 or 64 bytes, depending on the page size used by
+the system’s architecture.
+
+There is an upper limit to the size of memory chunks that can be allocated by kmalloc.
+That limit varies depending on architecture and kernel configuration options. If
+your code is to be completely portable, it cannot count on being able to allocate anything
+larger than 128 KB. If you need more than a few kilobytes, however, there are better ways than kmalloc to obtain memory
 
 * Virtual memory allocation 
 * Huge allocations 

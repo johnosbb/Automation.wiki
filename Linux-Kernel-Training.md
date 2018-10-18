@@ -91,7 +91,7 @@ service tftp
 
 ## Linux kernel programming and debugging
 ### Development in the Linux kernel 
-* Memory allocation 
+#### Memory allocation 
 * * The Buddy allocation system is an algorithm in which a larger memory block is divided into small parts to satisfy the request. This algorithm is used to give best fit. The two smaller parts of block are of equal size and called as buddies. In the same manner one of the two buddies will further divide into smaller parts until the request is fulfilled. Benefit of this technique is that the two buddies can combine to form the block of larger size according to the memory request.
 * * * coalescing is defined as how quickly adjacent buddies can be combined to form larger segments this is known as coalescing. For example, when the kernel releases the C1 unit it was allocated, the system can coalesce C1 and C2 into a 64kb segment. This segment B1 can in turn be coalesced with its buddy B2 to form a 128kb segment. Ultimately we can end up with the original 256kb segment.
 * * Slab Allocation is a second strategy for allocating kernel memory is known as slab allocation. It eliminates fragmentation caused by allocations and deallocations. This method is used to retain allocated memory that contains a data object of a certain type for reuse upon subsequent allocations of objects of the same type. In slab allocation memory chunks suitable to fit data objects of certain type or size are preallocated. Cache does not free the space immediately after use although it keeps track of data which are required frequently so that whenever request is made the data will be reached very fast. Two terms required are associated with this method:
@@ -99,6 +99,31 @@ service tftp
 * * * Cache – Cache represents a small amount of very fast memory. A cache consists of one or more slabs. There is a single cache for each unique kernel data structure.
 * Free page management 
 * Normal memory allocation 
+##kmalloc
+The first argument to kmalloc is the size of the block to be allocated. The second
+argument, the allocation flags, is much more interesting, because it controls the
+behavior of kmalloc in a number of ways.
+
+The most commonly used flag, GFP_KERNEL, means that the allocation (internally performed
+by calling, eventually, __get_free_pages, which is the source of the GFP_ prefix)
+is performed on behalf of a process running in kernel space. In other words, this
+means that the calling function is executing a system call on behalf of a process.
+Using GFP_KERNEL means that kmalloc can put the current process to sleep waiting for
+a page when called in low-memory situations. A function that allocates memory
+using GFP_KERNEL must, therefore, be reentrant and cannot be running in atomic context.
+While the current process sleeps, the kernel takes proper action to locate some
+free memory, either by flushing buffers to disk or by swapping out memory from a
+user process.
+
+GFP_KERNEL isn’t always the right allocation flag to use; sometimes kmalloc is called
+from outside a process’s context. This type of call can happen, for instance, in interrupt
+handlers, tasklets, and kernel timers. In this case, the current process should
+not be put to sleep, and the driver should use a flag of GFP_ATOMIC instead. The kernel
+normally tries to keep some free pages around in order to fulfill atomic allocation.
+When GFP_ATOMIC is used, kmalloc can use even the last free page. If that last
+page does not exist, however, the allocation fails.
+
+
 * Virtual memory allocation 
 * Huge allocations 
 

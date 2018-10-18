@@ -74,7 +74,22 @@ service tftp
 * $ sudo chown -R nobody /tftpboot/
 * Restart the `xinetd' service:
 * $ sudo service xinetd restart
+* In uboot
+* * set serverip <host_pc_ip_address>
+* * saveenv
+* * Next modify U-Boot's boot command to boot via TFTP:
+* * set origbootcmd "$bootcmd"
+* * set bootcmd "dhcp: tftp ${kernel_addr} ${serverip}:Image; tftp ${fdt_addr} ${serverip}:yourdevicetree.dtb; booti ${kernel_addr} - ${fdt_addr}"
+* * saveenv
 
+## Booting from NFS
+* Beaglebone example
+* setenv ipaddr 192.168.0.250
+* setenv serverip 192.168.0.251
+* tftpboot 0x80F80000 am335x-boneblack.dtb
+* tftpboot 0x80007FC0 uImage-BBB
+* setenv bootargs console=ttyO0,115200n8 root=/dev/nfs rw nfsroot=192.168.0.251:/home/cpeacock/export/rootfs ip=192.168.0.250:::::eth0
+* bootm 0x80007FC0 - 0x80F80000
 
 Creating the embedded Linux kernel 1 hour 
 Downloading stable source code 

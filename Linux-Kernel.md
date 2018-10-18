@@ -1,23 +1,182 @@
-High-Level Statistics
-MemTotal: Total usable ram (i.e. physical ram minus a few reserved bits and the kernel binary code)
-MemFree: Is sum of LowFree+HighFree (overall stat)
-MemShared: 0; is here for compat reasons but always zero.
-Buffers: Memory in buffer cache. mostly useless as metric nowadays
-Cached: Memory in the pagecache (diskcache) minus SwapCache
-SwapCache: Memory that once was swapped out, is swapped back in but still also is in the swapfile (if memory is needed it doesn't need to be swapped out AGAIN because it is already in the swapfile. This saves I/O)
-Detailed Level Statistics
-VM Statistics
+# High-Level Statistics
+* MemTotal: Total usable ram (i.e. physical ram minus a few reserved bits and the kernel binary code)
+* MemFree: Is sum of LowFree+HighFree (overall stat)
+* MemShared: 0; is here for compat reasons but always zero.
+* Buffers: Memory in buffer cache. mostly useless as metric nowadays
+* Cached: Memory in the pagecache (diskcache) minus SwapCache
+* SwapCache: Memory that once was swapped out, is swapped back in but still also is in the swapfile (if memory is needed it doesn't need to be swapped out AGAIN because it is already in the swapfile. This saves I/O)
+
+# Detailed Level Statistics
+## VM Statistics
 
 VM splits the cache pages into "active" and "inactive" memory. The idea is that if you need memory and some cache needs to be sacrificed for that, you take it from inactive since that's expected to be not used. The vm checks what is used on a regular basis and moves stuff around.
+
 When you use memory, the CPU sets a bit in the pagetable and the VM checks that bit occasionally, and based on that, it can move pages back to active. And within active there's an order of "longest ago not used" (roughly, it's a little more complex in reality). The longest-ago used ones can get moved to inactive. Inactive is split into two in the kernel. Some have it three.
-Active: Memory that has been used more recently and usually not reclaimed unless absolutely necessary.
+
+* Active: Memory that has been used more recently and usually not reclaimed unless absolutely necessary.
 Inact_dirty: Dirty means "might need writing to disk or swap." Takes more work to free. Examples might be files that have not been written to yet. They aren't written to memory too soon in order to keep the I/O down. For instance, if you're writing logs, it might be better to wait until you have a complete log ready before sending it to disk.
-Inact_clean: Assumed to be easily freeable. The kernel will try to keep some clean stuff around always to have a bit of breathing room.
-Inact_target: Just a goal metric the kernel uses for making sure there are enough inactive pages around. When exceeded, the kernel will not do work to move pages from active to inactive. A page can also get inactive in a few other ways, e.g. if you do a long sequential I/O, the kernel assumes you're not going to use that memory and makes it inactive preventively. So you can get more inactive pages than the target because the kernel marks some cache as "more likely to be never used" and lets it cheat in the "last used" order.
+* Inact_clean: Assumed to be easily freeable. The kernel will try to keep some clean stuff around always to have a bit of breathing room.
+* Inact_target: Just a goal metric the kernel uses for making sure there are enough inactive pages around. When exceeded, the kernel will not do work to move pages from active to inactive. A page can also get inactive in a few other ways, e.g. if you do a long sequential I/O, the kernel assumes you're not going to use that memory and makes it inactive preventively. So you can get more inactive pages than the target because the kernel marks some cache as "more likely to be never used" and lets it cheat in the "last used" order.
 Memory Statistics
-HighTotal: is the total amount of memory in the high region. Highmem is all memory above (approx) 860MB of physical RAM. Kernel uses indirect tricks to access the high memory region. Data cache can go in this memory region.
-LowTotal: The total amount of non-highmem memory.
-LowFree: The amount of free memory of the low memory region. This is the memory the kernel can address directly. All kernel datastructures need to go into low memory.
-SwapTotal: Total amount of physical swap memory.
-SwapFree: Total amount of swap memory free.
-Committed_AS: An estimate of how much RAM you would need to make a 99.99% guarantee that there never is OOM (out of memory) for this workload. Normally the kernel will overcommit memory. That means, say you do a 1GB malloc, nothing happens, really. Only when you start USING that malloc memory you will get real memory on demand, and just as much as you use. So you sort of take a mortgage and hope the bank doesn't go bust. Other cases might include when you mmap a file that's shared only when you write to it and you get a private copy of that data. While it normally is shared between processes. The Committed_AS is a guesstimate of how much RAM/swap you would need worst-case.
+* HighTotal: is the total amount of memory in the high region. Highmem is all memory above (approx) 860MB of physical RAM. Kernel uses indirect tricks to access the high memory region. Data cache can go in this memory region.
+* LowTotal: The total amount of non-highmem memory.
+* LowFree: The amount of free memory of the low memory region. This is the memory the kernel can address directly. All 
+
+* kernel datastructures need to go into low memory.
+* SwapTotal: Total amount of physical swap memory.
+* SwapFree: Total amount of swap memory free.
+* Committed_AS: An estimate of how much RAM you would need to make a 99.99% guarantee that there never is OOM (out of memory) for this workload. Normally the kernel will overcommit memory. That means, say you do a 1GB malloc, nothing happens, really. Only when you start USING that malloc memory you will get real memory on demand, and just as much as you use. So you sort of take a mortgage and hope the bank doesn't go bust. Other cases might include when you mmap a file that's shared only when you write to it and you get a private copy of that data. While it normally is shared between processes. The Committed_AS is a guesstimate of how much RAM/swap you would need worst-case.
+
+
+# Linux Training
+## Cross development toolchains
+Pre-compiled toolchains 
+Toolchain generation tools 
+* Crosstool-ng :Crosstool-NG is a versatile (cross) toolchain generator. It supports many architectures and components and has a simple yet powerful menuconfig-style interface. crosstool-NG is really targeted at building toolchains, and only toolchains. It is then up to you to use it the way you want.
+* Buildroot 
+Installing a pre-compiled toolchain 
+
+## The Linux Boot 
+* Booting Linux using u-boot 
+
+
+## Linux kernel parameters 
+The Linux startup sequence 
+The SystemV initialization system 
+Exercise: Boot Linux through the network using TFTP and NFS 
+Creating the embedded Linux kernel 1 hour 
+Downloading stable source code 
+o Getting a tarball 
+o Using GIT 
+Configuring the kernel 
+Compiling the kernel and its modules 
+o Modules delivered in-tree 
+o Out-of-tree modules 
+Installing the kernel and the modules 
+Exercise: Configuring and compiling a target kernel for the target board 
+
+Linux kernel programming and debugging 3 hours 
+Development in the Linux kernel 
+Memory allocation 
+o Free page management 
+o Normal memory allocation 
+o Virtual memory allocation 
+o Huge allocations 
+Linked lists 
+Debug tools 
+Exercise: Writing the "hello world" kernel module 
+Exercise: Adding a driver to kernel sources and configuration menu 
+Exercise: Using module parameters 
+Exercise: Writing interdependent modules using memory allocations, reference counting and linked lists 
+
+
+Second Day 
+Kernel multi-tasking 2.5 hours 
+Task handling 
+Concurrent programming 
+Kernel threads 
+High Resolution Timers 
+Exercise: Fixing race conditions in the previous lab with mutexes 
+
+Linux Kernel Tracing and Profiling 2.5 hours 
+The Kernel tracing infrastructure 
+o Tracepoints 
+o The ftrace function tracer 
+o Kprobes 
+o Event tracers 
+Debugging the kernel using traces 
+Exercise: Analyze kernel behavior using static and dynamic traces 
+Performance monitoring in the Linux kernel 
+o Perfcounters 
+o Perf events 
+Exercise: Use perf to analyse kernel and program performances 
+
+Introduction to Linux drivers 2 hours 
+Accessing the device driver from user space 
+Driver registration 
+Exercise: Step by step implementation of a character driver: •driver registration (major/minor reservation) and device special file creation (/dev) 
+
+Third Day 
+Driver installation and device access 2 hours 
+Kernel structures used by drivers 
+Opening and closing devices 
+Exercise: Step by step implementation of a character driver: •Implementing open and release 
+Driver I/O functions 2.5 hours 
+Data transfers 
+Controlling the device 
+Mapping device memory 
+Exercise: Step by step implementation of a character driver: 
+•Implementing read and write •Implementing ioctl •Implementing mmap 
+Synchronous and asynchronous requests 2.5 hours                  
+
+Task synchronization 
+o Sleeping in the kernel 
+o Wait Queues 
+Synchronous request 
+Asynchronous requests 
+Exercise: implementation of a pipe-like driver: •implementing waiting and waking •adding non-blocking, asynchronous and multiplexed operations (O_NONBLOCK, SIGIO, poll/select) 
+
+Fourth Day 
+Input/Output and interrupts 2 hours 
+Memory-mapped registers 
+Interrupts 
+Gpios 
+Exercise: Polling gpio driver with raw register access 
+Exercise: Interrupt-based gpio driver with raw register access 
+Exercise: gpio driver using the gpiolib 
+Busses 2.5 hours 
+The Platform bus 
+o Device declaration using the device tree 
+o Driver registration 
+The PCI bus 
+o I/O Ports and I/O Memory 
+o PCI configuration space 
+o Driver registration 
+o Initializing a PCI device (enabling the device, accessing the resources) 
+Exercise: implementing a platform driver 
+Linux Driver Model 2.5 hours 
+Linux Driver Model Architecture 
+o Overview 
+o Classes 
+o Busses 
+Hot plug management 
+o Plugging devices 
+o Removing devices 
+Writing udev rules 
+Exercise: Writing a custom class driver 
+Exercise: Writing a misc driver 
+
+Fifth Day 
+DMA 2 hours 
+Direct Memory Access 
+o DMA scenarios 
+o Buffer access 
+DMA programming 
+o Bus master DMA 
+o Slave DMA 
+Memory barriers 
+USB Drivers 4 hours 
+The USB bus 
+o USB devices 
+o USB descriptors 
+o USB endpoints 
+o USB requests 
+User view of the USB bus and devices 
+USB device drivers 
+o Hotplug 
+o Communicating with devices through URBs 
+Exercice: Writing a basic usb device driver using URBs 
+Exercice: Writing an usb device driver using synchronous request management 
+Embedded file systems 1 hour 
+Storage interfaces 
+o Block devices 
+o MTD 
+Flash memories and Linux MTDs 
+o NOR flashes 
+o NAND flashes 
+o ONENAND flashes 
+The various flash file system formats 
+o JFFS2, YAFFS2, UBIFS 
+Flashing the file system 
+Exercise: Building JFFS2, YAFFS2 or UBIFS file systems
+

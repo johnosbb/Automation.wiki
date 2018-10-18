@@ -91,6 +91,12 @@ service tftp
 * setenv bootargs console=ttyO0,115200n8 root=/dev/nfs rw nfsroot=192.168.0.251:/home/cpeacock/export/rootfs ip=192.168.0.250:::::eth0
 * bootm 0x80007FC0 - 0x80F80000
 
+
+### Other examples
+* bootargs = "earlycon console=ttyPS0,115200 init_call_debug ignore_loglevel debug debug_locks_verbose=1 root=/dev/nfs nfsroot=192.168.10.xxx:/home/xxxxxx/NFS_MOUNT_POINT,tcp ip=192.168.10.xx rw vt.global_cursor_default=0 modprobe.blacklist=bad_driver sched_debug mminit_loglevel=4 loglevel=8 clk_ignore_unused";
+        stdout-path = "serial0:115200n8";
+
+
 Creating the embedded Linux kernel 1 hour 
 Downloading stable source code 
 o Getting a tarball 

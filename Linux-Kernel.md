@@ -97,24 +97,35 @@ service tftp
         stdout-path = "serial0:115200n8";
 
 
-Creating the embedded Linux kernel 1 hour 
-Downloading stable source code 
-o Getting a tarball 
-o Using GIT 
-Configuring the kernel 
-Compiling the kernel and its modules 
-o Modules delivered in-tree 
-o Out-of-tree modules 
-Installing the kernel and the modules 
-Exercise: Configuring and compiling a target kernel for the target board 
+## Creating the embedded Linux kernel
+* Downloading stable source code 
+* Getting a tarball 
+* Using GIT 
+* Configuring the kernel 
+* Compiling the kernel and its modules 
+* Modules delivered in-tree 
+* Out-of-tree modules 
 
-Linux kernel programming and debugging 3 hours 
-Development in the Linux kernel 
-Memory allocation 
-o Free page management 
-o Normal memory allocation 
-o Virtual memory allocation 
-o Huge allocations 
+## Installing the kernel and the modules 
+* Configuring and compiling a target kernel for a target board, raspberry Pi example 
+* * cp arch/arm/configs/bcmrpi_cutdown_defconfig .config
+* * Then configure the kernel build
+* * make ARCH=arm CROSS_COMPILE=/usr/bin/arm-linux-gnueabi- oldconfig
+* * Optional: Customise the build using menuconfig
+* * make ARCH=arm CROSS_COMPILE=/usr/bin/arm-linux-gnueabi- menuconfig
+* * Then run the compilation
+* * make ARCH=arm CROSS_COMPILE=/usr/bin/arm-linux-gnueabi- -k
+* Questions: How are modules named
+
+
+## Linux kernel programming and debugging
+### Development in the Linux kernel 
+* Memory allocation 
+* Free page management 
+* Normal memory allocation 
+* Virtual memory allocation 
+* Huge allocations 
+
 Linked lists 
 Debug tools 
 Exercise: Writing the "hello world" kernel module 

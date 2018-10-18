@@ -54,17 +54,19 @@ See [here](https://www.kernel.org/doc/html/v4.14/admin-guide/kernel-parameters.h
 * * sudo apt-get update && sudo apt-get install xinetd tftpd tftp
 * * Create file `/etc/xinetd.d/tftp' with the following contents:
 
-`service tftp`
-`{`
-     `protocol = udp`
-     `port = 69`
-     `socket_type = dgram`
-     `wait = yes`
-     `user = nobody`
-     `server = /usr/sbin/in.tftpd`
-     `server_args = /tftpboot`
-     `disable = no`
-`}`
+Create file `/etc/xinetd.d/tftp' with the following contents:
+
+service tftp  
+{  
+     protocol = udp  
+     port = 69  
+     socket_type = dgram  
+     wait = yes  
+     user = nobody  
+     server = /usr/sbin/in.tftpd  
+     server_args = /tftpboot  
+     disable = no  
+}  
  
 
 Creating the embedded Linux kernel 1 hour 

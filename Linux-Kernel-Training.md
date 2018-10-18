@@ -91,15 +91,24 @@ service tftp
 
 ## Linux kernel programming and debugging
 ### Development in the Linux kernel 
-### Memory allocation 
+#### Memory allocation 
 * * The Buddy allocation system is an algorithm in which a larger memory block is divided into small parts to satisfy the request. This algorithm is used to give best fit. The two smaller parts of block are of equal size and called as buddies. In the same manner one of the two buddies will further divide into smaller parts until the request is fulfilled. Benefit of this technique is that the two buddies can combine to form the block of larger size according to the memory request.
 * * * coalescing is defined as how quickly adjacent buddies can be combined to form larger segments this is known as coalescing. For example, when the kernel releases the C1 unit it was allocated, the system can coalesce C1 and C2 into a 64kb segment. This segment B1 can in turn be coalesced with its buddy B2 to form a 128kb segment. Ultimately we can end up with the original 256kb segment.
 * * Slab Allocation is a second strategy for allocating kernel memory is known as slab allocation. It eliminates fragmentation caused by allocations and deallocations. This method is used to retain allocated memory that contains a data object of a certain type for reuse upon subsequent allocations of objects of the same type. In slab allocation memory chunks suitable to fit data objects of certain type or size are preallocated. Cache does not free the space immediately after use although it keeps track of data which are required frequently so that whenever request is made the data will be reached very fast. Two terms required are associated with this method:
 * * * Slab – A slab is made up of one or more physically contiguous pages. The slab is the actual container of data associated with objects of the specific kind of the containing cache.
 * * * Cache – Cache represents a small amount of very fast memory. A cache consists of one or more slabs. There is a single cache for each unique kernel data structure.
-* Free page management 
-* Normal memory allocation 
-## kmalloc
+####  Free page management 
+If a module needs to allocate big chunks of memory, it is usually better to use a pageoriented
+technique. Requesting whole pages also has  advantages, To allocate pages, the following functions are available:
+* get_zeroed_page(unsigned int flags); Returns a pointer to a new page and fills the page with zeros.
+* __get_free_page(unsigned int flags); Similar to get_zeroed_page, but doesn’t clear the page.
+* __get_free_pages(unsigned int flags, unsigned int order); Allocates and returns a pointer to the first byte of a memory area that is potentially several (physically contiguous) pages long but doesn’t zero the area.
+The flags argument works in the same way as with kmalloc; usually either GFP_KERNEL
+or GFP_ATOMIC is used, perhaps with the addition of the __GFP_DMA flag (for memory
+that can be used for ISA direct-memory-access operations)
+
+### Normal memory allocation 
+#### kmalloc
 The first argument to kmalloc is the size of the block to be allocated. The second
 argument, the allocation flags, is much more interesting, because it controls the
 behavior of kmalloc in a number of ways.

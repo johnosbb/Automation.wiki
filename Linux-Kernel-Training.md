@@ -162,6 +162,11 @@ larger than 128 KB. If you need more than a few kilobytes, however, there are be
 * Virtual memory allocation 
 * Huge allocations 
 
+
+* The kmalloc() function guarantees that the pages are physically contiguous (and virtually contiguous).
+
+* The vmalloc() function works in a similar fashion to kmalloc(), except it allocates memory that is only virtually contiguous and not necessarily physically contiguous.
+
 Linked lists 
 Debug tools 
 Exercise: Writing the "hello world" kernel module 

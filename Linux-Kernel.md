@@ -68,6 +68,13 @@ service tftp
      disable = no  
 }  
  
+* Create directory `/tftpboot/' (this matches the `server-args' above) and set its permissions:
+* $ sudo mkdir /tftpboot/
+* $ sudo chmod -R 777 /tftpboot/
+* $ sudo chown -R nobody /tftpboot/
+* Restart the `xinetd' service:
+* $ sudo service xinetd restart
+
 
 Creating the embedded Linux kernel 1 hour 
 Downloading stable source code 

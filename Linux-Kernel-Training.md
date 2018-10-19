@@ -161,12 +161,12 @@ That limit varies depending on architecture and kernel configuration options. If
 your code is to be completely portable, it cannot count on being able to allocate anything
 larger than 128 KB. If you need more than a few kilobytes, however, there are better ways than kmalloc to obtain memory
 
-* Virtual memory allocation 
-* * The kmalloc() function guarantees that the pages are physically contiguous (and virtually contiguous).
-* * The vmalloc() function works in a similar fashion to kmalloc(), except it allocates memory that is only virtually contiguous and not necessarily physically contiguous.
-* Huge allocations 
-* * Most current CPU architectures support bigger pages (so the CPU/OS have less entries to look-up), those are named Huge pages (on Linux). This support is built on top of multiple page size support that is provided by most modern architectures.  For example, x86 CPUs normally support 4K and 2M (1G if architecturally supported) page sizes, ia64 architecture supports multiple page sizes 4K, 8K, 64K, 256K, 1M, 4M, 16M, 256M and ppc64 supports 4K and 16M.
-
+#### Virtual memory allocation 
+*  The kmalloc() function guarantees that the pages are physically contiguous (and virtually contiguous).
+*  The vmalloc() function works in a similar fashion to kmalloc(), except it allocates memory that is only virtually contiguous and not necessarily physically contiguous.
+####Huge allocations 
+*  Most current CPU architectures support bigger pages (so the CPU/OS have less entries to look-up), those are named Huge pages (on Linux). This support is built on top of multiple page size support that is provided by most modern architectures.  For example, x86 CPUs normally support 4K and 2M (1G if architecturally supported) page sizes, ia64 architecture supports multiple page sizes 4K, 8K, 64K, 256K, 1M, 4M, 16M, 256M and ppc64 supports 4K and 16M.
+* CMA is intended to provide large, contiguous DMA buffers to drivers without requiring that memory be set aside for that exclusive purpose.
 
 
 Linked lists 

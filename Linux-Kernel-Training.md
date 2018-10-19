@@ -284,10 +284,19 @@ Reference counting tracks the number of references to a given object in order to
 A key reason for the variety of reference-counting techniques is the wide variety of mechanisms used to protect objects from concurrent access. Furthermore, the same object might be protected by different mechanisms at different times, which further increases the required number of styles of reference counting. In the Linux kernel, the main categories of synchronization mechanisms are
 * Locking, including semaphores and mutexes
 * Reference counts
+* * Simple counting, with neither atomic operations nor memory barriers, can be used when the reference counter acquisition and release are both protected by the same lock.
+* *  Simple atomic counting may be used in cases where any CPU acquiring a reference must already hold a reference. This style is used when a single CPU creates an object for its own private use, but must allow other CPU, tasks, timer handlers, or I/O completion handlers that it later spawns to also access this object. Atomic counting is required because locking is not used to protect all reference-count operations, which means that it is possible for two different CPUs to
+concurrently manipulate the reference count. If normal increment and decrement were used, a pair of CPUs might both fetch the reference count concurrently, perhaps both obtaining the value “3”
 * RCU
+Read-Copy-Update (RCU) is a technique for manual memory management that is growing ever more popular in the Linux kernel. Linux Primitives Supporting Reference Counting include:
+* * void atomic dec(atomic t *var); Atomically decrements the referenced variable without necessarily issuing a memory barrier or disabling compiler optimizations.
+* *  int atomic dec and test(atomic t *var); Atomically decrements the reference variable.
+** void atomic set(atomic t *var, int val);
 
-Second Day 
-Kernel multi-tasking 2.5 hours 
+
+
+## Kernel multi-tasking 
+
 Task handling 
 Concurrent programming 
 Kernel threads 

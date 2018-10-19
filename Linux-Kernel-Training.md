@@ -189,6 +189,75 @@ Or you can create a node statically,
    `.list = LIST_HEAD_INIT(aNewPerson.list),`  
 `};`  
 
+Linux kernel provides the following function to add a linked list node,
+
+`void list_add(struct list_head *new, struct list_head *head);`  
+You can pass any list node as head, the new node will be inserted immediately after the head. If you pass the last element as head, this function can be used to implement a stack. Follow the previous example,
+
+`list_add(&aNewPerson->list, &personList.list);`  
+
+There’s another function to add a linked list node,
+
+`void list_add_tail(struct list_head *new, struct list_head *head);`   
+
+Similarly, you can pass any node as head, the new node will be inserted right before the head. If you pass the first node as head, the new node will be inserted before the first node. As the Linux implementation of linked list is circular, it’s equivalent to inserting the new node after the last node. Therefore, this function can be used to implement a queue.
+
+Follow the previous example,
+
+`list_add_tail(&aNewPerson->list, &personList.list);`  
+
+### Delete a Node from the List
+
+Linux kernel provides a function to delete a node from the list,
+
+`void list_del(struct list_head *entry);`  
+
+It will delete the entry node from the list. This function removes the entry node from the linked list by disconnect prev and next pointers from the list, but it doesn’t free any memory space allocated for entry node. Follow the example above,
+
+`list_del(&aNewPerson->list);`  
+
+### Linked List Traversal
+
+The list.h header defines a macro list_for_each(pos, head) for linked-list traversal. Both pos and head are pointers to the list_head. pos is used as a loop cursor, and head is the head node of the linked list. In our example,
+
+`struct list_head *node;`  
+`struct Person *aPerson;`  
+`list_for_each(node, &personList.list) {`  
+    `//access the list node through node`  
+    `aPerson = list_entry(node, struct Person, list);`  
+`}`  
+
+list_entry is a macro of 3 inputs,
+
+`list_entry(ptr, type, member)`  
+
+where ptr is a pointer to list_head, type is the structure that list_head is embedded in, in our case, struct Person, and member is the name of the list_head within the defined structure, list in our case.
+
+An easier way to loop through the linked list is also provided, which combines the loop and list_entry function,
+
+`list_for_each_entry(pos, head, member)`  
+
+In our example,
+
+`struct Person *aPerson;`  
+`list_for_each_entry(aPerson, &personList.list, list) {`  
+    `//access the member from aPerson`  
+`}`  
+
+There’s a third way to loop through the linked list, used to loop through the list while removing node from it.
+
+`list_for_each_entry_safe(pos, n, head, member)`  
+
+where n is another pointer to user-defined structure used as temporary storage. In our example,
+
+`struct Person *aPerson, *tempPerson;`  
+`list_for_each_entry_safe(aPerson, tempPerson, &personList.list, list) {`  
+    `//access the member from aPerson`  
+    `list_del(&aPerson->list);`  
+
+    `kfree(aPerson);`  
+
+`}`  
 
 ## Debug tools
  

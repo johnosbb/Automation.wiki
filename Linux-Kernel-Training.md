@@ -108,6 +108,8 @@ or GFP_ATOMIC is used, perhaps with the addition of the __GFP_DMA flag (for memo
 that can be used for ISA direct-memory-access operations)
 
 ### Normal memory allocation 
+#### Malloc
+A process' memory usually is classified as either static, the size is predetermined at compile time, or dynamic, space is allocated as needed at runtime. The latter, in turn, is divided into heap space, where malloc()'d memory comes from, and stack, where functions' temporary work space is placed. For very large requests, malloc() uses the mmap() system call to find addressable memory space. This process helps reduce the negative effects of memory fragmentation when large blocks of memory are freed but locked by smaller, more recently allocated blocks lying between them and the end of the allocated space.
 #### kmalloc
 The first argument to kmalloc is the size of the block to be allocated. The second
 argument, the allocation flags, is much more interesting, because it controls the
@@ -160,12 +162,12 @@ your code is to be completely portable, it cannot count on being able to allocat
 larger than 128 KB. If you need more than a few kilobytes, however, there are better ways than kmalloc to obtain memory
 
 * Virtual memory allocation 
+* * The kmalloc() function guarantees that the pages are physically contiguous (and virtually contiguous).
+* * The vmalloc() function works in a similar fashion to kmalloc(), except it allocates memory that is only virtually contiguous and not necessarily physically contiguous.
 * Huge allocations 
+* * Most current CPU architectures support bigger pages (so the CPU/OS have less entries to look-up), those are named Huge pages (on Linux). This support is built on top of multiple page size support that is provided by most modern architectures.  For example, x86 CPUs normally support 4K and 2M (1G if architecturally supported) page sizes, ia64 architecture supports multiple page sizes 4K, 8K, 64K, 256K, 1M, 4M, 16M, 256M and ppc64 supports 4K and 16M.
 
 
-* The kmalloc() function guarantees that the pages are physically contiguous (and virtually contiguous).
-
-* The vmalloc() function works in a similar fashion to kmalloc(), except it allocates memory that is only virtually contiguous and not necessarily physically contiguous.
 
 Linked lists 
 Debug tools 

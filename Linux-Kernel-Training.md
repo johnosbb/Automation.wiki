@@ -136,41 +136,62 @@ page does not exist, however, the allocation fails.
 
 The allocation flags listed above can be augmented by an ORing with additional flags, which change how the allocation is carried out, for example __GFP_DMA,__GFP_REPEAT,__GFP_NOFAIL,__GFP_NORETRY
 
-The kernel manages the system’s physical memory, which is available only in pagesized
-chunks. As a result, kmalloc looks rather different from a typical user-space
-malloc implementation. A simple, heap-oriented allocation technique would quickly
-run into trouble; it would have a hard time working around the page boundaries.
-Thus, the kernel uses a special page-oriented allocation technique to get the best use
-from the system’s RAM.
+The kernel manages the system’s physical memory, which is available only in pagesized chunks. As a result, kmalloc looks rather different from a typical user-space malloc implementation. A simple, heap-oriented allocation technique would quickly run into trouble; it would have a hard time working around the page boundaries. Thus, the kernel uses a special page-oriented allocation technique to get the best use from the system’s RAM.
 
-Linux handles memory allocation by creating a set of pools of memory objects of
-fixed sizes. Allocation requests are handled by going to a pool that holds sufficiently
-large objects and handing an entire memory chunk back to the requester. The memory
-management scheme is quite complex, and the details of it are not normally all
-that interesting to device driver writers.
+Linux handles memory allocation by creating a set of pools of memory objects of fixed sizes. Allocation requests are handled by going to a pool that holds sufficiently large objects and handing an entire memory chunk back to the requester. The memory management scheme is quite complex, and the details of it are not normally all that interesting to device driver writers.
 
-The one thing driver developers should keep in mind, though, is that the kernel can
-allocate only certain predefined, fixed-size byte arrays. If you ask for an arbitrary
-amount of memory, you’re likely to get slightly more than you asked for, up to twice
-as much. Also, programmers should remember that the smallest allocation that
-kmalloc can handle is as big as 32 or 64 bytes, depending on the page size used by
-the system’s architecture.
+The one thing driver developers should keep in mind, though, is that the kernel can allocate only certain predefined, fixed-size byte arrays. If you ask for an arbitrary amount of memory, you’re likely to get slightly more than you asked for, up to twice as much. Also, programmers should remember that the smallest allocation that kmalloc can handle is as big as 32 or 64 bytes, depending on the page size used by the system’s architecture.
 
-There is an upper limit to the size of memory chunks that can be allocated by kmalloc.
-That limit varies depending on architecture and kernel configuration options. If
-your code is to be completely portable, it cannot count on being able to allocate anything
-larger than 128 KB. If you need more than a few kilobytes, however, there are better ways than kmalloc to obtain memory
-
+There is an upper limit to the size of memory chunks that can be allocated by kmalloc. That limit varies depending on architecture and kernel configuration options. If your code is to be completely portable, it cannot count on being able to allocate anything larger than 128 KB. If you need more than a few kilobytes, however, there are better ways than kmalloc to obtain memory.
+ 
 #### Virtual memory allocation 
 *  The kmalloc() function guarantees that the pages are physically contiguous (and virtually contiguous).
 *  The vmalloc() function works in a similar fashion to kmalloc(), except it allocates memory that is only virtually contiguous and not necessarily physically contiguous.
-####Huge allocations 
+
+#### Huge allocations 
 *  Most current CPU architectures support bigger pages (so the CPU/OS have less entries to look-up), those are named Huge pages (on Linux). This support is built on top of multiple page size support that is provided by most modern architectures.  For example, x86 CPUs normally support 4K and 2M (1G if architecturally supported) page sizes, ia64 architecture supports multiple page sizes 4K, 8K, 64K, 256K, 1M, 4M, 16M, 256M and ppc64 supports 4K and 16M.
-* CMA is intended to provide large, contiguous DMA buffers to drivers without requiring that memory be set aside for that exclusive purpose.
+* CMA (contiguous memory allocator) is intended to provide large, contiguous DMA buffers to drivers without requiring that memory be set aside for that exclusive purpose.
 
 
-Linked lists 
-Debug tools 
+## Linked lists 
+Suppose we want to implement a linked list of data structure Person. The common implementation is as below,
+`struct Person {`  
+    `char name[30];`  
+    `unsigned int weight;`  
+    `unsigned char gender;`  
+    `struct list_head list; /* kernel's list structure */`  
+`};`  
+
+The list_head structure is defined in list.h,
+
+`struct list_head {`  
+        `struct list_head *next, *prev;`  
+`};`  
+
+`struct Person personList;`  
+`LIST_HEAD_INIT(&personList.list);`  
+
+There’re two ways to create a new node of the data structure Person we defined above. To create a node dynamically,
+
+`struct Person* aNewPersonPointer;`  
+`aNewPersonPointer = kmalloc(sizeof(*aNewPersonPointer), GFP_KERNEL);`  
+`strcpy(aNewPersonPointer->name, "roman10");`  
+`aNewPersonPointer->weight = 130;`  
+`aNewPersonPointer->gender = 1;`  
+`INIT_LIST_HEAD(&aNewPersonPointer->list);`  
+
+Or you can create a node statically,
+
+`struct Person aNewPerson = {`  
+   `.name = strcpy(aNewPerson.name, "roman10"),`  
+   `.weight = 130,`  
+   `.gender = 1,`  
+   `.list = LIST_HEAD_INIT(aNewPerson.list),`  
+`};`  
+
+
+## Debug tools
+ 
 Exercise: Writing the "hello world" kernel module 
 Exercise: Adding a driver to kernel sources and configuration menu 
 Exercise: Using module parameters 

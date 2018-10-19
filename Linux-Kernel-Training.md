@@ -263,7 +263,9 @@ where n is another pointer to user-defined structure used as temporary storage. 
  
 Exercise: Writing the "hello world" kernel module 
 Exercise: Adding a driver to kernel sources and configuration menu 
-Exercise: Using module parameters 
+## Using module parameters 
+There is a macro function, MODULE_PARM_DESC(), that is used to document arguments that the module can take. It takes two parameters: a variable name and a free form string describing that variable
+
 Exercise: Writing interdependent modules using memory allocations, reference counting and linked lists 
 
 

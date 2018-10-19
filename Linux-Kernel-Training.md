@@ -266,8 +266,25 @@ Exercise: Adding a driver to kernel sources and configuration menu
 ## Using module parameters 
 There is a macro function, MODULE_PARM_DESC(), that is used to document arguments that the module can take. It takes two parameters: a variable name and a free form string describing that variable
 
-Exercise: Writing interdependent modules using memory allocations, reference counting and linked lists 
+`module_param(myshort, short, S_IRUSR | S_IWUSR | S_IRGRP | S_IWGRP);`  
+`MODULE_PARM_DESC(myshort, "A short integer");`  
 
+* module_param_array(name, type, num, perm);
+* The first param is the parameter's (in this case the array's) name
+* The second param is the data type of the elements of the array
+* The third argument is a pointer to the variable that will store the number 
+* of elements of the array initialized by the user at module loading time
+* The fourth argument is the permission bits
+* Example: module_param_array(myintArray, int, &arr_argc, 0000);
+* Passing the arguments: insmod hello-5.ko mystring="bebop" mybyte=255 myintArray=-1
+
+
+## Reference Counting
+Reference counting tracks the number of references to a given object in order to prevent that object from being  prematurely freed. Although this is a conceptually simple technique, there are a great many variants adapted to different situations.
+A key reason for the variety of reference-counting techniques is the wide variety of mechanisms used to protect objects from concurrent access. Furthermore, the same object might be protected by different mechanisms at different times, which further increases the required number of styles of reference counting. In the Linux kernel, the main categories of synchronization mechanisms are
+* Locking, including semaphores and mutexes
+* Reference counts
+* RCU
 
 Second Day 
 Kernel multi-tasking 2.5 hours 

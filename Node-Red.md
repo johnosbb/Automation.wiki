@@ -5,16 +5,16 @@
 ## Installation on Hassbian
 ### Node Red (Install Guide)
 
-Run this script to update rasbian or hassbian image: bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)
-node-red-start
-Then point your browser to localhost:1880
-To start nodered as a service use: sudo systemctl enable nodered.service
-Integrating with HomeAssistant
+Run this script to update rasbian or hassbian image: bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)  
+node-red-start  
+Then point your browser to localhost:1880  
+To start nodered as a service use: sudo systemctl enable nodered.service  
+Integrating with HomeAssistant  
 
-Open nodered in a browser
-Got to the menu selector on the top right
-select mange pallette
-select the install tab
-select and install the 'node-red-contrib-home-assistant' package
-Restart nodered service with - sudo systemctl restart nodered.service
-See Here (HASS & Node-Red - Integrating Them Together)
+Open nodered in a browser  
+Got to the menu selector on the top right  
+select mange pallette  
+select the install tab  
+select and install the 'node-red-contrib-home-assistant' package  
+Restart nodered service with - sudo systemctl restart nodered.service  
+See Here (HASS & Node-Red - Integrating Them Together)  

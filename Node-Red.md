@@ -2,6 +2,7 @@
 * [Node Red Tutorials](http://noderedguide.com/node-red-lecture-2-building-your-first-flows-15/)
 * Useful Guide available  [here](http://www.steves-internet-guide.com/node-red-overview/)
 * Lighting Guide [here](https://diyfuturism.com/index.php/2017/12/14/basic-node-red-flows-for-automating-lighting-with-home-assistant/)
+* [List of nodes for Home Automation](https://diyfuturism.com/index.php/2017/11/26/big-list-of-home-automation-nodes-for-node-red/)
 
 ## Installation on Hassbian
 ### Node Red (Install Guide)

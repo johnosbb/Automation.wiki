@@ -19,3 +19,6 @@ select the install tab
 select and install the 'node-red-contrib-home-assistant' package  
 Restart nodered service with - sudo systemctl restart nodered.service  
 See Here (HASS & Node-Red - Integrating Them Together)  
+
+## Dash Board
+Url 192.168.1.xxx:1880/ui 

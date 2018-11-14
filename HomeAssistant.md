@@ -78,3 +78,7 @@ Setting up DuckDNS
 -----------------------------------------------------
 Managing Systems Services
 * systemctl list-units
+
+
+# Adding Audio services to Home Assistant
+* [Using VLC](https://community.home-assistant.io/t/tts-questions/20623/4)

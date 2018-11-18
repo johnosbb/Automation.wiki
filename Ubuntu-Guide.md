@@ -16,3 +16,9 @@ removes orphaned packages, i.e. installed packages that used to be installed as 
 * aptitude remove packagename or aptitude purge packagename (likewise)
 
 will also attempt to remove other packages which were required by packagename on but are not required by any remaining packages. Note that aptitude only remembers dependency information for packages that it has installed.  
+
+# USB Drives
+* Identify the drive with dmesg
+* sudo mkdir /mnt/usb
+* sudo chmod -R 0777 /mnt/usb
+* sudo mount -t vfat /dev/sda1 /mnt/usb

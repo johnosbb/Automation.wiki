@@ -22,3 +22,7 @@ will also attempt to remove other packages which were required by packagename on
 * sudo mkdir /mnt/usb
 * sudo chmod -R 0777 /mnt/usb
 * sudo mount -t vfat /dev/sda1 /mnt/usb
+
+
+# Systemctl
+* systemctl list-unit-files | grep enabled*

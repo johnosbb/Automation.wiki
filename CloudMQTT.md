@@ -1,0 +1,1 @@
+[Setting up CloudMQTT](https://forum.athom.com/discussion/2810/use-cloudmqtt-as-a-broker-for-owntracks-or-mqtt-app)

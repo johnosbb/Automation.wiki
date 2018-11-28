@@ -51,3 +51,7 @@ In video Lan you can use rtsp as follows
 `</html> ng-bind-html="msg.payload">`
     
 `</div>`
+
+
+## Embedding an Image into a Node Red DashBoard
+* https://discourse.nodered.org/t/getting-image-in-dashboard/228/15

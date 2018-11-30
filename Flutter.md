@@ -1,0 +1,1 @@
+* [Flutter Resources](https://github.com/Solido/awesome-flutter)

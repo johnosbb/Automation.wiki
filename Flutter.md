@@ -1,2 +1,3 @@
 * [Flutter Resources](https://github.com/Solido/awesome-flutter)  
 * [Flutter and Firebase messaging](https://medium.com/flutterpub/enabling-firebase-cloud-messaging-push-notifications-with-flutter-39b08f2ed723)
+* [Adding Firebase to Flutter](https://www.youtube.com/watch?v=m9uVcubnVfc)

@@ -85,3 +85,6 @@ Managing Systems Services
 
 ## Guide to Configuring Home Assistant
 * [https://www.youtube.com/watch?v=EsBtyF5tZQ4&t=689s](https://www.youtube.com/watch?v=EsBtyF5tZQ4&t=689s)
+
+Integrating with Owen Tracks
+* [https://www.youtube.com/watch?v=VaWdvVVYU3A&t=307s](https://www.youtube.com/watch?v=VaWdvVVYU3A&t=307s)

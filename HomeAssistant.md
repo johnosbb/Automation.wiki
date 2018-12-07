@@ -82,3 +82,6 @@ Managing Systems Services
 
 # Adding Audio services to Home Assistant
 * [Using VLC](https://community.home-assistant.io/t/tts-questions/20623/4)
+
+## Guide to Configuring Home Assistant
+* [https://github.com/home-assistant/home-assistant](https://github.com/home-assistant/home-assistant)

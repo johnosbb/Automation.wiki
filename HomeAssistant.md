@@ -84,4 +84,4 @@ Managing Systems Services
 * [Using VLC](https://community.home-assistant.io/t/tts-questions/20623/4)
 
 ## Guide to Configuring Home Assistant
-* [https://github.com/home-assistant/home-assistant](https://github.com/home-assistant/home-assistant)
+* [https://www.youtube.com/watch?v=EsBtyF5tZQ4&t=689s](https://www.youtube.com/watch?v=EsBtyF5tZQ4&t=689s)

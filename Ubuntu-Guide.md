@@ -26,5 +26,5 @@ will also attempt to remove other packages which were required by packagename on
 
 # Systemctl
 * systemctl list-unit-files | grep enabled*
-* Location of service definitions /etc/systemd/system
+* Location of service definitions /lib/systemd/system/
 * [A guide to using systemctl](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)

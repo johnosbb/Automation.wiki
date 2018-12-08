@@ -41,7 +41,9 @@ Controlling under systemd
 > > RestartSec=2
 
 > > [Install]
-> > WantedBy=multi-user.target
+> > WantedBy=multi-user.target  
+
+Configuration directory is at  /etc/mosquitto/mosquitto.conf -d  
 
 -----------------------------------------------
 * Installing Samba in Hassbian

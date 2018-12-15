@@ -55,3 +55,6 @@ In video Lan you can use rtsp as follows
 
 ## Embedding an Image into a Node Red DashBoard
 * https://discourse.nodered.org/t/getting-image-in-dashboard/228/15
+
+# Using Template Nodes
+* [Template Nodes](http://noderedguide.com/tutorial-node-red-dashboards-creating-your-own-ui-widget/)

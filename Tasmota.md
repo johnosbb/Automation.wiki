@@ -14,3 +14,13 @@ Decouple Switch<x> from its power output and it will instead send MQTT messages 
 * IPAddress2 192.168.1.254
 * IPAddress3 255.255.255.0
 * IPAddress4 8.8.8.8
+
+## Getting the device status
+
+* status 0
+
+## Get the state of the rules
+
+* Backlog Rule1; Rule2; Rule3
+
+

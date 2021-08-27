@@ -16,6 +16,38 @@ Decouple Switch<x> from its power output and it will instead send MQTT messages 
 * IPAddress3 255.255.255.0
 * IPAddress4 8.8.8.8
 
+## Configuring a Motion Sensor
+
+### SwitchMode
+
+SwitchMode1 1
+
+* Set switch to follow mode (0 = OFF, 1 = ON)
+** At the time when the circuit is closed, Tasmota will send ON and opening the circuit sends OFF.
+Configuring this and then triggering the switch results in three messages
+stat/tasmota_532099/PIR1 OFF
+stat/tasmota_532099/POWER2 ON
+stat/tasmota_532099/RESULT {"POWER2":"ON"}
+
+### SwitchTopic
+
+* SwitchTopic 0 controls the power state directly.
+* SwitchTopic 1 sends an MQTT message to the device topic. This sets the state of the devices power accordingly.
+* SwitchTopic <value> sends an MQTT message command to the custom topic. This does not change the state of the devices power.
+
+With switchtopic 1 we will see two additional commands
+
+cmnd/tasmota_532099/POWER2 Off
+cmnd/tasmota_532099/POWER2 ON
+
+With switchtopic lightcontrol, we will see two messages
+
+cmnd/lighcontrol/POWER2 Off
+cmnd/lighcontrol/POWER2 On
+
+But the associated relay or Led on the board will not light.
+
+
 ## Getting the device status
 
 * status 0

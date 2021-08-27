@@ -1,4 +1,6 @@
-Decouple the default behaviour of the switch from switching its power output.
+
+
+## SwitchModes
 
 SwitchMode 15
 
@@ -6,3 +8,9 @@ Decouple Switch<x> from its power output and it will instead send MQTT messages 
 * MQT: tele/tasmota/SENSOR = {"Time":"2021-01-01T00:00:00","Switch1":"OFF"}
 * MQT: tele/tasmota/SENSOR = {"Time":"2021-01-01T00:00:01","Switch1":"ON"}
 
+## Setting a static IP address
+
+IPAddress1 192.168.1.185
+IPAddress2 192.168.1.254
+IPAddress3 255.255.255.0
+IPAddress4 8.8.8.8

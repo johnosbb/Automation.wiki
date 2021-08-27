@@ -1,4 +1,5 @@
-
+## Before configuring
+It appears that everytime you configure the module it reverts to a default behaviour overwriting your rules.
 
 ## SwitchModes
 

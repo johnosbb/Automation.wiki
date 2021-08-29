@@ -25,9 +25,9 @@ SwitchMode1 1
 * Set switch to follow mode (0 = OFF, 1 = ON)
 ** At the time when the circuit is closed, Tasmota will send ON and opening the circuit sends OFF.
 Configuring this and then triggering the switch results in three messages
-stat/tasmota_532099/PIR1 OFF
-stat/tasmota_532099/POWER2 ON
-stat/tasmota_532099/RESULT {"POWER2":"ON"}
+* stat/tasmota_532099/PIR1 OFF
+* stat/tasmota_532099/POWER2 ON
+* stat/tasmota_532099/RESULT {"POWER2":"ON"}
 
 ### SwitchTopic
 

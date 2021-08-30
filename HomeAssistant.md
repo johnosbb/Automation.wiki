@@ -13,7 +13,7 @@ Add a new user, first turn on the advanced mode in your profile, then go to conf
 Install the Addon
 Configure as follows
 
-
+![Node Red Config](https://github.com/johnosbb/arduino_automation/blob/master/NodeRedSetup.jpg)
 
 
 

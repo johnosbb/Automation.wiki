@@ -3,6 +3,7 @@
 ## Configuring MQTT Broker
 
 Add a new user, first turn on the advanced mode in your profile, then go to configurastion->users
+![Adding a User](https://github.com/johnosbb/arduino_automation/blob/master/HAUsers.jpg)
 
 
 

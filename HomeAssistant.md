@@ -1,3 +1,22 @@
+# HomeAssistant 2021
+
+## Configuring MQTT Broker
+
+Add a new user, first turn on the advanced mode in your profile, then go to configurastion->users
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Controlling SonOff devices from HomeAssistant
 
 [SonOff HomeAssistant Control](https://github.com/misperry/SonOff_HASS_MQTT)

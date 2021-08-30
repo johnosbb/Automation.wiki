@@ -57,3 +57,29 @@ But the associated relay or Led on the board will not light.
 * Backlog Rule1; Rule2; Rule3
 
 
+
+## Turning on a Power or Relay output from the Console
+ 
+Power1 1
+
+To Turn it Off USe
+
+Power1 0
+
+We can also use this to turn it off or On directly from the Console
+
+cmnd/wemos_532099/POWER1 Off
+
+cmnd/wemos_532099/POWER1 On
+
+## Turning on or off the onboard Led
+
+To turn off
+
+cmnd/wemos_532099/POWER2 On
+
+to turn on
+
+cmnd/wemos_532099/POWER2 Off
+
+

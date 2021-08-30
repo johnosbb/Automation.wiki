@@ -8,6 +8,10 @@ Add a new user, first turn on the advanced mode in your profile, then go to conf
 
 
 
+## Adding NodeRed
+
+Install the Addon
+Configure as follows
 
 
 

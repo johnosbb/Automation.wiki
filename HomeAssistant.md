@@ -1,4 +1,4 @@
-# HomeAssistant 2021
+# HomeAssistant 2021 VM Install
 
 ## Configuring MQTT Broker
 
@@ -19,10 +19,11 @@ Configure as follows
 
 
 
+# Installing in a Container
+[See this guide](https://medium.com/@jordanrounds/installing-node-red-in-docker-for-home-assistant-1d56e03b4c5d)
 
 
-
-# Controlling SonOff devices from HomeAssistant
+# Controlling SonOff devices from HomeAssistant (Now Outdated)
 
 [SonOff HomeAssistant Control](https://github.com/misperry/SonOff_HASS_MQTT)
 

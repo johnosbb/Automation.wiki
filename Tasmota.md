@@ -82,4 +82,12 @@ to turn on
 
 cmnd/wemos_532099/POWER2 Off
 
+## Setting the Device up for Auto Discovery
 
+Enable 
+
+### setoption19 1
+
+Disable
+
+### setoption19 0

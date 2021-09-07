@@ -83,6 +83,7 @@ to turn on
 cmnd/wemos_532099/POWER2 Off
 
 ## Setting the Device up for Auto Discovery
+See [Here](https://siytek.com/how-to-set-up-tasmota-mqtt-auto-discovery-for-home-assistant/)
 
 Enable 
 

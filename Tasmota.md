@@ -72,13 +72,15 @@ cmnd/wemos_532099/POWER1 Off
 
 cmnd/wemos_532099/POWER1 On
 
-## Turning on or off the onboard Led
+## Turning on or off the onboard Led on Wemos D1 Mini
 
-To turn off
+The LED is connected to D4 GPIO2, Set this to relay 2
+
+### To turn off
 
 cmnd/wemos_532099/POWER2 On
 
-to turn on
+### to turn on
 
 cmnd/wemos_532099/POWER2 Off
 

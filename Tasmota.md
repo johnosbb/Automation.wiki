@@ -96,3 +96,7 @@ Enable
 Disable
 
 ### setoption19 0
+
+
+# Links
+[Tutorial](https://www.instructables.com/Home-Automation-Sonoff-Tasmota-Sensors-LEDs-Develo/)

@@ -58,3 +58,6 @@ In video Lan you can use rtsp as follows
 
 # Using Template Nodes
 * [Template Nodes](http://noderedguide.com/tutorial-node-red-dashboards-creating-your-own-ui-widget/)
+
+# Starting on Boot
+* https://nodered.org/docs/faq/starting-node-red-on-boot: [Here](https://nodered.org/docs/faq/starting-node-red-on-boot)

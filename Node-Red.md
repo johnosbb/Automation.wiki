@@ -4,8 +4,30 @@
 * Lighting Guide [here](https://diyfuturism.com/index.php/2017/12/14/basic-node-red-flows-for-automating-lighting-with-home-assistant/)
 * [List of nodes for Home Automation](https://diyfuturism.com/index.php/2017/11/26/big-list-of-home-automation-nodes-for-node-red/)
 
-## Installation on Hassbian
-### Node Red (Install Guide)
+## Parsing Messages
+Given a message like:
+``` json
+tele/SENSORS_FRONT/STATE : msg : Object
+object
+topic: "tele/SENSORS_FRONT/STATE"
+payload: object
+Time: "2021-09-16T18:51:08"
+Uptime: "0T10:19:09"
+UptimeSec: 37149
+Heap: 27
+SleepMode: "Dynamic"
+Sleep: 50
+LoadAvg: 19
+MqttCount: 1
+POWER1: "OFF"
+POWER2: "OFF"
+Wifi: object
+qos: 0
+retain: false
+_msgid: "b8c0580330e8a880"
+
+
+```
 
 Run this script to update rasbian or hassbian image:
 > bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)  

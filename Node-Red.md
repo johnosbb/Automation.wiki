@@ -28,6 +28,17 @@ _msgid: "b8c0580330e8a880"
 
 
 ```
+We can parse it with a switch node as follows
+
+![Switch Node](https://github.com/johnosbb/arduino_automation/blob/master/SwitchNode.jpg)
+
+Or a Function Node:
+
+``` javascript
+msg.payload=msg.payload.POWER1;
+node.warn(msg.payload);
+return msg;
+```
 
 Run this script to update rasbian or hassbian image:
 > bash <(curl -sL https://raw.githubusercontent.com/node-red/raspbian-deb-package/master/resources/update-nodejs-and-nodered)  

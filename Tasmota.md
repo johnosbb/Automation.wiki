@@ -25,9 +25,9 @@ If a switch input is used as a sensor input with the intention that a different 
 #### SwitchMode1 0
 
 * Toggle mode, the device sends a toggle on each change of state
-''' json
+``` json
 stat/SENSORS_FRONT/SWITCH2T {"TRIG":"TOGGLE"}
-'''
+```
 #### SwitchMode1 1
 
 * Set switch to follow mode (0 = OFF, 1 = ON)
@@ -37,12 +37,13 @@ Configuring this and then triggering the switch results in three messages if pow
 * stat/tasmota_532099/POWER2 ON
 * stat/tasmota_532099/RESULT {"POWER2":"ON"}
 
-''' json
+``` json
 stat/SENSORS_FRONT/SWITCH2 {"STATE":"OFF"}
-'''
+```
 
-SwitchMode1 2
-* 
+#### SwitchMode1 2
+
+* Inverted follow
 
 ### SwitchTopic
 

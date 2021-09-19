@@ -22,14 +22,27 @@ If a switch input is used as a sensor input with the intention that a different 
 
 ### SwitchMode
 
-SwitchMode1 1
+#### SwitchMode1 0
+
+* Toggle mode, the device sends a toggle on each change of state
+''' json
+stat/SENSORS_FRONT/SWITCH2T {"TRIG":"TOGGLE"}
+'''
+#### SwitchMode1 1
 
 * Set switch to follow mode (0 = OFF, 1 = ON)
 ** At the time when the circuit is closed, Tasmota will send ON and opening the circuit sends OFF.
-Configuring this and then triggering the switch results in three messages
+Configuring this and then triggering the switch results in three messages if power and switching are coupled
 * stat/tasmota_532099/PIR1 OFF
 * stat/tasmota_532099/POWER2 ON
 * stat/tasmota_532099/RESULT {"POWER2":"ON"}
+
+''' json
+stat/SENSORS_FRONT/SWITCH2 {"STATE":"OFF"}
+'''
+
+SwitchMode1 2
+* 
 
 ### SwitchTopic
 

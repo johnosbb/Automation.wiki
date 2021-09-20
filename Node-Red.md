@@ -136,6 +136,7 @@ KillSignal=SIGINT
 [Install]
 WantedBy=multi-user.target
 ```
+* In /etc/systemd/system create a sym link
 *  sudo ln -s /lib/systemd/system/nodered.service nodered.service
 *  sudo systemctl enable Node-Red.service
 *  sudo systemctl start Node-Red.service

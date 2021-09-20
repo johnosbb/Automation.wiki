@@ -94,3 +94,7 @@ In video Lan you can use rtsp as follows
 
 # Starting on Boot
 * https://nodered.org/docs/faq/starting-node-red-on-boot: [Here](https://nodered.org/docs/faq/starting-node-red-on-boot)
+
+# Node Red as a Service on PI
+* [See here](https://www.aaflalo.me/2014/07/node-red-init-d-script-and-systemd-unit/)
+* [And here](https://gist.github.com/Belphemur/3f6d3bf211b0e8a18d93)

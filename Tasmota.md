@@ -37,6 +37,11 @@ Configuring this and then triggering the switch results in three messages if pow
 * stat/tasmota_532099/POWER2 ON
 * stat/tasmota_532099/RESULT {"POWER2":"ON"}
 
+
+SetOption114 1
+
+When SetOption114 1 all switches are detached from their respective relays and will send MQTT messages instead in the form of {"Switch<x>":{"Action":"<state>"}}.
+
 ``` json
 stat/SENSORS_FRONT/SWITCH2 {"STATE":"OFF"}
 ```

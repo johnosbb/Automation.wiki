@@ -116,6 +116,9 @@ Disable
 
 ### setoption19 0
 
+# Tasmota SetOptions
+
+[Tasmota SetOptions](https://tasmota.github.io/docs/Commands/#setoption3)
 
 # Links
 [Tutorial](https://www.instructables.com/Home-Automation-Sonoff-Tasmota-Sensors-LEDs-Develo/)

@@ -105,23 +105,18 @@ cmnd/wemos_532099/POWER2 On
 
 cmnd/wemos_532099/POWER2 Off
 
-## Setting the Device up for Auto Discovery
-See [Here](https://siytek.com/how-to-set-up-tasmota-mqtt-auto-discovery-for-home-assistant/)
-
-Enable 
-
-### setoption19 1
-
-Disable
-
-### setoption19 0
-
 # Tasmota SetOptions
 
-## Prefered Options
-TelePeriod 0  --- disable telemetry messages, disables the periodic tele/TOPIC_NAME/STATE output which can often trigger PIRs and Dopler Radar detectors
-
 [Tasmota SetOptions](https://tasmota.github.io/docs/Commands/#setoption3)
+
+## Prefered Options For Sensor Boards
+* TelePeriod 0  --- disable telemetry messages, disables the periodic tele/TOPIC_NAME/STATE output which can often trigger PIRs and Dopler Radar detectors
+* SwitchMode1 1
+* SwitchTopic 0 
+* Rule1 on Switch3#state=1 do publish stat/%topic%/LANDING_PIR ON endon on Switch3#state=0 do Publish stat/%topic%/LANDING_PIR OFF endon
+* Rule1 1
+
+
 
 # Links
 [Tutorial](https://www.instructables.com/Home-Automation-Sonoff-Tasmota-Sensors-LEDs-Develo/)

@@ -118,6 +118,9 @@ Disable
 
 # Tasmota SetOptions
 
+## Prefered Options
+TelePeriod 0  --- disable telemetry messages, disables the periodic tele/TOPIC_NAME/STATE output which can often trigger PIRs and Dopler Radar detectors
+
 [Tasmota SetOptions](https://tasmota.github.io/docs/Commands/#setoption3)
 
 # Links

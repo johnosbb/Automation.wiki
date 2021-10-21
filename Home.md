@@ -6,5 +6,6 @@
 * Investigate Dopler sensor stability with the new board
 * Order ESP32 based device
 * Fit AM based PIR to front door
+* Create board for managing BB equipment power savings
 
 [Arduino Exception Decoder](https://github.com/janLo/EspArduinoExceptionDecoder)

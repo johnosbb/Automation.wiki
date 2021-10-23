@@ -113,7 +113,8 @@ cmnd/wemos_532099/POWER2 Off
 * TelePeriod 0  --- disable telemetry messages, disables the periodic tele/TOPIC_NAME/STATE output which can often trigger PIRs and Dopler Radar detectors
 * SwitchMode1 1
 * SwitchTopic 0 
-* Rule1 on Switch1#state=1 do publish stat/%topic%/LANDING_PIR ON endon on Switch1#state=0 do Publish stat/%topic%/LANDING_PIR OFF endon
+* Rule1 on Switch1#state=1 do publish stat/%topic%/PIR1 ON endon on Switch1#state=0 do Publish stat/%topic%/PIR1 OFF endon
+* Rule2 on Switch2#state=1 do publish stat/%topic%/PIR2 ON endon on Switch2#state=0 do Publish stat/%topic%/PIR2 OFF endon
 * Rule1 1
 
 

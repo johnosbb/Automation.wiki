@@ -4,6 +4,13 @@
 * Lighting Guide [here](https://diyfuturism.com/index.php/2017/12/14/basic-node-red-flows-for-automating-lighting-with-home-assistant/)
 * [List of nodes for Home Automation](https://diyfuturism.com/index.php/2017/11/26/big-list-of-home-automation-nodes-for-node-red/)
 
+### FAQ
+* Where is the node-red installation directory on the PI headless Server? :/home/ubuntu/.node-red
+* Where can I find the cofor the individual nodes? : /home/ubuntu/.node-red/node_modules
+* How to restart nodered:  sudo systemctl restart nodered.service
+
+
+
 ## Parsing Messages
 Given a message like:
 ``` json

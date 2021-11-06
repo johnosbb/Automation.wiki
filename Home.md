@@ -4,6 +4,8 @@
 * Order ESP32 based device
 * Create a random phrase generator in Node Red
 * Investigate Dopler sensor stability with the new board
+* Investigate us of an LC bridge and faraday cage to stabilise Dopler sensor - Does not address any of the reliability issues
+
 
 ## To DO
 * Capture image from the camera on the activation of a sensor - Done
@@ -16,7 +18,10 @@
 * Fit AM based PIR to front door
 * Create a board for managing BB equipment power savings
 * Investigate serial 433MHz modules
-* Investigate us of an LC bridge and faraday cage to stabilise Dopler sensor
+* Isolate Dopler sensor through a long run of wire
+* Investigate Dopler sensor over 433KHz
+
+
 
 
 [Arduino Exception Decoder](https://github.com/janLo/EspArduinoExceptionDecoder)

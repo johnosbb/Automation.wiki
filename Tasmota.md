@@ -119,7 +119,8 @@ cmnd/wemos_532099/POWER2 Off
 * Rule2 1
 
 # ESP 32
-[Binaries](https://docs.espressif.com/projects/esp-at/en/latest/AT_Binary_Lists/ESP32_AT_binaries.html)
+* [Binaries](https://docs.espressif.com/projects/esp-at/en/latest/AT_Binary_Lists/ESP32_AT_binaries.html)
+* [Flash Tool](https://github.com/Jason2866/ESP_Flasher/releases)
 
 
 # Links

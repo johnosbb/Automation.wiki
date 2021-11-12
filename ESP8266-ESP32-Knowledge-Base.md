@@ -30,4 +30,4 @@ Additional Information on the Watchdog [Here](https://github.com/esp8266/Arduino
 
 # ESP32
 [Wemos Lolin ESP32 Specs and pinouts](https://www.mischianti.org/2021/02/21/esp32-wemos-lolin32-high-resolution-pinout-and-specs/)
-
+![Pin outs for Wemos ESP32](https://github.com/johnosbb/Automation/blob/master/DrawingsAndDiagrams/pinout.png)

@@ -16,6 +16,7 @@
   * Node-Red retrieves the module - In progress
 * Investigate node upload to MongoDB
 * Investigate RTSP based capture
+* Investigate False Triggering on Front Sensor
 * Create a board for managing BB equipment power savings
 * Investigate serial 433MHz modules
 * Isolate Dopler sensor through a long run of wire

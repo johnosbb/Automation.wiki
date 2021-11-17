@@ -9,7 +9,9 @@
 * Where can I find the cofor the individual nodes? : /home/ubuntu/.node-red/node_modules
 * How to restart nodered:  sudo systemctl restart nodered.service
 
+## Using HTTP Request
 
+* [See this tutorial](https://stevesnoderedguide.com/node-red-http-request-node-beginners)
 
 ## Parsing Messages
 Given a message like:

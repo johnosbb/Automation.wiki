@@ -12,14 +12,14 @@
 
 ## Displaying Static Content
 * Add a location for static content to your settings file (settings.js) in ~/./node-red/ For example
-`
+
 ```json
 httpStatic: '/home/ubuntu/.node-red/static',
-``
+```
 An image called test.jpg placed in the static directory can then be displayed with
 
 ```html
-<img src="/test.jpg">`
+<img src="/test.jpg">
 
 ```
 ## Using HTTP Request

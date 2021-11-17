@@ -14,6 +14,8 @@
 * [See this tutorial](https://stevesnoderedguide.com/node-red-http-request-node-beginners)
 * [JSON Test Site](https://jsonplaceholder.typicode.com/)
 
+![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/REquestNode.png)
+
 ## Parsing Messages
 Given a message like:
 ``` json

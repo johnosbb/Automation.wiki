@@ -12,6 +12,7 @@
 ## Using HTTP Request
 
 * [See this tutorial](https://stevesnoderedguide.com/node-red-http-request-node-beginners)
+* [JSON Test Site](https://jsonplaceholder.typicode.com/)
 
 ## Parsing Messages
 Given a message like:

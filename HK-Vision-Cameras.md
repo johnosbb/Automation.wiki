@@ -8,6 +8,9 @@
 * [Camera 6: http://192.168.1.155/ISAPI/ContentMgmt/StreamingProxy/channels/601/picture](http://192.168.1.155/ISAPI/ContentMgmt/StreamingProxy/channels/601/picture)
 
 
+# Reference
+[HKVision Document](https://www.hikvision.com/content/dam/hikvision/en/support/download/how-to/ipc/How%20to%20Get%20IPC%20MJPEG%20Stream%20via%20HTTP%20Commands.pdf)
+
 # Interfacing with HKVision Cameras
 In video Lan you can use rtsp as follows
 * rtsp://192.168.1.155:554/Streaming/channels/001

@@ -9,7 +9,6 @@
 
 
 # Reference
-* [HKVision Document](https://www.hikvision.com/content/dam/hikvision/en/support/download/how-to/ipc/How%20to%20Get%20IPC%20MJPEG%20Stream%20via%20HTTP%20Commands.pdf)
 * [HKVision Reference](https://www.hikvision.com/content/dam/hikvision/en/support/how-to/how-to-document/nvr/How-to-Add-IP-Camera-with-Custom-Protocol.pdf)
 
 # Interfacing with HKVision Cameras

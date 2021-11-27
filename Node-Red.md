@@ -33,6 +33,16 @@ An image called test.jpg placed in the static directory can then be displayed wi
 ![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/REquestNode.png)
 
 
+## Integrating with Dropbox
+
+Request an access token on https://www.dropbox.com/developers/apps/info/
+
+```json
+ {"error_summary": "missing_scope/.", "error": {".tag": "missing_scope", "required_scope": "files.content.read"}}
+```
+
+Make sure you set the required permissions before generating the access token otherwise you will get an error like: 
+
 ## Integrating with MongoDB
 
 Based on the use of node-red-node-mongodb

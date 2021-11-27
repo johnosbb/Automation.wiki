@@ -18,17 +18,6 @@ httpStatic: '/home/ubuntu/.node-red/static',
 ```
 
 
-## Integrating with MongoDB
-Setting up the database configuration
-![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration.png)
-
-Configuring an in node to retrieve some data
-
-![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration2.png)
-
-Configuring an out node to insert some data
-
-![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration3.png)
 
 An image called test.jpg placed in the static directory can then be displayed with
 
@@ -41,7 +30,25 @@ An image called test.jpg placed in the static directory can then be displayed wi
 * [See this tutorial](https://stevesnoderedguide.com/node-red-http-request-node-beginners)
 * [JSON Test Site](https://jsonplaceholder.typicode.com/)
 
-![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/REquestNode.png)
+![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/RequestNode.png)
+
+
+## Integrating with MongoDB
+Setting up the database configuration
+![MongoDB DataConfiguration](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration.png)
+
+Configuring an in node to retrieve some data
+
+![MongoDB Configuration](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration2.png)
+
+Configuring an out node to insert some data
+
+![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration3.png)
+
+
+
+![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration4.png)
+
 
 ## Parsing Messages
 Given a message like:

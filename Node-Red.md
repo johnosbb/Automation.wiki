@@ -34,7 +34,11 @@ An image called test.jpg placed in the static directory can then be displayed wi
 
 
 ## Integrating with MongoDB
+
+Based on the use of node-red-node-mongodb
+
 Setting up the database configuration
+
 ![MongoDB DataConfiguration](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration.png)
 
 Configuring an in node to retrieve some data

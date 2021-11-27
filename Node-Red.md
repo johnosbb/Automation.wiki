@@ -16,6 +16,11 @@
 ```json
 httpStatic: '/home/ubuntu/.node-red/static',
 ```
+
+
+# Integrating with MongoDB
+
+
 An image called test.jpg placed in the static directory can then be displayed with
 
 ```html

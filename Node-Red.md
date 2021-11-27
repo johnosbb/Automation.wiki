@@ -18,9 +18,12 @@ httpStatic: '/home/ubuntu/.node-red/static',
 ```
 
 
-# Integrating with MongoDB
+## Integrating with MongoDB
+Setting up the database configuration
 ![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration.png)
+Configuring an in node
 ![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration2.png)
+Configuring an out node
 ![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration3.png)
 
 An image called test.jpg placed in the static directory can then be displayed with

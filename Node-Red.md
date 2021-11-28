@@ -35,6 +35,12 @@ An image called test.jpg placed in the static directory can then be displayed wi
 
 ## Integrating with Dropbox
 
+
+### Configuration node
+
+![DropboxB DataConfiguration](https://github.com/johnosbb/arduino_automation/blob/master/DropBoxConfig.png)
+
+
 Request an access token on https://www.dropbox.com/developers/apps/info/
 
 Make sure you set the required permissions before generating the access token otherwise you will get an error like: 
@@ -42,9 +48,15 @@ Make sure you set the required permissions before generating the access token ot
 ```json
  {"error_summary": "missing_scope/.", "error": {".tag": "missing_scope", "required_scope": "files.content.read"}}
 ```
-### Configuration node
 
-![MongoDB DataConfiguration](https://github.com/johnosbb/arduino_automation/blob/master/DropBoxConfig.png)
+![Dropbox Setting Permissions](https://github.com/johnosbb/arduino_automation/blob/master/DropBoxConfigDevelopers.png)
+
+[Token Expiry](https://dropbox.tech/developers/migrating-app-permissions-and-access-tokens)
+
+### Sending a file to Dropbox
+
+![Dropbox Setting Permissions](https://github.com/johnosbb/arduino_automation/blob/master/DropBoxSendFile.png)
+
 
 
 ## Integrating with MongoDB

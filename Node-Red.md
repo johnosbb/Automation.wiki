@@ -42,7 +42,9 @@ Make sure you set the required permissions before generating the access token ot
 ```json
  {"error_summary": "missing_scope/.", "error": {".tag": "missing_scope", "required_scope": "files.content.read"}}
 ```
+### Configuration node
 
+![MongoDB DataConfiguration](https://github.com/johnosbb/arduino_automation/blob/master/DropBoxConfig.png)
 
 
 ## Integrating with MongoDB

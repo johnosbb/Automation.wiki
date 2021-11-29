@@ -79,6 +79,7 @@ Configuring an out node to insert some data
 
 ![HTTP Request with JSON body](https://github.com/johnosbb/arduino_automation/blob/master/MongoDBNodeRedConfiguration4.png)
 
+[Storing images on MongoDB](https://github.com/sk-Jahangeer/media-upload-node-mongo/blob/master/index.js)
 
 ## Parsing Messages
 Given a message like:

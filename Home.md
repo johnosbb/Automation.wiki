@@ -13,16 +13,17 @@
   * Node-Red retrieves the module - In progress
 * Investigate False Triggering on Front Sensor - Resolved
 * Isolate Dopler sensor through a long run of wire - makes no difference, device is sensitive to ESP transmission.
-
-
-## To DO
-
 * Investigate node upload to MongoDB
 * Investigate RTSP based capture
+* Backup PI
+
+## To DO
 * Create a board for managing BB equipment power savings
 * Investigate serial 433MHz modules
 * Investigate Dopler sensor over 433KHz
-* Backup PI
+* Install sensor near right-hand side of the house
+* Investigate using existing wiring for sensor in kitchen, utility.
+
 
 
 

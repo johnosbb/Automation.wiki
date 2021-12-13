@@ -16,13 +16,15 @@
 * Investigate node upload to MongoDB
 * Investigate RTSP based capture
 * Backup PI
+* Investigate using existing wiring for sensor in kitchen, utility.
 
 ## To DO
 * Create a board for managing BB equipment power savings
 * Investigate serial 433MHz modules
 * Investigate Dopler sensor over 433KHz
 * Install sensor near right-hand side of the house
-* Investigate using existing wiring for sensor in kitchen, utility.
+* Get weather-proof case and install near the outdoor socket
+
 
 
 

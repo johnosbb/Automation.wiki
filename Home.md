@@ -17,13 +17,14 @@
 * Investigate RTSP based capture
 * Backup PI
 * Investigate using existing wiring for sensor in kitchen, utility.
+* Get weather-proof case and install near the outdoor socket
 
 ## To DO
 * Create a board for managing BB equipment power savings
-* Investigate serial 433MHz modules [Manual](https://hobbycomponents.com/downloads/smartrfy/SmartRFy_USB_Module_Manual.pdf)
+* Investigate serial 433MHz modules [Manual](https://hobbycomponents.com/downloads/smartrfy/SmartRFy_USB_Module_Manual.pdf) - started
 * Investigate Dopler sensor over 433KHz
 * Install sensor near right-hand side of the house
-* Get weather-proof case and install near the outdoor socket
+
 
 
 

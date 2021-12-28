@@ -122,6 +122,8 @@ cmnd/wemos_532099/POWER2 Off
 * [Binaries](https://docs.espressif.com/projects/esp-at/en/latest/AT_Binary_Lists/ESP32_AT_binaries.html)
 * [Flash Tool](https://github.com/Jason2866/ESP_Flasher/releases)
 
+# Turning on a Relay attached to a Wemos
+* Send an MQTT message: cmnd/SENSORS_PATIO/POWER1 On
 
 # Links
 [Tutorial](https://www.instructables.com/Home-Automation-Sonoff-Tasmota-Sensors-LEDs-Develo/)

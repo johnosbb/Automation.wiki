@@ -192,3 +192,4 @@ WantedBy=multi-user.target
 *  sudo ln -s /lib/systemd/system/nodered.service nodered.service
 *  sudo systemctl enable Node-Red.service
 *  sudo systemctl start Node-Red.service
+*  journalctl -u nodered.service -b (Shows Node Red logs when running as a service)

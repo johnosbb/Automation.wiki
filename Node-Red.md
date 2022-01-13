@@ -8,7 +8,7 @@
 * Where is the node-red installation directory on the PI headless Server? :/home/ubuntu/.node-red
 * Where can I find the cofor the individual nodes? : /home/ubuntu/.node-red/node_modules
 * How to restart nodered:  sudo systemctl restart nodered.service
-
+ 
 
 ## Displaying Static Content
 * Add a location for static content to your settings file (settings.js) in ~/./node-red/ For example
@@ -193,3 +193,8 @@ WantedBy=multi-user.target
 *  sudo systemctl enable Node-Red.service
 *  sudo systemctl start Node-Red.service
 *  journalctl -u nodered.service -b (Shows Node Red logs when running as a service)
+
+
+
+# Custom Nodes
+* [Debugging Custom Nodes](https://discourse.nodered.org/t/how-to-proper-debug-custom-node/9308/13)

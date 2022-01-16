@@ -23,7 +23,8 @@
 * Create a board for managing BB equipment power savings
 * Investigate serial 433MHz modules [Manual](https://hobbycomponents.com/downloads/smartrfy/SmartRFy_USB_Module_Manual.pdf) - started
 * Investigate Dopler sensor over 433KHz
-* Install sensor near right-hand side of the house
+* Replace faulty wemos at HB
+* Install additional sensor for internal lighting
 
 
 

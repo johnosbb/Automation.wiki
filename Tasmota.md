@@ -117,6 +117,8 @@ cmnd/wemos_532099/POWER2 Off
 * Rule1 1
 * Rule2 on Switch2#state=1 do publish stat/%topic%/PIR2 ON endon on Switch2#state=0 do Publish stat/%topic%/PIR2 OFF endon
 * Rule2 1
+* Rule3 on Switch3#state=1 do publish stat/%topic%/HALL_PIR ON endon on Switch3#state=0 do Publish stat/%topic%/HALL_PIR OFF endon
+* Rule3 1
 
 # ESP 32
 * [Binaries](https://docs.espressif.com/projects/esp-at/en/latest/AT_Binary_Lists/ESP32_AT_binaries.html)

@@ -120,6 +120,8 @@ cmnd/wemos_532099/POWER2 Off
 * Rule3 on Switch1#state=1 do publish stat/%topic%/HALL_PIR ON endon on Switch1#state=0 do Publish stat/%topic%/HALL_PIR OFF endon
 * Rule3 1
 
+This will result in a message "stat/SENSORS_FRONT/LANDING_PIR OFF" being sent
+
 # ESP 32
 * [Binaries](https://docs.espressif.com/projects/esp-at/en/latest/AT_Binary_Lists/ESP32_AT_binaries.html)
 * [Flash Tool](https://github.com/Jason2866/ESP_Flasher/releases)

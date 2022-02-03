@@ -198,3 +198,15 @@ WantedBy=multi-user.target
 
 # Custom Nodes
 * [Debugging Custom Nodes](https://discourse.nodered.org/t/how-to-proper-debug-custom-node/9308/13)
+
+
+# Interfacing with RestDB.io
+
+``` javascript
+var apikey = "7a................................";
+msg.method = "GET";
+msg.headers = { "x-apikey" : apikey };
+msg.url = "https://xxxxxx-xxx.restdb.io/rest/Events";
+return msg;
+````
+

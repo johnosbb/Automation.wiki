@@ -201,8 +201,11 @@ WantedBy=multi-user.target
 
 
 # Interfacing with RestDB.io
+## Getting Data 
 
 ![Switch Node](https://github.com/johnosbb/Automation/blob/master/restdbio.png)
+
+Details for the function node
 
 ``` javascript
 var apikey = "7a................................";
@@ -212,3 +215,18 @@ msg.url = "https://xxxxxx-xxx.restdb.io/rest/Events";
 return msg;
 ````
 
+## Adding New Data
+![Switch Node](https://github.com/johnosbb/Automation/blob/master/restdbioPost.png)
+
+Details for the function node
+
+``` javascript
+var apikey = "7a3.....................................e";
+var date = new Date();
+var data = { "date" : date, "type" : "motion", "details" : "Test Sensor Activated"};
+msg.method = "POST";
+msg.headers = { "x-apikey" : apikey , 'content-type': 'application/json' };
+msg.url = "https://xxxxxx-xxxx.restdb.io/rest/events";
+msg.payload = JSON.stringify(data);
+return msg;
+````

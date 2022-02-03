@@ -202,6 +202,8 @@ WantedBy=multi-user.target
 
 # Interfacing with RestDB.io
 
+![Switch Node](https://github.com/johnosbb/Automation/blob/master/restdbio.png)
+
 ``` javascript
 var apikey = "7a................................";
 msg.method = "GET";

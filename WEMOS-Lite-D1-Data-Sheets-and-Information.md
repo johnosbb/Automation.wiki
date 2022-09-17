@@ -1,3 +1,5 @@
+Default IP: 192.158.4.1
+
 https://wiki.wemos.cc/products:d1:d1_mini_lite
 
 * Pin	Function	ESP-8266 Pin

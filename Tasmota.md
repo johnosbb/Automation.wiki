@@ -1,6 +1,9 @@
 ## Before configuring
 It appears that everytime you configure the module it reverts to a default behaviour overwriting your rules.
 
+## Default IP
+192.168.
+
 ## SwitchModes
 
 SwitchMode 15

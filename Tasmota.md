@@ -89,6 +89,11 @@ For the Front Door
 14:38:46.757 MQT: stat/SENSORS_FRONT/RESULT = {"Rule3":{"State":"ON","Once":"OFF","StopOnError":"OFF","Length":122,"Free":389,"Rules":"on Switch1#state=1 do publish stat/%topic%/HALL_PIR ON endon on Switch1#state=0 do Publish stat/%topic%/HALL_PIR OFF endon"}}
 ```
 
+```txt
+14:40:42.250 MQT: stat/SENSORS_FRONT_GATE/RESULT = {"Rule1":{"State":"ON","Once":"OFF","StopOnError":"OFF","Length":114,"Free":397,"Rules":"on Switch1#state=1 do publish stat/%topic%/PIR1 ON endon on Switch1#state=0 do Publish stat/%topic%/PIR1 OFF endon"}}
+14:40:42.474 MQT: stat/SENSORS_FRONT_GATE/RESULT = {"Rule2":{"State":"OFF","Once":"OFF","StopOnError":"OFF","Length":0,"Free":511,"Rules":""}}
+14:40:42.719 MQT: stat/SENSORS_FRONT_GATE/RESULT = {"Rule3":{"State":"OFF","Once":"OFF","StopOnError":"OFF","Length":0,"Free":511,"Rules":""}}
+```
 ## Turning on a Power or Relay output from the Console
  
 Power1 1

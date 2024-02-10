@@ -80,7 +80,14 @@ But the associated relay or Led on the board will not light.
 
 * Backlog Rule1; Rule2; Rule3
 
+```txt
+For the Front Door
 
+14:38:46.198 CMD: Backlog Rule1; Rule2; Rule3
+14:38:46.277 MQT: stat/SENSORS_FRONT/RESULT = {"Rule1":{"State":"ON","Once":"OFF","StopOnError":"OFF","Length":128,"Free":383,"Rules":"on Switch3#state=1 do publish stat/%topic%/LANDING_PIR ON endon on Switch3#state=0 do Publish stat/%topic%/LANDING_PIR OFF endon"}}
+14:38:46.507 MQT: stat/SENSORS_FRONT/RESULT = {"Rule2":{"State":"ON","Once":"OFF","StopOnError":"OFF","Length":132,"Free":379,"Rules":"on Switch2#state=1 do publish stat/%topic%/PIR_FRONTDOOR ON endon on Switch2#state=0 do Publish stat/%topic%/PIR_FRONTDOOR OFF endon"}}
+14:38:46.757 MQT: stat/SENSORS_FRONT/RESULT = {"Rule3":{"State":"ON","Once":"OFF","StopOnError":"OFF","Length":122,"Free":389,"Rules":"on Switch1#state=1 do publish stat/%topic%/HALL_PIR ON endon on Switch1#state=0 do Publish stat/%topic%/HALL_PIR OFF endon"}}
+```
 
 ## Turning on a Power or Relay output from the Console
  

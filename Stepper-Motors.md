@@ -1,0 +1,43 @@
+# ULN2003 Stepper Driver Board Pinout
+
+![image](https://github.com/johnosbb/Automation/assets/12407183/d6d04b41-2e33-478f-9a02-8076308ab62c)
+
+- IN1 – IN4 are motor control input pins. Connect them to the Arduino’s digital output pins.
+- GND is the ground pin.
+- VCC pin powers the motor. Because the motor consumes a significant amount of power, it is preferable to use an external 5V power supply rather than from the Arduino.
+
+![image](https://github.com/johnosbb/Automation/assets/12407183/56576c26-d87f-4d71-9f00-516779946f8e)
+
+![image](https://github.com/johnosbb/Automation/assets/12407183/eb7fae15-051f-4f06-9115-17f9ca740bf2)
+
+
+```c
+
+//Includes the Arduino Stepper Library
+#include <Stepper.h>
+
+// Defines the number of steps per rotation
+const int stepsPerRevolution = 2038;
+
+// Creates an instance of stepper class
+// Pins entered in sequence IN1-IN3-IN2-IN4 for proper step sequence
+Stepper myStepper = Stepper(stepsPerRevolution, 8, 10, 9, 11);
+
+void setup() {
+    // Nothing to do (Stepper Library sets pins as outputs)
+}
+
+void loop() {
+	// Rotate CW slowly at 5 RPM
+	myStepper.setSpeed(5);
+	myStepper.step(stepsPerRevolution);
+	delay(1000);
+	
+	// Rotate CCW quickly at 10 RPM
+	myStepper.setSpeed(10);
+	myStepper.step(-stepsPerRevolution);
+	delay(1000);
+}
+
+
+```

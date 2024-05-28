@@ -45,6 +45,14 @@ void loop() {
 
 __Note__: step() is a blocking function. This means that the Arduino will wait until the motor stops running before proceeding to the next line in your sketch. For example, on a 100-step motor, if you set the speed to 1 RPM and call step(100), this function will take a full minute to finish.
 
+
+## Interfacing with the NodeMCU
+
+![image](https://github.com/johnosbb/Automation/assets/12407183/50728fa1-00c0-440e-927b-c881a9b01474)
+
+
+
 ## References and Sources
 
 - [Control 28BYJ-48 Stepper Motor with ULN2003 Driver & Arduino](https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/?utm_content=cmp-true)
+- [Wire Stepper Motor to the ESP8266 Node MCU Board](https://randomnerdtutorials.com/esp8266-nodemcu-stepper-motor-28byj-48-uln2003/)

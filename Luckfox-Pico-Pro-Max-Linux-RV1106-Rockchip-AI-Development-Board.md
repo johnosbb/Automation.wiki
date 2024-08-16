@@ -14,6 +14,7 @@
 |Ethernet port | 10/100M Ethernet controller and embedded PHY |
 |Default Storage | SPI NAND FLASH (256MB) |
 
+![image](https://github.com/user-attachments/assets/5239631e-7496-4d63-afb6-cb5d83a3d076)
 
 
 

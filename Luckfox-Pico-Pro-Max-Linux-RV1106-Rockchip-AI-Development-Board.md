@@ -37,4 +37,5 @@ DTR -> GND
 
 ![image](https://github.com/user-attachments/assets/4eaf71a0-38a8-43e6-96a0-64bf2b1e5828)
 
+![image](https://github.com/user-attachments/assets/6e06a74b-499d-40c2-847c-25092123e930)
 

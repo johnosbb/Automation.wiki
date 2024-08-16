@@ -35,4 +35,6 @@ RXD ->TX (D1
 DTR -> GND
 ```
 
+![image](https://github.com/user-attachments/assets/4eaf71a0-38a8-43e6-96a0-64bf2b1e5828)
+
 

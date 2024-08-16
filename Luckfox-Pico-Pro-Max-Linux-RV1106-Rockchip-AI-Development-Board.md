@@ -32,3 +32,25 @@ Serial connection is via an FTDI connector with the connections shown below
 
 ![image](https://github.com/user-attachments/assets/6e06a74b-499d-40c2-847c-25092123e930)
 
+
+## Buildroot
+
+
+### Install dependencies
+
+```
+sudo apt-get install -y git ssh make gcc gcc-multilib g++-multilib module-assistant expect g++ gawk texinfo libssl-dev bison flex fakeroot cmake unzip gperf autoconf device-tree-compiler libncurses5-dev pkg-config bc python-is-python3 passwd openssl openssh-server openssh-client vim file cpio rsync
+```
+
+### Install the SDK
+
+```
+git clone https://github.com/LuckfoxTECH/luckfox-pico.git
+```
+
+### Set Environment variables
+
+```
+cd {SDK_PATH}/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/
+source env_install_toolchain.sh
+```

@@ -5,6 +5,7 @@
 - [Quick Start Guide](https://wiki.luckfox.com/Luckfox-Pico/Luckfox-Pico-quick-start/)
 - [Firmware Link](https://drive.google.com/drive/folders/1sFUWjYpDDisf92q9EwP1Ia7lHgp9PaFS)
 - [GitHub Repo for LuckFox AI examples](https://github.com/luckfox-eng29)
+- [Youtube Introduction to Pico Max](https://www.youtube.com/watch?v=j312_PoFurs)
 
 | Processor | Cortex A7@1.2GHz |
 | -- | -- |

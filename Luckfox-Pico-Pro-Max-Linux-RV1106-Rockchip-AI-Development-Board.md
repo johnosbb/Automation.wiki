@@ -22,18 +22,10 @@
 
 ![image](https://github.com/user-attachments/assets/5239631e-7496-4d63-afb6-cb5d83a3d076)
 
-## FTDI Connectioins
+## Serial Connections
 
-FTDI pin -> Arduino pin
+Serial connection is via an FTDI connector with the connections shown below
 
-```
-GND -> GND
-CTS -> not connected
-VCC -> 5V (or 3.3V - set jumper on FTDI board!)
-TXD ->RX (D0)
-RXD ->TX (D1
-DTR -> GND
-```
 
 ![image](https://github.com/user-attachments/assets/4eaf71a0-38a8-43e6-96a0-64bf2b1e5828)
 

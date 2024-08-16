@@ -6,6 +6,8 @@
 - [Firmware Link](https://drive.google.com/drive/folders/1sFUWjYpDDisf92q9EwP1Ia7lHgp9PaFS)
 - [GitHub Repo for LuckFox AI examples](https://github.com/luckfox-eng29)
 - [Youtube Introduction to Pico Max](https://www.youtube.com/watch?v=j312_PoFurs)
+- [RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)
+- [yolov5 on LuckFox](https://github.com/airockchip/yolov5)
 
 | Processor | Cortex A7@1.2GHz |
 | -- | -- |
@@ -20,6 +22,17 @@
 
 ![image](https://github.com/user-attachments/assets/5239631e-7496-4d63-afb6-cb5d83a3d076)
 
+## FTDI Connectioins
 
+FTDI pin -> Arduino pin
+
+```
+GND -> GND
+CTS -> not connected
+VCC -> 5V (or 3.3V - set jumper on FTDI board!)
+TXD ->RX (D0)
+RXD ->TX (D1
+DTR -> GND
+```
 
 

@@ -61,3 +61,9 @@ source env_install_toolchain.sh
 ./build.sh lunch   # Select the reference board configuration
 ./build.sh         # One-click automatic compilation
 ```
+
+## Configuring Buildroot
+
+```
+./build.sh buildrootconfig
+```

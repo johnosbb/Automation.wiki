@@ -54,3 +54,10 @@ git clone https://github.com/LuckfoxTECH/luckfox-pico.git
 cd {SDK_PATH}/tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf/
 source env_install_toolchain.sh
 ```
+
+### Build Image
+
+```
+./build.sh lunch   # Select the reference board configuration
+./build.sh         # One-click automatic compilation
+```

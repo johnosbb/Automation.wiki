@@ -67,3 +67,12 @@ source env_install_toolchain.sh
 ```
 ./build.sh buildrootconfig
 ```
+
+## Creating the SD Card
+
+
+![image](https://github.com/user-attachments/assets/0563d5a8-77f7-4cc2-be8e-98203341ad51)
+
+- We Omit the update.img file
+- If the Card is not detected one may have to unplug and re-plug the card reader
+

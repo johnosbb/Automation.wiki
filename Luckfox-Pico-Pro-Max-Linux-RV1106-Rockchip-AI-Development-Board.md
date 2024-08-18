@@ -73,8 +73,13 @@ source env_install_toolchain.sh
 
 ![image](https://github.com/user-attachments/assets/0563d5a8-77f7-4cc2-be8e-98203341ad51)
 
-- We Omit the update.img file
+- We omit the update.img file
 - If the Card is not detected one may have to unplug and re-plug the card reader
+
+
+## Programming Nand Flash
+
+![image](https://github.com/user-attachments/assets/ed4d16ff-ffb1-46ca-b1da-c33bcfe471ff)
 
 ## Configure the network in /etc/network/interfaces
 

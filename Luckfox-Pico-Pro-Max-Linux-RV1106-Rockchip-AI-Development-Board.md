@@ -68,6 +68,12 @@ source env_install_toolchain.sh
 ./build.sh buildrootconfig
 ```
 
+
+For busybox, in the directory sysdrv/source/buildroot/buildroot-2023.02.6
+
+```
+make busybox-menuconfig
+```
 ## Creating the SD Card
 
 
@@ -90,6 +96,12 @@ Several UBI devices and volumes are mounted:
 - ubi0:0: Mounted as the root filesystem (rootfs) (read only).
 - ubi4:0: Mounted with the name "oem".
 - ubi5:0: Mounted with the name "userdata".
+
+## Flash Tools
+
+Enable ubi utilities in busybox
+
+![image](https://github.com/user-attachments/assets/ed5c4534-bb84-435b-a627-7494d80bd8db)
 
 
 ## Configure the network in /etc/network/interfaces

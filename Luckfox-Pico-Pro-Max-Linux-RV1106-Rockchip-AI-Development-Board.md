@@ -81,6 +81,17 @@ source env_install_toolchain.sh
 
 ![image](https://github.com/user-attachments/assets/ed4d16ff-ffb1-46ca-b1da-c33bcfe471ff)
 
+## Flash Organisation
+
+The system uses UBI to manage the NAND flash. UBI is a layer that sits between the raw NAND and the filesystem, providing wear leveling and bad block management.
+
+Several UBI devices and volumes are mounted:
+
+- ubi0:0: Mounted as the root filesystem (rootfs) (read only).
+- ubi4:0: Mounted with the name "oem".
+- ubi5:0: Mounted with the name "userdata".
+
+
 ## Configure the network in /etc/network/interfaces
 
 ```

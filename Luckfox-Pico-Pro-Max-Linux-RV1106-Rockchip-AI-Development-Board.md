@@ -118,3 +118,10 @@ iface eth0 inet static
     netmask 255.255.255.0
     gateway 192.168.1.254
 ```
+
+
+## Samba File Transfer
+
+Use the login 'root' with the password you set in buildroot
+
+![image](https://github.com/user-attachments/assets/cf6aaf70-0190-4f41-97ac-97e1cfcc2f8e)

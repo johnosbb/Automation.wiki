@@ -11,3 +11,6 @@ __Note__: When you initialll plug in the Pico board there may be no serial Port 
 ![image](https://github.com/user-attachments/assets/f85c83e6-87f6-4c3a-85f4-a26cefd3ba40)
 
 - In the Boards Manager, search for RP2040. Scroll down to the Raspberry Pi Pico/RP2040 by Earle F Philhower, III entry. Click Install to install it.
+- Under boards select "Raspberry Pi Pico"
+
+![image](https://github.com/user-attachments/assets/8c84bc5e-99d6-4001-999f-4d6b6eedffe3)

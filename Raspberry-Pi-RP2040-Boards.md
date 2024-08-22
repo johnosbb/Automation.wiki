@@ -64,3 +64,8 @@ The serial port option will appear after you download your first sketch to the b
 It will also be available in the Arduino IDE
 
 ![image](https://github.com/user-attachments/assets/151f6e36-86be-4934-83ef-06e9eabb7e62)
+
+
+## Putting the Board in Boot Loader Mode
+
+To get the board in bootloader mode hold down the BOOTSEL button while plugging the board into USB

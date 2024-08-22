@@ -14,3 +14,7 @@ __Note__: When you initialll plug in the Pico board there may be no serial Port 
 - Under boards select "Raspberry Pi Pico"
 
 ![image](https://github.com/user-attachments/assets/8c84bc5e-99d6-4001-999f-4d6b6eedffe3)
+
+The serial port option will appear after you download your first sketch to the board:
+
+![image](https://github.com/user-attachments/assets/151f6e36-86be-4934-83ef-06e9eabb7e62)

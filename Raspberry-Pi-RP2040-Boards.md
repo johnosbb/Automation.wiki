@@ -59,4 +59,8 @@ void loop() {
 ```
 The serial port option will appear after you download your first sketch to the board:
 
+![image](https://github.com/user-attachments/assets/0ca10328-b504-4889-bcc7-41e502c409f8)
+
+It will also be available in the Arduino IDE
+
 ![image](https://github.com/user-attachments/assets/151f6e36-86be-4934-83ef-06e9eabb7e62)

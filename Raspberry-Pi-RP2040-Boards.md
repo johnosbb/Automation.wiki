@@ -7,6 +7,10 @@ __Note__: When you initialll plug in the Pico board there may be no serial Port 
 
 The RP2040 is a dual-core ARM Cortex-M0+ microcontroller, and while it offers plenty of features like multiple I/O options, PWM, and support for SPI, I2C, and UART, it does not include Wi-Fi or Bluetooth connectivity.
 
+## Layout
+
+![image](https://github.com/user-attachments/assets/2ee253ee-5c9f-4979-8e2e-388115b3dc41)
+
 
 ## Dependencies
 

@@ -15,7 +15,7 @@ The ADC (Analog-to-Digital Converter) ports on RP2040-based boards, such as the 
 
 ![image](https://github.com/user-attachments/assets/bd38ee70-75ac-4f3c-91ad-e6ac306e23a6)
 
-![image](https://github.com/user-attachments/assets/51089ca2-8ad1-4a3b-a3af-a80d8bfc8bcb)
+![image](https://github.com/user-attachments/assets/822aa331-6678-4444-bfc3-36c59022cce6)
 
 
 ![image](https://github.com/user-attachments/assets/4c7d7c0f-4367-486c-9b3b-e547d166a00a)

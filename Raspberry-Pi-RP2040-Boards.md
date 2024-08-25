@@ -3,6 +3,11 @@
 
 __Note__: When you initialll plug in the Pico board there may be no serial Port available in device manager or in the dropdown menu of the Arduino IDE. The RP2040 does not actually use a serial port to upload, so it is not unusual if it does not appear. You will see a serial port appear after uploading your first sketch.
 
+## Specifications
+
+The RP2040 is a dual-core ARM Cortex-M0+ microcontroller, and while it offers plenty of features like multiple I/O options, PWM, and support for SPI, I2C, and UART, it does not include Wi-Fi or Bluetooth connectivity.
+
+
 ## Dependencies
 
 - In the Ardiouno IDE- select  preferences->settings->additional board manager URLs

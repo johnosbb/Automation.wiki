@@ -69,3 +69,8 @@ It will also be available in the Arduino IDE
 ## Putting the Board in Boot Loader Mode
 
 To get the board in bootloader mode hold down the BOOTSEL button while plugging the board into USB
+
+
+## References
+
+- [Data sheet for Pico](https://datasheets.raspberrypi.com/pico/getting-started-with-pico.pd)

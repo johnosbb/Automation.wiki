@@ -7,6 +7,10 @@ __Note__: When you initialll plug in the Pico board there may be no serial Port 
 
 The RP2040 is a dual-core ARM Cortex-M0+ microcontroller, and while it offers plenty of features like multiple I/O options, PWM, and support for SPI, I2C, and UART, it does not include Wi-Fi or Bluetooth connectivity.
 
+### Analog to Digital Conversion
+
+The ADC (Analog-to-Digital Converter) ports on RP2040-based boards, such as the Raspberry Pi Pico, have an input voltage range of 0V to 3.3V. This means that the ADC can measure voltages from 0 volts (corresponding to a digital value of 0) up to 3.3 volts (corresponding to the maximum digital value, which is 4095 for the 12-bit ADC).
+
 ## Layout
 
 ![image](https://github.com/user-attachments/assets/2ee253ee-5c9f-4979-8e2e-388115b3dc41)

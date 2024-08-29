@@ -4,7 +4,27 @@
 
 Use Adafruit ST7789 Library
 
+## Basic Configuration
 
+```c
+#include <Adafruit_GFX.h>    // Core graphics library
+
+#include <Adafruit_ST7789.h> // Hardware-specific library for ST7789
+
+
+#define LCD_MOSI 23 // ESP32 D23
+#define LCD_SCLK 18 // ESP32 D18
+#define LCD_CS 15 // ESP32 D15
+#define LCD_DC 2 // ESP32 D2
+#define LCD_RST 4 // ESP32 D4
+#define LCD_BLK 32 // ESP32 D32
+
+// OR for the ST7789-based displays, we will use this call
+Adafruit_ST7789 tft = Adafruit_ST7789(LCD_CS,LCD_DC,LCD_RST);
+
+ tft.init(135, 240);           // Init ST7789 240x135
+
+```
 
 ## References
 

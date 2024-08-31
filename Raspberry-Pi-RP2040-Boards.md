@@ -40,6 +40,10 @@ Offical RP2040
 - In the Boards Manager, search for RP2040. Scroll down to the Raspberry Pi Pico/RP2040 by Earle F Philhower, III entry. Click Install to install it.
 - Under boards select "Raspberry Pi Pico"
 
+![image](https://github.com/user-attachments/assets/b21ab141-b7b0-4c51-8492-d478e65196e7)
+
+
+
 ![image](https://github.com/user-attachments/assets/8c84bc5e-99d6-4001-999f-4d6b6eedffe3)
 
 

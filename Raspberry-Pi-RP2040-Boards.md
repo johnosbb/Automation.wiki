@@ -32,6 +32,9 @@ Offical RP2040
 - In the Ardiouno IDE- select  preferences->settings->additional board manager URLs
 - Add the following ```https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json```
 
+![image](https://github.com/user-attachments/assets/bba44e18-2936-4ded-8b18-8a6637970439)
+
+
 ![image](https://github.com/user-attachments/assets/f85c83e6-87f6-4c3a-85f4-a26cefd3ba40)
 
 - In the Boards Manager, search for RP2040. Scroll down to the Raspberry Pi Pico/RP2040 by Earle F Philhower, III entry. Click Install to install it.

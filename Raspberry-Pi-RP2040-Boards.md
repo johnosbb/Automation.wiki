@@ -32,8 +32,11 @@ Offical RP2040
 - In the Ardiouno IDE- select  preferences->settings->additional board manager URLs
 - Add the following ```https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json```
 
+
+
 ![image](https://github.com/user-attachments/assets/bba44e18-2936-4ded-8b18-8a6637970439)
 
+For Tensorflow Lite projects one should use the mbed version:
 
 ![image](https://github.com/user-attachments/assets/f85c83e6-87f6-4c3a-85f4-a26cefd3ba40)
 
@@ -42,7 +45,7 @@ Offical RP2040
 
 ![image](https://github.com/user-attachments/assets/b21ab141-b7b0-4c51-8492-d478e65196e7)
 
-
+Or for Tensorflow Lite projects select the mbed version:
 
 ![image](https://github.com/user-attachments/assets/8c84bc5e-99d6-4001-999f-4d6b6eedffe3)
 

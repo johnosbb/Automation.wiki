@@ -9,6 +9,7 @@
 - [RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)
 - [yolov5 on LuckFox](https://github.com/airockchip/yolov5)
 - [Computer Vision on Pico Max](https://www.youtube.com/watch?v=PdgeH8H5iN0)
+- [RKMPI-example](https://wiki.luckfox.com/Luckfox-Pico/RKMPI-example/)
 
 | Processor | Cortex A7@1.2GHz |
 | -- | -- |

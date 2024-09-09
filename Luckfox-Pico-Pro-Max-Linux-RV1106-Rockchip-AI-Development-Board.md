@@ -125,3 +125,13 @@ iface eth0 inet static
 Use the login 'root' with the password you set in buildroot
 
 ![image](https://github.com/user-attachments/assets/cf6aaf70-0190-4f41-97ac-97e1cfcc2f8e)
+
+
+## RTSP Streaming
+
+### Default URL
+
+```
+rtsp://192.168.1.202/live/0
+```
+

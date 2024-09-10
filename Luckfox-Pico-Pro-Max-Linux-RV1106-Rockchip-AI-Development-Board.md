@@ -136,3 +136,11 @@ Use the login 'root' with the password you set in buildroot
 rtsp://192.168.1.202/live/0
 ```
 
+## OEM Scripts
+
+These can be found in 
+
+```
+/oem/usr/bin
+```
+

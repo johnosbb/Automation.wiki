@@ -144,3 +144,21 @@ These can be found in
 /oem/usr/bin
 ```
 
+## Checking Loaded Modules
+
+````
+[root@luckfox bin]# lsmod
+Module                  Size  Used by    Tainted: G
+rockit                154528 16
+rknpu                  22683  1
+mpp_vcodec            375759  4 rockit
+rga3                   87738  2 rockit
+sc3336                  9940  2
+os04a10                15198  0
+phy_rockchip_csi2_dphy     7674  0
+phy_rockchip_csi2_dphy_hw     8161  0
+video_rkisp           148435  3 rockit
+video_rkcif           130130  3
+rk_dvbm                 5813  2 mpp_vcodec,video_rkisp
+
+```

@@ -51,3 +51,12 @@ The STM32MP1 series is a family of microprocessors developed by STMicroelectroni
 ```
 git clone -b st/2024.02.3 https://github.com/bootlin/buildroot.git
 ```
+
+```
+git clone -b st/2024.02.3 https://github.com/bootlin/buildroot-external-st.git
+```
+
+```
+cd buildroot
+make BR2_EXTERNAL=../buildroot-external-st st_stm32mp157d_dk1_defconfig
+```

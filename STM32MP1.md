@@ -69,7 +69,12 @@ use ST-Link CN11 for serial link for terminal
 
 ![image](https://github.com/user-attachments/assets/e2950a7d-56c6-43e8-9a31-cede124b4258)
 
+![image](https://github.com/user-attachments/assets/54ca9714-23a8-47d6-84f6-38fa1d6090cb)
 
+
+![image](https://github.com/user-attachments/assets/c0229bde-cc47-49b7-b868-260542a40562)
+
+login: root and no password on default build
 
 ## References
 

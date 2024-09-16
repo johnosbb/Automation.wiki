@@ -200,3 +200,10 @@ SET(CMAKE_BUILD_TYPE Release)
 SET(CMAKE_EXE_LINKER_FLAGS "-static-libgcc -static-libstdc++")
 
 ```
+
+## Example Code
+
+There are examples in C for the board runtime in ```./rknn-toolkit2/rknpu2/examples/```. The equivalent host side example is at ```./rknn-toolkit2/rknn_toolkit_lite2/examples/```
+
+More extensive examples are in ```./rknn-toolkit2/examples/```
+

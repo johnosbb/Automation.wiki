@@ -146,7 +146,7 @@ These can be found in
 
 ## Checking Loaded Modules
 
-````
+```
 [root@luckfox bin]# lsmod
 Module                  Size  Used by    Tainted: G
 rockit                154528 16

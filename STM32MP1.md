@@ -62,3 +62,8 @@ make BR2_EXTERNAL=../buildroot-external-st st_stm32mp157d_dk1_defconfig
 ```
 
 You can now run ```make``` or ```make menuconfig```
+
+
+## References
+
+- [User Manual for STM32MP157D-DK1](https://www.st.com/resource/en/user_manual/dm00652742-.pdf)

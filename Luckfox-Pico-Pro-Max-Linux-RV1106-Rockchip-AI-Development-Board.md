@@ -126,6 +126,7 @@ iface eth0 inet static
 ![image](https://github.com/user-attachments/assets/a24d9573-b168-4c06-928a-536a934c0ba3)
 
 A file system overlay for cusomization can be created as shown above.
+I created mine in  ```board/pico_max/overlay/etc/network/interfaces```
 
 ## Samba File Transfer
 

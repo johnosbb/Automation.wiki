@@ -63,6 +63,13 @@ make BR2_EXTERNAL=../buildroot-external-st st_stm32mp157d_dk1_defconfig
 
 You can now run ```make``` or ```make menuconfig```
 
+## Serial Access
+
+use ST-Link CN11 for serial link for terminal
+
+![image](https://github.com/user-attachments/assets/e2950a7d-56c6-43e8-9a31-cede124b4258)
+
+
 
 ## References
 

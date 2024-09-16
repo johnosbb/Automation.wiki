@@ -121,6 +121,11 @@ iface eth0 inet static
     gateway 192.168.1.254
 ```
 
+## File System Overlay
+
+![image](https://github.com/user-attachments/assets/a24d9573-b168-4c06-928a-536a934c0ba3)
+
+A file system overlay for cusomization can be created as shown above.
 
 ## Samba File Transfer
 

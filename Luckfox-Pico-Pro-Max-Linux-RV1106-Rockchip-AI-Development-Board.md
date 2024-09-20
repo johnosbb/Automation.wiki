@@ -174,6 +174,7 @@ rk_dvbm                 5813  2 mpp_vcodec,video_rkisp
 
 # toolchain.cmake
 
+```
 # Set the toolchain prefix
 SET(TOOLCHAIN_PREFIX "/mnt/500GB/luckfox-pico/")
 

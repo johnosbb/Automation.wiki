@@ -214,3 +214,17 @@ There are examples in C for the board runtime in ```./rknn-toolkit2/rknpu2/examp
 
 More extensive examples are in ```./rknn-toolkit2/examples/```
 
+## Demo Code
+
+The board runs a demo program that streams video over an RTSP stream
+
+```
+RkLunch-stop.sh #stops the demo
+RkLunch.sh # starts the demo
+```
+
+### RkLunch.sh
+
+- Checks various init scripts (none of which exist)
+- Checks various symbolic links (none of which exist)
+- Launches rkipc depending on the camera type it finds.

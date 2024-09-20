@@ -233,3 +233,20 @@ killall rkipc
 - Checks various init scripts (none of which exist)
 - Checks various symbolic links (none of which exist)
 - Launches rkipc depending on the camera type it finds.
+
+
+## Examples
+
+### MobileNet Demo
+
+C code for the board
+
+```
+rknn-toolkit2/rknpu2/examples/RV1106_RV1103/rknn_mobilenet_demo
+```
+
+Python Host Side Code
+
+```
+./rknn-toolkit2/rknn-toolkit2/examples/tflite/mobilenet_v1
+```

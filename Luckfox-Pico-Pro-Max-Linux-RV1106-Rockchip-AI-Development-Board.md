@@ -151,6 +151,9 @@ These can be found in
 /oem/usr/bin
 ```
 
+![image](https://github.com/user-attachments/assets/28fcf9b8-bad7-42cf-a985-8f3f97985994)
+
+
 ## Checking Loaded Modules
 
 ```

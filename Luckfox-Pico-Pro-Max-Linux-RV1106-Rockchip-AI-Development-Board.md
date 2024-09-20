@@ -222,6 +222,11 @@ The board runs a demo program that streams video over an RTSP stream
 RkLunch-stop.sh #stops the demo
 RkLunch.sh # starts the demo
 ```
+One cal also use
+
+```
+killall rkipc
+```
 
 ### RkLunch.sh
 

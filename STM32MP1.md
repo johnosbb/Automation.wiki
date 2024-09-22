@@ -151,3 +151,4 @@ echo "Done! $IMAGE_FILE has been written to $SD_CARD."
 ## References
 
 - [User Manual for STM32MP157D-DK1](https://www.st.com/resource/en/user_manual/dm00652742-.pdf)
+- [STM321 Examples](https://github.com/johnosbb/Artificial-intelligence/tree/main/Embedded/STM32)

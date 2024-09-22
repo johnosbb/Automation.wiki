@@ -178,6 +178,8 @@ rk_dvbm                 5813  2 mpp_vcodec,video_rkisp
 # toolchain.cmake
 
 ```
+# toolchain.cmake
+
 # Set the toolchain prefix
 SET(TOOLCHAIN_PREFIX "/mnt/500GB/luckfox-pico/")
 
@@ -200,8 +202,7 @@ SET(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
 SET(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
 
 # Specify the build type (optional)
-#SET(CMAKE_BUILD_TYPE Release)
-SET(CMAKE_BUILD_TYPE Debug)
+SET(CMAKE_BUILD_TYPE Release)
 
 # Specify linker flags if necessary (optional)
 SET(CMAKE_EXE_LINKER_FLAGS "-static-libgcc -static-libstdc++")

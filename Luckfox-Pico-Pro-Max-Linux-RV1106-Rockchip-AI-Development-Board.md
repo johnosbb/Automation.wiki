@@ -208,6 +208,15 @@ SET(CMAKE_EXE_LINKER_FLAGS "-static-libgcc -static-libstdc++")
 
 ```
 
+## Toolchain
+
+
+Defualt Toolchain
+
+```
+../../../tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf
+```
+
 ## Example Code
 
 There are examples in C for the board runtime in ```./rknn-toolkit2/rknpu2/examples/```. The equivalent host side example is at ```./rknn-toolkit2/rknn_toolkit_lite2/examples/```

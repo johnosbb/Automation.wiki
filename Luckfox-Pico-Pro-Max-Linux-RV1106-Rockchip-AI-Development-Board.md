@@ -216,6 +216,10 @@ Defualt Toolchain
 ```
 ../../../tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf
 ```
+C Library
+
+![image](https://github.com/user-attachments/assets/6eb78bd8-4c81-45fd-8d53-54226394fcd4)
+
 
 ## Example Code
 

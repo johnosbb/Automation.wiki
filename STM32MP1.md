@@ -61,7 +61,9 @@ cd buildroot
 make BR2_EXTERNAL=../buildroot-external-st st_stm32mp157d_dk1_defconfig
 ```
 
-You can now run ```make``` or ```make menuconfig```
+If you are in a Conda environment do a ```conda deactivate``` to unset any environment variables
+
+You can now run ```make``` or ```make menuconfig``` in the buildroot ( not the buildroot-external-st ) directory.
 
 ## Serial Access
 

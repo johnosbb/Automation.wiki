@@ -8,5 +8,5 @@
 ![image](https://github.com/user-attachments/assets/461cb2d6-cf53-4902-952a-c0e74b26a6ce)
 
 
-Series
-[ESP32-S](https://www.digikey.ie/en/products/result?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAG4B2aWehA9lANrgAMAnAEwDMArCALqEAOAFyggQAX3FA)
+## References
+- [ESP32-S](https://www.digikey.ie/en/products/result?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAG4B2aWehA9lANrgAMAnAEwDMArCALqEAOAFyggQAX3FA)

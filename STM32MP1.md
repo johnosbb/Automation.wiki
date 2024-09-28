@@ -163,6 +163,9 @@ According to the block diagram in Figure 3 of the board user manual, the I2C1 bu
 
 We can use the I2C5 bus, through the Arduino connector CN13. Pin 9 can be used to connect the data signal of a sensor, and pin 10 can be used to connect the clock signal of a sensor.
 
+![image](https://github.com/user-attachments/assets/7969a2fe-699f-4180-838d-cb7f19365600)
+
+
 ## References
 
 - [User Manual for STM32MP157D-DK1](https://www.st.com/resource/en/user_manual/dm00652742-.pdf)

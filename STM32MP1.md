@@ -159,6 +159,9 @@ Section 7.16 of the board user manual documents the pin-out for these connectors
 
 ![image](https://github.com/user-attachments/assets/d20e7067-3666-4016-ab05-012488118d57)
 
+According to the block diagram in Figure 3 of the board user manual, the I2C1 bus is already used to connect the touchscreen, the USB hub, the audio codec and the HDMI transceiver. However, I2C5 doesn’t seem to be used at all. In addition, with the screen mounted on the Discovery board, the CN2 connector is beneath the screen, which makes it a bit more difficult to use than the Arduino connectors on the back side.
+
+We can use the I2C5 bus, through the Arduino connector CN13. Pin 9 can be used to connect the data signal of a sensor, and pin 10 can be used to connect the clock signal of a sensor.
 
 ## References
 

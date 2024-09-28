@@ -148,7 +148,20 @@ sync
 echo "Done! $IMAGE_FILE has been written to $SD_CARD."
 ```
 
+## GPIO
+### Arduino connectors
+
+Connectors CN13, CN14, CN16, CN17 are female connectors on the back side of the board. They are compatible in pin-out and form-factor with the Arduino connector:
+
+![image](https://github.com/user-attachments/assets/681f040e-2b12-4906-9c59-1f10650fb071)
+
+Section 7.16 of the board user manual documents the pin-out for these connectors. There is one I2C bus available as well in CN13, through the I2C5_SDA (pin 9) and I2C5_SCL (pin 10) signals.
+
+![image](https://github.com/user-attachments/assets/d20e7067-3666-4016-ab05-012488118d57)
+
+
 ## References
 
 - [User Manual for STM32MP157D-DK1](https://www.st.com/resource/en/user_manual/dm00652742-.pdf)
 - [STM321 Examples](https://github.com/johnosbb/Artificial-intelligence/tree/main/Embedded/STM32)
+- [Building a linux-system for the stm32mp1](https://bootlin.com/blog/building-a-linux-system-for-the-stm32mp1-connecting-an-i2c-sensor/)

@@ -254,6 +254,26 @@ killall rkipc
 
 ### MobileNet Demo
 
+MobileNet-Demo refers to a demonstration or implementation of MobileNet, a lightweight deep learning model architecture designed for mobile and edge devices. MobileNet models are known for their efficiency and low computational cost while maintaining high accuracy in various computer vision tasks like image classification, object detection, and segmentation.
+
+MobileNet is optimized for use on devices with limited processing power and memory. It can be used to perform inference tasks in real-time, making it suitable for applications like augmented reality (AR), robotics, or live video analysis. and is efficient enough to run on smartphones and embedded devices without needing high-end GPUs or cloud-based infrastructure.
+
+#### MobileNet Architecture
+
+MobileNet is a family of models designed by Google for mobile and embedded devices, optimized to run efficiently on hardware with limited resources (such as mobile phones, IoT devices, and other low-power hardware).
+
+The architecture uses depthwise separable convolutions, which reduce the number of parameters and computational requirements compared to traditional convolutions.
+
+MobileNet provides different versions such as MobileNetV1, MobileNetV2, and MobileNetV3, with each successive version offering better performance, accuracy, and efficiency.
+
+### Use Cases
+
+Image Classification: Identifying objects or scenes in images with MobileNet on mobile devices.
+Object Detection: Detecting and classifying multiple objects in an image or video stream.
+Segmentation: Dividing an image into regions for understanding its structure.
+On-device AI: MobileNet is ideal for edge AI where on-device processing is necessary, reducing the need for constant cloud communication.
+
+
 C code for the board
 
 ```
@@ -265,3 +285,11 @@ Python Host Side Code
 ```
 ./rknn-toolkit2/rknn-toolkit2/examples/tflite/mobilenet_v1
 ```
+
+### Yolo5 Demo
+C code for the board is in
+
+``
+./rknn-toolkit2/rknpu2/examples/RV1106_RV1103/rknn_yolov5_demo`
+```
+

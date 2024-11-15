@@ -154,6 +154,11 @@ These can be found in
 
 ![image](https://github.com/user-attachments/assets/e655d560-cdec-4932-b26c-83a90100986e)
 
+## Serial Access
+
+![image](https://github.com/user-attachments/assets/1898c095-cad8-4a61-8ec0-295c7eb2bf3b)
+
+Login as root and use the luckfox password you configured in buildroot.
 
 ## Checking Loaded Modules
 

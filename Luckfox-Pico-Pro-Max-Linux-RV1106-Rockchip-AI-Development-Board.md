@@ -30,8 +30,6 @@
 
 Serial connection is via an FTDI connector with the connections shown below
 
-![image](https://github.com/user-attachments/assets/69523db8-9f0d-4ee3-a952-5b9e26787098)
-
 ![image](https://github.com/user-attachments/assets/4eaf71a0-38a8-43e6-96a0-64bf2b1e5828)
 
 ![image](https://github.com/user-attachments/assets/6e06a74b-499d-40c2-847c-25092123e930)
@@ -39,11 +37,13 @@ Serial connection is via an FTDI connector with the connections shown below
 ## Serial Access via Putty
 
 ![image](https://github.com/user-attachments/assets/1898c095-cad8-4a61-8ec0-295c7eb2bf3b)
+
 Login as root and use the luckfox password you configured in buildroot.
 
 ## SSH Access via Putty
 
 ![image](https://github.com/user-attachments/assets/2b519bd6-3067-4044-8f53-2066bbfb8898)
+
 Login as root and use the luckfox password you configured in buildroot.
 
 

@@ -12,6 +12,7 @@
 - [RKMPI-example](https://wiki.luckfox.com/Luckfox-Pico/RKMPI-example/)
 - [Rockchip RKNPU User Guide](https://github.com/luckfox-eng29/luckfox_pico_rknn_example/blob/master/doc/02_Rockchip_RKNPU_User_Guide_RKNN_SDK_V1.6.0_EN.pdf)
 - [How to Change the RK YOLOv5 Demo to Capture-Real Images](https://www.instructables.com/How-to-Change-the-RK-YOLOv5-Demo-to-Capture-Real-t/)
+- [Rockchip RV1106 User Manual GPIO](https://github.com/LuckfoxTECH/luckfox-pico/files/13838397/Rockchip_RV1106_User_Manual_GPIO.pdf)
 
 | Processor | Cortex A7@1.2GHz |
 | -- | -- |

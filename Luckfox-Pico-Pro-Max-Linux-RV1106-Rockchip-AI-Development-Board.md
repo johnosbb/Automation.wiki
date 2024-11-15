@@ -28,8 +28,12 @@
 
 ## Serial Connections
 
+
 Serial connection is via an FTDI connector with the connections shown below
 
+## SSH Connection
+
+![image](https://github.com/user-attachments/assets/69523db8-9f0d-4ee3-a952-5b9e26787098)
 
 ![image](https://github.com/user-attachments/assets/4eaf71a0-38a8-43e6-96a0-64bf2b1e5828)
 

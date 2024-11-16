@@ -3,6 +3,7 @@
 ## SSD1306 I2C Yellow Blue White LCD
 
 - [0.96" OLED SSD1306 I2C IIC SPI Serial 128X64 LCD Display Yellow Blue White LCD](https://www.ebay.ie/itm/175953137914?var=475377492258)
+- [Youtube Tutorial](https://www.youtube.com/watch?app=desktop&v=m67vZaXu0zY&t=8s)
 - 0.96 Inch OLED Module for showing graphical & textual information directly on your micro-controller projects.
 - Embedded Driver IC: SSD1306. Communication: I2C/IIC Interface
 - Resolution: 128 x 64, View angle: > 160°, Support voltage: 3.3V-5V DC, Power consumption: 0.04W during normal operation, full screen lit 0.08W

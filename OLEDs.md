@@ -9,7 +9,8 @@
 - 0.96 Inch OLED Module for showing graphical & textual information directly on your micro-controller projects.
 - Embedded Driver IC: SSD1306. Communication: I2C/IIC Interface
 - Resolution: 128 x 64, View angle: > 160°, Support voltage: 3.3V-5V DC, Power consumption: 0.04W during normal operation, full screen lit 0.08W
-- [Hello World Example](https://github.com/johnosbb/Automation/tree/master/OLEDs/Code_Examples/u8g2_ssd1306_I2C_Yellow_Blue_White_LCD)
+- [Graphics Test Example](https://github.com/johnosbb/Automation/tree/master/OLEDs/Code_Examples/u8g2_ssd1306_I2C_Yellow_Blue_White_LCD)
+- [Hello World Example](https://github.com/johnosbb/Automation/blob/master/OLEDs/Code_Examples/PrintHelloWorld_sdd1306_I2C_yellow_blue/PrintHelloWorld_sdd1306_I2C_yellow_blue.ino)
 
 ## Reference Code
 

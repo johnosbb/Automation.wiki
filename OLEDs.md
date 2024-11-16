@@ -2,7 +2,7 @@
 
 ## SSD1306 I2C Yellow Blue White LCD
 
-![image](https://github.com/user-attachments/assets/7fb7434a-569e-417f-8b75-8881ed006457)
+![image](https://github.com/user-attachments/assets/f9c1b134-882c-419e-9a42-f46cf0613ee2)
 
 - [0.96" OLED SSD1306 I2C IIC SPI Serial 128X64 LCD Display Yellow Blue White LCD](https://www.ebay.ie/itm/175953137914?var=475377492258)
 - [Youtube Tutorial](https://www.youtube.com/watch?app=desktop&v=m67vZaXu0zY&t=8s)
@@ -338,9 +338,9 @@ void loop(void) {
 
 ## I2C 0.91"128x32 White OLED
 
-![image](https://github.com/user-attachments/assets/f9c1b134-882c-419e-9a42-f46cf0613ee2)
 
 
+![image](https://github.com/user-attachments/assets/7fb7434a-569e-417f-8b75-8881ed006457)
 
 
 - IIC I2C 0.91"128x32 White OLED LCD Display Module 3.3v 5v FOR AVR STM32 Arduino

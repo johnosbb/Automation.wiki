@@ -332,3 +332,51 @@ void loop(void) {
 
 }
 ```
+
+
+## I2C 0.91"128x32 White OLED
+
+![image](https://github.com/user-attachments/assets/f9c1b134-882c-419e-9a42-f46cf0613ee2)
+
+
+![image](https://github.com/user-attachments/assets/7fb7434a-569e-417f-8b75-8881ed006457)
+
+- IIC I2C 0.91"128x32 White OLED LCD Display Module 3.3v 5v FOR AVR STM32 Arduino
+
+```c
+#include <U8g2lib.h> // https://github.com/olikraus/u8g2/blob/master/doc/faq.txt#L167 how to reduce memory
+
+
+
+U8G2_SSD1306_128X32_UNIVISION_F_HW_I2C u8g2(U8G2_R0);  // assumes I2C
+
+
+void printMessageR(char * str)
+{
+  u8g2.clearBuffer();	// clear the internal memory
+  u8g2.setFont(u8g2_font_ncenR08_tr);
+  u8g2.setCursor(4, 28);
+  u8g2.print(str);
+  u8g2.sendBuffer();
+}
+
+
+void printMessageF(const __FlashStringHelper* str)
+{
+  u8g2.clearBuffer();	/ clear the internal memory
+  u8g2.setFont(u8g2_font_ncenR12_tr);
+  u8g2.setCursor(4, 28);
+  //u8g2.print(F("Snoop Dog"));	// write something to the internal memory at cursor location x=4,y=28
+  u8g2.print(str);
+  u8g2.sendBuffer();
+}
+
+void setup() {
+  u8g2.begin();
+  Serial.begin(9600);
+  printMessageF(F("This is a test"));
+
+}
+
+
+```

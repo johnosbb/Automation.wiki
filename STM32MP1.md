@@ -78,6 +78,9 @@ use ST-Link CN11 for serial link for terminal
 
 login: root and no password on default build
 
+## SSH Access
+
+Use IP 192.168.1.203 with a login of root similar password.
 
 ## Programming SDCard
 

@@ -81,12 +81,16 @@ login: root and no password on default build
 ## SSH Access
 
 Use IP 192.168.1.203 with a login of root similar password.
+
 Make sure ssh access is set up in ```/etc/ssh/sshd_config```
 
 ```
 PermitRootLogin yes
 PasswordAuthentication yes
 ```
+To make this change permanent, add a cusomized sshd_config file to the overlay:
+
+```/mnt/500GB/STM32MP157D/buildroot-external-st/board/stmicroelectronics/stm32mp1/overlay/etc/ssh```
 
 ## Programming SDCard
 

@@ -81,6 +81,12 @@ login: root and no password on default build
 ## SSH Access
 
 Use IP 192.168.1.203 with a login of root similar password.
+Make sure ssh access is set up in ```/etc/ssh/sshd_config```
+
+```
+PermitRootLogin yes
+PasswordAuthentication yes
+```
 
 ## Programming SDCard
 

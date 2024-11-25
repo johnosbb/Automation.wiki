@@ -160,6 +160,19 @@ sync
 
 echo "Done! $IMAGE_FILE has been written to $SD_CARD."
 ```
+## Adding a Data PArtition to the Card
+
+Using GParted, proceed as shown below:
+
+![image](https://github.com/user-attachments/assets/1177796d-f39b-4fe3-85d0-eff22edeb46b)
+
+![image](https://github.com/user-attachments/assets/9c042214-1af5-4115-baea-8042874c9ed1)
+
+![image](https://github.com/user-attachments/assets/496fa9e7-ff5c-4a2d-b21d-77a2b5b8102f)
+
+
+![image](https://github.com/user-attachments/assets/42ee7ced-056d-4391-a5a8-c79352136f50)
+
 
 ## GPIO
 ### Arduino connectors

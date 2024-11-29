@@ -409,6 +409,17 @@ void setup() {
 - VCC: 3.3V~5V
 
 
+
+__Note__: The device can also be converted to operate as a SPI device: See [here](https://www.youtube.com/watch?v=nTV6jWhIPfk)
+
+![image](https://github.com/user-attachments/assets/c9876402-76de-417b-81d5-a4ad8267bc9e)
+
+There are different versions of the board, so check against the images above.
+
+After conversion D0 and D1 will correspond to SCL and SDA
+
+
+
 ```
 #include <SPI.h>
 #include <Wire.h>

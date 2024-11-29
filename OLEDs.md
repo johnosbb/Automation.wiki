@@ -388,6 +388,10 @@ void setup() {
 
 ![image](https://github.com/user-attachments/assets/aacb6325-6a82-468e-a55a-75c4b384fd34)
 
+
+![image](https://github.com/user-attachments/assets/ca67fb63-4fd8-4da3-bab3-e5b6e1e8df20)
+
+
 ### Features:
 
 - OLED self-luminous, no backlight

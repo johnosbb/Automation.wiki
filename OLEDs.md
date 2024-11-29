@@ -386,20 +386,23 @@ void setup() {
 
 ## 0.96" OLED SSD1306 I2C IIC SPI Serial 128X64 LCD Display Yellow Blue White LCD
 
-Features:
-OLED self-luminous, no backlight
-Size: 0.96”
-Driver IC: SSD1306
-Voltage: 3.3V-5V DC
-Viewing angle: > 160°
-High resolution: 128 x 64
-Working Temperature: -30°C~70°C
-Display: 2 rows of yellow, 6 rows of blue,White,Blue
-Module Size: 27mmx 27mm x 4mm
-Screen material: glass, need good protection
-SPI Interface:
-GND: Ground
-VCC: 3.3V~5V
+![image](https://github.com/user-attachments/assets/aacb6325-6a82-468e-a55a-75c4b384fd34)
+
+### Features:
+
+- OLED self-luminous, no backlight
+- Size: 0.96”
+- Driver IC: SSD1306
+- Voltage: 3.3V-5V DC
+- Viewing angle: > 160°
+- High resolution: 128 x 64
+- Working Temperature: -30°C~70°C
+- Display: 2 rows of yellow, 6 rows of blue,White,Blue
+- Module Size: 27mmx 27mm x 4mm
+- Screen material: glass, need good protection
+- SPI Interface:
+- GND: Ground
+- VCC: 3.3V~5V
 
 
 ```
@@ -848,4 +851,4 @@ void testanimate(const uint8_t *bitmap, uint8_t w, uint8_t h) {
 ```
 
 
-![image](https://github.com/user-attachments/assets/aacb6325-6a82-468e-a55a-75c4b384fd34)
+

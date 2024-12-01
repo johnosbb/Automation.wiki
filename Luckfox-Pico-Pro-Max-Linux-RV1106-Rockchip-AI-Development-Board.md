@@ -142,6 +142,8 @@ iface eth0 inet static
     gateway 192.168.1.254
 ```
 
+One has to disable the S21appinit script in ```luckfox-pico/output/out/rootfs_uclibc_rv1106/etc/init.d``` in order to stop the RKLunch.sh script starting udhcpc and overriding the static assignment.
+
 ## File System Overlay
 
 ![image](https://github.com/user-attachments/assets/a24d9573-b168-4c06-928a-536a934c0ba3)

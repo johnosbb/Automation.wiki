@@ -84,6 +84,14 @@ source env_install_toolchain.sh
 ```
 
 
+To regenerate the RootfS
+
+```
+./build.sh clean rootfs
+./build.sh rootfs
+./build.sh firmware
+```
+
 For busybox, in the directory sysdrv/source/buildroot/buildroot-2023.02.6
 
 ```

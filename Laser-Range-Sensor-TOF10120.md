@@ -3,6 +3,7 @@
 ![image](https://github.com/user-attachments/assets/51ffac67-1095-477b-b7ac-fd1bb53ca3bc)
 
 
+__Note__: Sensors from Ali Express are unstable and unusable
 
 - The sensor has a serial IO and I2C.
 

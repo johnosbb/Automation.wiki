@@ -33,72 +33,51 @@ I2C address: 0x52
 ## Sample Code
 
 ```c
-/* This code is to use with ToF10120 and LCD i²c to measure distance in (mm) and shows it on the LCD screen
+/* This code is to use with ToF10120 to measure distance in (mm) and shows it on the Serial monitor using I²c interface
 * Modified and adapted from a code found on a Chinese website
-* Refer to www.SurtrTech.com for more details
+* Refer to [http://www.SurtrTech.com](http://www.surtrtech.com/?_gl=1*vh9ig*_ga*MTA1MDYyODM1MS4xNzMzNDA4ODg0*_ga_S6EP086M36*MTczMzQwODg4My4xLjAuMTczMzQwODg4My42MC4wLjA.) for more details
 */
-
+ 
 #include <Wire.h>
-#include <LiquidCrystal_I2C.h>
-
-
-#define I2C_ADDR 0x27 //I2C address, you should use the code to scan the address first (0x27) here
-#define BACKLIGHT_PIN 3 // Declaring LCD Pins
-#define En_pin 2
-#define Rw_pin 1
-#define Rs_pin 0
-#define D4_pin 4
-#define D5_pin 5
-#define D6_pin 6
-#define D7_pin 7
-
+ 
 unsigned char ok_flag;
 unsigned char fail_flag;
-
+ 
 unsigned short lenth_val = 0;
 unsigned char i2c_rx_buf[16];
 unsigned char dirsend_flag=0;
-
-LiquidCrystal_I2C lcd(I2C_ADDR,En_pin,Rw_pin,Rs_pin,D4_pin,D5_pin,D6_pin,D7_pin);
-
+ 
+ 
 void setup() {
 Wire.begin();
 Serial.begin(9600,SERIAL_8N1);
 printf_begin();
-lcd.begin (16,2);
-lcd.setBacklightPin(BACKLIGHT_PIN,POSITIVE);
-lcd.setBacklight(HIGH); //Lighting backlight
-lcd.home ();
-
+ 
 }
-
+ 
 void loop() {
-
-
+ 
+ 
 int x=ReadDistance();
-Serial.println(x);
-lcd.clear();
-lcd.print(x);
-lcd.setCursor(0,5);
-lcd.print("mm");
-delay(500);
-
+Serial.print(x);
+Serial.println(" mm");
+ 
 }
-
+ 
 int serial_putc( char c, struct __file * )
 {
 Serial.write( c );
 return c;
 }
-
+ 
 void printf_begin(void)
 {
 fdevopen( &serial_putc, 0 );
 }
-
-
-
-
+ 
+ 
+ 
+ 
 void SensorRead(unsigned char addr,unsigned char* datbuf,unsigned char cnt)
 {
 unsigned short result=0;
@@ -118,7 +97,7 @@ if (cnt <= Wire.available()) { // if two bytes were received
 *datbuf++ = Wire.read(); // receive low byte as lower 8 bits
 }
 }
-
+ 
 int ReadDistance(){
 SensorRead(0x00,i2c_rx_buf,2);
 lenth_val=i2c_rx_buf[0];
@@ -127,8 +106,6 @@ lenth_val|=i2c_rx_buf[1];
 delay(300);
 return lenth_val;
 }
-
-
 ```
 ## References
 

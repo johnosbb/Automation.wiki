@@ -25,3 +25,11 @@ With this very small TOF10120 Time-of-Flight sensor you can easily measure a dis
 - 5 SDA: I2C data signal
 - 6 SCL: I2C clock signal
 
+## Details
+
+I2C address: 0x52
+
+## References
+
+- [Tutorial](https://www.google.com/search?q=laser+ranging+module+arduino&oq=laser+ranging+module+arduino&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yCAgCEAAYFhgeMggIAxAAGBYYHjINCAQQABiGAxiABBiKBTINCAUQABiGAxiABBiKBTIKCAYQABiABBiiBDIKCAcQABiABBiiBDIKCAgQABiABBiiBNIBCTg1OTBqMGoxNagCCLACAQ&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:cd8cd30e,vid:NUnLAhKcpl0,st:0)
+

@@ -55,7 +55,7 @@ SoftwareSerial GPSSerial(10, 11); //(RX, TX) check correct pin assignments.
 // VCC         ----   5V
 // GND         ----   GND
 // RXD         ----   NOT CONNECT
-// TXD         ----   RX (D0)
+// TXD         ----   RX (Pin 10) for Soft Serial
 // PPS         ----   NOT CONNECT
 //--------------------------------------
 #define GPRMC_TERM "$GPRMC,"		//Defines the instruction to be parsed, and it contains positioning and time information

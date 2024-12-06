@@ -16,7 +16,28 @@ This is a compact GPS module made by open-smart and utilises the GT-U7 GPS recei
 - Module dimensions: 27.5 x 26.5 x 4mm
 - Antenna dimensions: 15.3 x 15.3 x 6.8mm
 
+__Note__:  It can take up to 15 minutes for a factory fresh GPS unit to obtain a cold start fix.
 
+
+To debug issues you can use the following code:
+
+```
+#include <SoftwareSerial.h>
+
+SoftwareSerial mySerial(10, 11); //(RX, TX) check correct pin assignments.
+
+void setup() {
+  mySerial.begin(9600);
+  Serial.begin(9600);
+  Serial.println("GPS start");
+}
+
+void loop() {
+  while (mySerial.available()) {
+    Serial.write(mySerial.read());
+  }
+}
+```
 
 ## References
 

@@ -17,13 +17,15 @@ With this very small TOF10120 Time-of-Flight sensor you can easily measure a dis
 
 ## Pinout:
 
-- 1 GND: Ground
-- 2 VDD: 3.3-5V DC
-- 3 RXD: TTL input
-- 4 TXD: TTL output
-- 5 SDA: I2C data signal
-- 6 SCL: I2C clock signal
+![image](https://github.com/user-attachments/assets/05757d6c-0ca4-451e-b2a1-d8cc163d3981)
 
+
+- 1 VIN: 3.3-5V DC 
+- 2 GND: Ground
+- 3 SDA: I2C data signal
+- 4 SCL: I2C clock signal
+- 3 INT: TTL ouput
+- 4 SHUT: TTL input
 ## Details
 
 I2C address: 0x52

@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/51ffac67-1095-477b-b7ac-fd1bb53ca3bc)
 
 
-- The sensor has a serial IO and I2C.
+- The sensor has I2C Comms Only.
 
 With this very small TOF10120 Time-of-Flight sensor you can easily measure a distance using the reflection of light.
 

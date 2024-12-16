@@ -1,7 +1,7 @@
 # Arduino Nano
 
 
-![image](https://github.com/user-attachments/assets/d772b5d4-6b56-4458-bcb5-5d2f7c7ba967)
+![image](https://github.com/user-attachments/assets/45a2bb3c-8588-4f4c-8ddd-93c2d93f8afb)
 
 
 ## Specification

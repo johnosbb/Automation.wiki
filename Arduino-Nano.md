@@ -27,3 +27,6 @@
 | Product Code               | A000005                                     |
 
 
+## References
+
+- [Arduino Documentation](https://docs.arduino.cc/hardware/nano/)

@@ -29,3 +29,8 @@
 - Height: 64mm
 - Operating temperature: -20...60°C
 - Keypad colour: black
+
+
+## References
+
+- [Wiring and Setup](https://www.circuitbasics.com/how-to-set-up-a-keypad-on-an-arduino/)

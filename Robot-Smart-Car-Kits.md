@@ -4,6 +4,11 @@
 
 ![image](https://github.com/user-attachments/assets/75035221-ecad-4a2e-8ab2-605d98e1b420)
 
+## Encoder References
+
+- [How to use encoders (Optical, Hall Effect, Quadrature)](https://www.youtube.com/watch?v=dMBrR4gDi3s)
+- [Control DC Motor With Encoder Optical Sensor Module FC-03](instructables.com/Control-DC-Motor-With-Encoder-Optical-Sensor-Modul/)
+- [Control DC Motor With Encoder Optical Sensor Module FC-03](https://www.youtube.com/watch?v=eJsbutB53mM)
 
 ## Reference
 
@@ -12,8 +17,7 @@
 - [Robot Car Starter Kit Lesson 1: Install UNO R3 Board and Motors on Chassis](https://www.youtube.com/watch?v=9ETsbyjzD98)
 - [How to use the L298N Motor Driver with Arduino](https://www.youtube.com/watch?v=E2sTbpFsvXI)
 - [How to control a DC motor with L298N driver and Arduino Uno](https://www.youtube.com/watch?v=Ey4xoG970Go)
-- [Control DC Motor With Encoder Optical Sensor Module FC-03](instructables.com/Control-DC-Motor-With-Encoder-Optical-Sensor-Modul/)
-- [Control DC Motor With Encoder Optical Sensor Module FC-03](https://www.youtube.com/watch?v=eJsbutB53mM)
+
 
 
 ## Parts

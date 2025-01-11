@@ -153,7 +153,7 @@ BR2_PACKAGE_HOST_DTC=y
 ```
 ## Output Image Components
 
-The Image output fromthe build system can be found in:
+The Image output from the build system can be found in:
 
 ```
 luckfox-pico/out/image
@@ -212,6 +212,8 @@ iface eth0 inet static
 ```
 
 One has to disable the S21appinit script in ```luckfox-pico/output/out/rootfs_uclibc_rv1106/etc/init.d``` in order to stop the RKLunch.sh script starting udhcpc and overriding the static assignment.
+
+We can also disable udhcp in the busybox menuconfig in buildroot. This will allow our static interfaces file determine the network settings.
 
 ## File System Overlay
 

@@ -151,6 +151,18 @@ BR2_PACKAGE_NANO=y
 BR2_PACKAGE_DARKNET_EMBEDDED=y
 BR2_PACKAGE_HOST_DTC=y
 ```
+## Output Image Components
+
+The Image output fromthe build system can be found in:
+
+```
+luckfox-pico/out/image
+```
+
+```
+boot.img  download.bin  env.img  idblock.img  oem.img  rootfs.img  sd_update.txt  tftp_update.txt  uboot.img  update.img  userdata.img
+```
+
 
 ## Creating the SD Card
 

@@ -166,6 +166,8 @@ boot.img  download.bin  env.img  idblock.img  oem.img  rootfs.img  sd_update.txt
 
 ## Creating the SD Card
 
+On Windows we use the application: SocToolKit.exe in SocTooKit to download the image.
+
 
 ![image](https://github.com/user-attachments/assets/0563d5a8-77f7-4cc2-be8e-98203341ad51)
 

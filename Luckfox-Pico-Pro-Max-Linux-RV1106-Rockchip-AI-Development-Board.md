@@ -404,3 +404,59 @@ C code for the board is in
 ./rknn-toolkit2/rknpu2/examples/RV1106_RV1103/rknn_yolov5_demo`
 ```
 
+## Kernel Dependencies
+
+```
+insmod rknpu.ko
+```
+## Dependencies
+
+- The demo currently requires a directory ```model``` which contains the list of object classes: ```coco_80_labels_list.txt model ```
+- Command Line: ```./rknn_yolov5_demo yolov5s-640-640.rknn bus.jpg ```
+- Expected output:
+
+```
+Initialised Model Successfully
+rknn_api/rknnrt version: 1.4.1b9 (09eb4be80@2022-10-19T09:51:39), driver version: 0.8.2
+model input num: 1, output num: 3
+input tensors:
+  index=0, name=images, n_dims=4, dims=[1, 640, 640, 3], n_elems=1228800, size=1228800, fmt=NHWC, type=INT8, qnt_type=AFFINE, zp=-128, scale=0.003922
+output tensors:
+  index=0, name=output, n_dims=4, dims=[1, 80, 80, 255], n_elems=1632000, size=1632000, fmt=NHWC, type=INT8, qnt_type=AFFINE, zp=-128, scale=0.003860
+  index=1, name=283, n_dims=4, dims=[1, 40, 40, 255], n_elems=408000, size=408000, fmt=NHWC, type=INT8, qnt_type=AFFINE, zp=-128, scale=0.003922
+  index=2, name=285, n_dims=4, dims=[1, 20, 20, 255], n_elems=102000, size=102000, fmt=NHWC, type=INT8, qnt_type=AFFINE, zp=-128, scale=0.003915
+custom string:
+Our model requires NHWC format with height=640,width=640,channels=3
+Our image loaded with height=640,width=640,channels=3
+Loaded input data from path : bus.jpg
+Creating tensor input memory
+Copying input data to input tensor memory: width =640, stride=640
+Creating tensor output memory
+Setting tensor input memory
+Setting tensor output memory
+Begin perf ...
+   0: Elapse Time = 80.04ms, FPS = 12.49
+model is NHWC input format
+Post processing data
+Confidence Threshold: 0.250000
+Non-Maximum Suppression (NMS) Threshold: 0.250000
+Scale Width: : 1.000000 Scale Height 1.000000
+Loading labels
+loadLabelName ./model/coco_80_labels_list.txt
+Valid Count for Stride 8 : 0
+Valid Count for Stride 16 : 13
+Valid Count for Stride 32 : 35
+result  0: ( 208,  244,  286,  506), person
+result  3: ( 479,  238,  560,  526), person
+result  8: ( 110,  236,  230,  535), person
+result 21: (  94,  130,  553,  464), bus
+result 42: (  79,  354,  122,  516), person
+person @ (208 244 286 506) 0.884136
+person @ (479 238 560 526) 0.863766
+person @ (110 236 230 535) 0.832498
+bus @ (94 130 553 464) 0.697389
+person @ (79 354 122 516) 0.349307
+Releasing rknn memory
+
+```
+

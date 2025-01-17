@@ -4,6 +4,12 @@
 
 ![image](https://github.com/user-attachments/assets/75035221-ecad-4a2e-8ab2-605d98e1b420)
 
+
+## Layout and Wiring
+
+![image](https://github.com/user-attachments/assets/bbe6bae8-5c6a-412a-a45d-bbdbf8988ae8)
+
+
 ## Encoder References
 
 - [How to use encoders (Optical, Hall Effect, Quadrature)](https://www.youtube.com/watch?v=dMBrR4gDi3s)

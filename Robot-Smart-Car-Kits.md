@@ -9,6 +9,9 @@
 
 ![image](https://github.com/user-attachments/assets/bbe6bae8-5c6a-412a-a45d-bbdbf8988ae8)
 
+## PWM Guide
+
+- [ESP32 Tutorial](https://lastminuteengineers.com/esp32-pwm-tutorial/)
 
 ## Encoder References
 

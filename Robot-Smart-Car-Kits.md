@@ -12,6 +12,7 @@
 ## PWM Guide
 
 - [ESP32 Tutorial](https://lastminuteengineers.com/esp32-pwm-tutorial/)
+- [Motor Control Pulse Width Modulator (MCPWM)](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/mcpwm.html)
 
 ## Encoder References
 

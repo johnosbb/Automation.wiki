@@ -13,7 +13,7 @@
 
 - [ESP32 Tutorial](https://lastminuteengineers.com/esp32-pwm-tutorial/)
 - [Motor Control Pulse Width Modulator (MCPWM)](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/mcpwm.html)
-
+- [ESP32 with DC Motor and L298N Motor Driver – Control Speed and Direction](https://randomnerdtutorials.com/esp32-dc-motor-l298n-motor-driver-control-speed-direction/)
 ## Encoder References
 
 - [How to use encoders (Optical, Hall Effect, Quadrature)](https://www.youtube.com/watch?v=dMBrR4gDi3s)

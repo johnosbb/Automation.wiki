@@ -348,6 +348,13 @@ More extensive examples are in ```./rknn-toolkit2/examples/```
 export LUCKFOX_SDK_PATH=/mnt/500GB/luckfox-pico/
 ./build.sh
 ```
+The source for the example is in:
+
+```
+example/luckfox_pico_rtsp_yolov5/src
+```
+
+
 
 ## Demo Code
 

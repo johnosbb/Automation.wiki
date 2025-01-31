@@ -340,6 +340,10 @@ There are examples in C for the board runtime in ```./rknn-toolkit2/rknpu2/examp
 
 More extensive examples are in ```./rknn-toolkit2/examples/```
 
+## Streaming Examples
+
+- Clone the repo [luckfox_pico_rkmpi_example](https://github.com/LuckfoxTECH/luckfox_pico_rkmpi_example)
+
 ## Demo Code
 
 The board runs a demo program that streams video over an RTSP stream

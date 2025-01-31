@@ -344,6 +344,11 @@ More extensive examples are in ```./rknn-toolkit2/examples/```
 
 - Clone the repo [luckfox_pico_rkmpi_example](https://github.com/LuckfoxTECH/luckfox_pico_rkmpi_example)
 
+```
+export LUCKFOX_SDK_PATH=/mnt/500GB/luckfox-pico/
+./build.sh
+```
+
 ## Demo Code
 
 The board runs a demo program that streams video over an RTSP stream

@@ -354,6 +354,7 @@ The source for the example is in:
 example/luckfox_pico_rtsp_yolov5/src
 ```
 
+Documentation is [here](https://wiki.luckfox.com/Luckfox-Pico/Luckfox-Pico-RV1106/Luckfox-Pico-Ultra-W/Luckfox-Pico-GPIO/RKMPI-example/)
 
 
 ## Demo Code

@@ -3,7 +3,7 @@
 
 ## HX1838
 
-```
+
 | Key  | Code   |
 |------|--------|
 | PWR  | FF629D |
@@ -26,7 +26,8 @@
 | 7    | FF42BD |
 | 8    | FF48B5 |
 | 9    | FF52AD |
-```
+
+![image](https://github.com/user-attachments/assets/20d6703d-4d5f-4e9d-a176-f09bb1731b25)
 
 ## References
 

@@ -1,5 +1,33 @@
 # IR Receivers
 
+
+## HX1838
+
+```
+| Key  | Code   |
+|------|--------|
+| PWR  | FF629D |
+| CH   | FFE21D |
+| \|<< | FF22DD |
+| >\|  | FFC23D |
+| >>\| | FF02FD |
+| -    | FFE01F |
+| Plus | FFA857 |
+| EQ   | FF906F |
+| 0    | FF6897 |
+| 100  | FF9867 |
+| 200  | FFB04F |
+| 1    | FF30CF |
+| 2    | FF18E7 |
+| 3    | FF7A85 |
+| 4    | FF10EF |
+| 5    | FF38C7 |
+| 6    | FF5AA5 |
+| 7    | FF42BD |
+| 8    | FF48B5 |
+| 9    | FF52AD |
+```
+
 ## References
 
 - [IRRemote Library](https://docs.arduino.cc/libraries/irremote/)

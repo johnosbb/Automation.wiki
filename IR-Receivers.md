@@ -20,15 +20,15 @@ decode_results results;
 void setup()
 {
    Serial.begin(9600);
-   receiver.enableIRIn();
+   IRReceiver.enableIRIn();
 
 
 }
 
 void loop() {
-   if(receiver.decode(&results)) {
+   if(IRReceiver.decode(&results)) {
       Serial.println(results.value, HEX);
-      receiver.resume();
+      IRReceiver.resume();
    }
 
 }

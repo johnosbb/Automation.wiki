@@ -47,6 +47,19 @@ void loop() {
 
 ```
 
+
+```
+ESP32 Chip Information:
+Chip Model: 1
+Cores: 2
+Features: Wi-Fi Bluetooth BLE
+
+ESP32-WROOM-32 → Standard ESP32
+ESP32-WROVER → ESP32 with extra PSRAM
+ESP32-WROOM-32D/U → Variant with different antenna design
+
+```
+
 ## References
 
 - [ESP32-WROOM-32 Pinout](https://lastminuteengineers.com/esp32-wroom-32-pinout-reference/)

@@ -3,6 +3,7 @@
 
 ## HX1838
 
+### Silver Model
 
 | Key  | Code   |
 |------|--------|
@@ -26,6 +27,32 @@
 | 7    | FF42BD |
 | 8    | FF48B5 |
 | 9    | FF52AD |
+
+### Black Model
+
+| Key        | Code   |
+|------------|--------|
+| PWR        | FD00FF |
+| VOL        | FD807F |
+| FUNC/STOP  | FD40BF |
+| \|<<       | FD20DF |
+| >\|        | FDA05F |
+| >>\|       | FD609F |
+| DOWN       | FD10EF |
+| VOL        | FD906F |
+| UP         | FD50AF |
+| 0          | FD30CF |
+| EQ         | FDB04F |
+| ST/REPT    | FD708F |
+| 1          | FD08F7 |
+| 2          | FD8877 |
+| 3          | FD48B7 |
+| 4          | FD28D7 |
+| 5          | FDA857 |
+| 6          | FD6897 |
+| 7          | FD18E7 |
+| 8          | FD9867 |
+| 9          | FD58A7 |
 
 ![image](https://github.com/user-attachments/assets/20d6703d-4d5f-4e9d-a176-f09bb1731b25)
 

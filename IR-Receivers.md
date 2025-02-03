@@ -56,6 +56,14 @@
 
 ![image](https://github.com/user-attachments/assets/20d6703d-4d5f-4e9d-a176-f09bb1731b25)
 
+![image](https://github.com/user-attachments/assets/3913a8e1-0372-4cab-9feb-b6a1f60df59f)
+
+### Pinout
+
+- Pin 1 is signal
+- Pin 2 positive power
+- Pin 3 is ground
+
 ## References
 
 - [IRRemote Library](https://docs.arduino.cc/libraries/irremote/)

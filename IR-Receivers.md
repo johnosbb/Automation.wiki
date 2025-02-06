@@ -98,3 +98,5 @@ void loop() {
 }
 
 ```
+
+![image](https://github.com/user-attachments/assets/6a28df87-4f0b-45c1-8f5c-a5a9c7a6a395)

@@ -104,3 +104,23 @@ void loop() {
 00000000111111110110100010010
 
 00000000111111110110
+
+
+## Expected NEC Signal for 0xFD08F7
+The NEC protocol follows a specific timing pattern:
+
+```
+Header:
+
+MARK: ~9000µs
+SPACE: ~4500µs
+32-bit Data (8-bit Address, 8-bit Inverted Address, 8-bit Command, 8-bit Inverted Command):
+
+Each bit consists of:
+MARK (~560µs)
+SPACE (~560µs for 0, ~1600µs for 1)
+End Signal:
+
+MARK (~560µs)
+Final SPACE (~40ms, if the key is held, FFFFFFFF is sent)
+```

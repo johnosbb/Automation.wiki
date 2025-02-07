@@ -135,5 +135,16 @@ Observed pattern on Oscilliscope
 |First 8 Bits (Address?) | ~600 | ~500|
 |Following Bits (Data?) | ~600 | ~1500|
 
+Leader Code (Start Frame)
 
+LOW for ~9200µs, then
+HIGH for ~4500µs
+Indicates the start of an IR transmission.
+
+Bit Encoding
+
+Every bit starts with a LOW pulse (~560-600µs).
+The following HIGH pulse determines if the bit is 0 or 1:
+Short HIGH (~500-600µs) → 0
+Long HIGH (~1500-1700µs) → 1
 

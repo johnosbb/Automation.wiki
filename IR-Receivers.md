@@ -148,3 +148,14 @@ The following HIGH pulse determines if the bit is 0 or 1:
 Short HIGH (~500-600µs) → 0
 Long HIGH (~1500-1700µs) → 1
 
+
+00000000  11111111  01101000  10010111
+
+|Byte | Binary | Hex | Meaning|
+|-- | -- | -- | --|
+|Address | 00000000 | 0x00 | Address Byte|
+|Address Inverse | 11111111 | 0xFF | Address Complement|
+|Command | 01101000 | 0x68 | Command Byte|
+|Command Inverse | 10010111 | 0x97 | Command Complement|
+
+

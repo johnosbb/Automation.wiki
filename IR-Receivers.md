@@ -127,17 +127,13 @@ Final SPACE (~40ms, if the key is held, FFFFFFFF is sent)
 
 Observed pattern on Oscilliscope
 
-<html>
-<body>
-<!--StartFragment-->
-Signal Type | Low Duration (µs) | High Duration (µs)
--- | -- | --
-Start (Leader Code) | ~9200 | ~4500
-Bit Start (for each bit) | ~600 | Varies
-First 8 Bits (Address?) | ~600 | ~500
-Following Bits (Data?) | ~600 | ~1500
 
-<!--EndFragment-->
-</body>
-</html>
+|Signal Type | Low Duration (µs) | High Duration (µs)|
+|-- | -- | -- |
+|Start (Leader Code) | ~9200 | ~4500|
+|Bit Start (for each bit) | ~600 | Varies|
+|First 8 Bits (Address?) | ~600 | ~500|
+|Following Bits (Data?) | ~600 | ~1500|
+
+
 

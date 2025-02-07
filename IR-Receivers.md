@@ -159,3 +159,14 @@ Long HIGH (~1500-1700µs) → 1
 |Command Inverse | 10010111 | 0x97 | Command Complement|
 
 
+```
+Holding the Key
+Instead of repeating the full command, the remote sends a repeat signal every 108ms.
+The repeat signal consists of:
+9ms LOW (MARK)
+2.25ms HIGH (SPACE)
+560µs LOW (MARK)
+97ms HIGH (SPACE)
+Key Release
+No further signals are sent after the final repeat signal.
+```

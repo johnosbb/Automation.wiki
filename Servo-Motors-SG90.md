@@ -24,7 +24,7 @@ Servo servo;
 int angle = 10;
 
 void setup() {
-  servo.attach(8);
+  servo.attach(8); // Use servo.attach(pin, min, max, channel); to explicitly set the PWM channel. min & max – Pulse width range in microseconds (default: 1000 to 2000).
   servo.write(angle);
 }
 

@@ -106,3 +106,6 @@ void loop() {
 
 - [Control 28BYJ-48 Stepper Motor with ULN2003 Driver & Arduino](https://lastminuteengineers.com/28byj48-stepper-motor-arduino-tutorial/?utm_content=cmp-true)
 - [Wire Stepper Motor to the ESP8266 Node MCU Board](https://randomnerdtutorials.com/esp8266-nodemcu-stepper-motor-28byj-48-uln2003/)
+
+
+# SG() Servo Motor

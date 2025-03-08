@@ -1,5 +1,6 @@
 # MilkV Board Information
 
+![image](https://github.com/user-attachments/assets/fc09bc1e-8d96-427d-82e0-5a039b73fd35)
 
 ## Introduction of SG2000
 SG2000 is a high-performance, low-power chip designed for various product fields such as edge intelligent surveillance IP cameras, local facial recognition attendance machines, and smart home devices. It integrates H.264/H.265 video compression and decoding and ISP capabilities. It supports various image enhancement and correction algorithms like HDR wide dynamic range, 3D noise reduction, defogging, and lens distortion correction, providing customers with professional-grade video image quality.
@@ -24,8 +25,19 @@ SG2000 (Duo S)
 - Flexible network configurations with 1 Ethernet PHY.
 - LFBGA
 
+
+-[Getting Started](https://milkv.io/docs/duo/getting-started/)
+
 ## MilkV References
 
 - [Milk-V Duo S 512MB SG2000 RISC V Linux Board Top-Version-Milk-V-Duo Option WiFi / EMMC-8G / POE](https://spotpear.com/shop/Milk-V-Duo-S-512MB-SG2000-RISC-V.html)
 - Milk-V-Duo-S-512M-WIFI-eMMC: Top version, With eMMC-8G, With WIFI Model MV003-W1E8P1
 - [Milk-V-Duo-S-User-Guide-Total](https://spotpear.com/wiki/Milk-V-Duo-S-User-Guide-Total.html)
+
+## Buildroot
+
+__Note:__ The V1 version of SDK does not support the ARM core of Duo256M and DuoS. If you need to use the ARM core, please use the V2 version of SDK. The V2 version SDK adds support for Duo256M and DuoS ARM cores, and the compilation method is basically the same as the V1 version SDK.
+
+- [Buildroot Image](https://github.com/milkv-duo/duo-buildroot-sdk/releases)
+- [Buildroot Image V2 SDK](https://github.com/milkv-duo/duo-buildroot-sdk-v2)
+

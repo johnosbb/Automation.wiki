@@ -7,6 +7,11 @@ SG2000 is a high-performance, low-power chip designed for various product fields
 
 The chip also integrates an in-house TPU, delivering approximately 0.5TOPS of computing power under INT8 operations. The specially designed TPU scheduling engine efficiently provides high-bandwidth data flow for tensor processing unit cores. It also offers users a powerful deep learning model compiler and software SDK development kit. Mainstream deep learning frameworks such as Caffe, Pytorch, ONNX, MXNet, and TensorFlow (Lite) can be easily ported to this platform.﻿
 
+![image](https://github.com/user-attachments/assets/e7c8005a-0145-4f43-adcb-0b1835ddb3fa)
+
+![image](https://github.com/user-attachments/assets/591006fc-6db1-487d-a598-5354af23a74b)
+
+
 ## Milk-V-Duo S 512MB SG2000 RISC V Linux Board
 
 SG2000 (Duo S)

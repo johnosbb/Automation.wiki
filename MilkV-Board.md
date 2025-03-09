@@ -46,3 +46,21 @@ __Note:__ The V1 version of SDK does not support the ARM core of Duo256M and Duo
 - [Buildroot Image](https://github.com/milkv-duo/duo-buildroot-sdk/releases)
 - [Buildroot Image V2 SDK](https://github.com/milkv-duo/duo-buildroot-sdk-v2)
 
+### Building the SDCard Image
+
+
+__Note__: Before building, deactivate any conda environments.
+
+```
+conda deactivate
+```
+
+```
+./build.sh milkv-duos-glibc-arm64-sd &> build.log
+```
+
+The image can be found in
+
+```
+/mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/out
+```

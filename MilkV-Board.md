@@ -86,6 +86,14 @@ cd /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/out/
 # Then using dd:
 sudo dd if=milkv-duos-glibc-arm64-sd_2025-0309-1356.img of=/dev/sde bs=4M status=progress
 ```
+It should complete with a messsage similar to that below:
+
+```
+224+1 records in
+224+1 records out
+941621760 bytes (942 MB, 898 MiB) copied, 783.51 s, 1.2 MB/s
+
+```
 
 To view available targets
 

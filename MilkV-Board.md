@@ -114,3 +114,9 @@ make menuconfig
 # To save our changes
 make savedefconfig
 ```
+
+## Booting the Board
+
+The large core of DuoS can choose to use RISC-V or ARM processor, which can be set through the switch on the board. Before attempting to boot ensure you have set the architecture to match you firmware.
+
+![image](https://github.com/user-attachments/assets/420a5dd8-3c73-4092-bd0a-1a88b4444189)

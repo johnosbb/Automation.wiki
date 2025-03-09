@@ -62,7 +62,7 @@ conda deactivate
 The image can be found in
 
 ```
-/mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/out
+/mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/out/milkv-duos-glibc-arm64-sd_2025-0309-1356.img
 ```
 
 The individual components can be found in 

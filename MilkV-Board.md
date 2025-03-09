@@ -71,6 +71,22 @@ The individual components can be found in
 /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/install/soc_sg2000_milkv_duos_glibc_arm64_sd/
 ```
 
+The image can be copied to the SD Card with
+
+```
+# First determine the card location
+sudo dmesg
+
+[3825492.511979] sd 6:0:0:1: [sde] Mode Sense: 2f 00 00 00
+[3825492.512264] sd 6:0:0:1: [sde] Write cache: disabled, read cache: enabled, doesn't support DPO or FUA
+[3825492.518291] sd 6:0:0:1: [sde] Attached SCSI removable disk
+
+cd /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/out/
+
+# Then using dd:
+sudo dd if=milkv-duos-glibc-arm64-sd_2025-0309-1356.img of=/dev/sde bs=4M status=progress
+```
+
 To view available targets
 
 ```

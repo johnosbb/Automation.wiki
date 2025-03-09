@@ -64,3 +64,27 @@ The image can be found in
 ```
 /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/out
 ```
+
+The individual components can be found in 
+
+```
+/mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/install/soc_sg2000_milkv_duos_glibc_arm64_sd/
+```
+
+To view available targets
+
+```
+cd /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd
+make show-targets
+
+alsa-lib alsa-utils bluez-tools bluez5_utils bluez5_utils-headers busybox bzip2 c-periphery ca-certificates coreutils cvi-pinmux dbus dbus-glib dhcpcd dnsmasq dropbear duo-pinmux duo-wiringx e2fsprogs ethtool evtest expat file fio gdb gmp gzip host-acl host-attr host-autoconf host-automake host-e2fsprogs host-fakeroot host-genimage host-libtool host-libzlib host-m4 host-makedevs host-mkpasswd host-patchelf host-pkgconf host-skeleton host-tar host-util-linux host-xz host-zlib htop i2c-tools ifupdown-scripts initscripts iperf3 iw json-c kmod libcurl libevent libffi libglib2 libical libnl libopenssl libusb libzlib lsof ncurses netcat ntp openssl p7zip parted pcre2 pv python-certifi python-charset-normalizer python-idna python-pip python-requests python-setuptools python-urllib3 python3 readline skeleton skeleton-init-common skeleton-init-sysv spi-tools spidev_test sqlite strace stress-ng tar toolchain toolchain-external toolchain-external-custom tree tzdata unrar unzip urandom-scripts util-linux wget wpa_supplicant xz zip zlib zstd rootfs-ext2 rootfs-tar
+```
+We can also configure buildroot in that directory
+
+```
+cd /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd
+make menuconfig
+
+# To save our changes
+make savedefconfig
+```

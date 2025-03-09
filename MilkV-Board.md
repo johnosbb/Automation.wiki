@@ -39,6 +39,7 @@ SG2000 (Duo S)
 - Milk-V-Duo-S-512M-WIFI-eMMC: Top version, With eMMC-8G, With WIFI Model MV003-W1E8P1
 - [Milk-V-Duo-S-User-Guide-Total](https://spotpear.com/wiki/Milk-V-Duo-S-User-Guide-Total.html)
 - [Tutorial](https://www.youtube.com/watch?v=rby8a_DsSYc)
+- [Andreas Spiess Tutorial](https://www.youtube.com/watch?v=SeExddxWdNs)
 
 ## Buildroot
 

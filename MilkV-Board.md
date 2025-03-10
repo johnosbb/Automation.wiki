@@ -108,6 +108,14 @@ alsa-lib alsa-utils bluez-tools bluez5_utils bluez5_utils-headers busybox bzip2 
 We can also configure buildroot in that directory
 
 ```
+
+### Configuring Buildroot
+
+The buildroot overlay can be found in
+
+```board/milkv/milkv-duos-glibc-arm64-sd/overlay```
+
+
 cd /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd
 make menuconfig
 

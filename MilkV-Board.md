@@ -147,6 +147,11 @@ cd /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos
 make menuconfig
 ```
 
+The saved config gets written to 
+
+```
+/mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd/.config
+```
 
 To save our changes
 ```

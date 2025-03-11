@@ -115,10 +115,35 @@ The buildroot overlay can be found in
 
 ```board/milkv/milkv-duos-glibc-arm64-sd/overlay```
 
+#### Network Configuration
 
+One can add an interfaces file to the buildroot rootfs overlay
+
+``` 
+board/milkv/milkv-duos-glibc-arm64-sd/overlay/etc/network/interfaces
+```
+
+You can create a static IP configuration
+
+```
+auto lo
+iface lo inet loopback
+auto eth0
+iface eth0 inet static
+    address 192.168.1.205
+    netmask 255.255.255.0
+    gateway 192.168.1.254
+```
+
+
+#### Adding Packages
+
+```
 cd /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd
 make menuconfig
+```
 
+```
 # To save our changes
 make savedefconfig
 ```

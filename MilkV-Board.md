@@ -119,6 +119,13 @@ The buildroot overlay can be found in
 
 ```board/milkv/milkv-duos-glibc-arm64-sd/overlay```
 
+I changed this to 
+
+```
+/mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/overlay
+```
+because the default build.sh script removes the everything under the buildroot directory
+
 #### Network Configuration
 
 One can add an interfaces file to the buildroot rootfs overlay

@@ -124,7 +124,7 @@ I changed this to
 ```
 /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/overlay
 ```
-because the default build.sh script removes the everything under the buildroot directory
+because the default build.sh script removes everything under the buildroot directory
 
 #### Network Configuration
 

@@ -47,6 +47,7 @@ __Note:__ The V1 version of SDK does not support the ARM core of Duo256M and Duo
 
 - [Buildroot Image](https://github.com/milkv-duo/duo-buildroot-sdk/releases)
 - [Buildroot Image V2 SDK](https://github.com/milkv-duo/duo-buildroot-sdk-v2)
+- [DUO Examples on Github](https://github.com/milkv-duo/duo-examples)
 
 ### Building the SDCard Image
 

@@ -172,6 +172,21 @@ The large core of DuoS can choose to use RISC-V or ARM processor, which can be s
 
 ![image](https://github.com/user-attachments/assets/420a5dd8-3c73-4092-bd0a-1a88b4444189)
 
+## Serial Communication
+
+Connect to the designated serial pins on the DuoS as shown
+
+![image](https://github.com/user-attachments/assets/f7763ff7-fd1a-4c91-bd03-4fd5ae09b699)
+
+Use an FTDI converter to connect the board to a usb port.
+
+![image](https://github.com/user-attachments/assets/5659d589-2c18-4dce-a98c-d3295488cf8f)
+
+![image](https://github.com/user-attachments/assets/9da76d85-7bd7-4429-b24f-4f56e85fc53f)
+
+![image](https://github.com/user-attachments/assets/4e10c2a6-1afc-44e2-92f1-123dc61bc010)
+
+
 
 ## Sample TDL SDK Applications
 
@@ -214,6 +229,12 @@ Which would you like:
 ```
 
 ### Face Recognition
+
+This requires the camera which you can attach as shown in the image below
+
+![image](https://github.com/user-attachments/assets/3224f6ff-a4e1-492e-8753-08c1c4c4c80c)
+
+![image](https://github.com/user-attachments/assets/565f864b-0ce2-4708-9714-19e3c31bcda6)
 
 
 ```

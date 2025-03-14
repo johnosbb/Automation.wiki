@@ -179,6 +179,14 @@ We can check the target file system in:
 ls /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd/target
 ```
 
+#### Running Scripts at Startup
+
+Scripts can be called from
+
+```
+/mnt/system/auto.sh
+```
+
 ## Booting the Board
 
 The large core of DuoS can choose to use RISC-V or ARM processor, which can be set through the switch on the board. Before attempting to boot ensure you have set the architecture to match you firmware.

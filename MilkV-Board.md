@@ -174,7 +174,7 @@ The large core of DuoS can choose to use RISC-V or ARM processor, which can be s
 
 ## Serial Communication
 
-Connect to the designated serial pins on the DuoS as shown
+Connect to the designated serial pins A16 and A17 on the DuoS as shown
 
 ![image](https://github.com/user-attachments/assets/f7763ff7-fd1a-4c91-bd03-4fd5ae09b699)
 

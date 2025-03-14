@@ -171,3 +171,75 @@ make savedefconfig
 The large core of DuoS can choose to use RISC-V or ARM processor, which can be set through the switch on the board. Before attempting to boot ensure you have set the architecture to match you firmware.
 
 ![image](https://github.com/user-attachments/assets/420a5dd8-3c73-4092-bd0a-1a88b4444189)
+
+
+## Sample TDL SDK Applications
+
+### General Setup
+
+The code can be found in
+
+```
+git clone https://github.com/milkv-duo/duo-tdl-examples.git
+```
+
+Get the code and update
+
+```
+cd duo-tdl-examples
+git pull
+```
+
+Setup the Tools and Build Environment
+
+```
+source envsetup.sh
+```
+
+Select the board type (2) in the case of the DuoS
+
+```
+Select Product:
+1. Duo (CV1800B)
+2. Duo256M (SG2002) or DuoS (SG2000)
+```
+
+Select your prefered architecture to mathc your buildroot image (I amusing ARM64)
+
+```
+Select Arch:
+1. ARM64
+2. RISCV64
+Which would you like:
+```
+
+### Face Recognition
+
+
+```
+cd sample_vi_fd
+make
+```
+
+Copy this to the board
+The models can be found in 
+
+```
+mnt/cvimodel/
+```
+
+To execute this example run
+
+
+```
+ ./sample_vi_fd /mnt/cvimodel/scrfd_768_432_int8_1x.cvimodel
+```
+
+Then open VLC and run:
+
+```
+rtsp://192.168.1.205/h264
+```
+
+Where 192.168.1.205 is the ip address of the board.
+

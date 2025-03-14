@@ -278,3 +278,4 @@ face count: 0
 face count: 1
 
 ```
+![image](https://github.com/johnosbb/Artificial-intelligence/blob/main/Embedded/Diagrams/MilkVFaceDetection.png)

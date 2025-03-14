@@ -166,6 +166,19 @@ To save our changes
 make savedefconfig
 ```
 
+#### Rebuilding the Rootfs
+
+```
+cd /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd
+make rootfs-tar
+```
+
+We can check the target file system in:
+
+```
+ls /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd/target
+```
+
 ## Booting the Board
 
 The large core of DuoS can choose to use RISC-V or ARM processor, which can be set through the switch on the board. Before attempting to boot ensure you have set the architecture to match you firmware.

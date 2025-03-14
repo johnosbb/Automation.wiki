@@ -266,8 +266,7 @@ Where 192.168.1.205 is the ip address of the board.
 
 The output will look like this:
 
-````
-
+```
 RTSP client connected from: 192.168.1.5
 face count: 1
 face count: 0
@@ -276,6 +275,6 @@ face count: 0
 face count: 1
 face count: 0
 face count: 1
-
 ```
+
 ![image](https://github.com/johnosbb/Artificial-intelligence/blob/main/Embedded/Diagrams/MilkVFaceDetection.png)

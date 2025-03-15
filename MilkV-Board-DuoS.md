@@ -305,3 +305,25 @@ face count: 1
 ```
 
 ![image](https://github.com/johnosbb/Artificial-intelligence/blob/main/Embedded/Diagrams/MilkVFaceDetection.png)
+
+
+### Object Detection
+
+```
+cd sample_vi_od
+make
+```
+
+Copy this to the board
+The models can be found in 
+
+```
+mnt/cvimodel/
+```
+
+To execute this example run
+
+
+```
+./sample_vi_od mobiledetv2-pedestrian mobiledetv2-pedestrian-d0-ls-448.cvimodel
+```

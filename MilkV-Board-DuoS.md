@@ -147,6 +147,12 @@ iface eth0 inet static
     gateway 192.168.1.254
 ```
 
+#### Configuring Busybox
+
+```
+make busybox-menuconfig
+```
+
 
 #### Adding Packages
 

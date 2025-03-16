@@ -26,3 +26,19 @@ iface eth0 inet static
     gateway 192.168.1.254
     hostname $(hostname)
 ```
+
+## Flashing the Buildroot Image
+
+```
+IMAGE=sdcard.img
+SDCARD_LOCATION=/dev/sde
+IMAGE_PATH=/mnt/500GB/buildroot_pi/buildroot_2025/output/images/
+#rm -rf $IMAGE_PATH/*.img
+echo "Writing image $IMAGE ..."
+sudo dd if=$IMAGE_PATH/$IMAGE of=$SDCARD_LOCATION bs=4M status=progress
+echo "Syncing changes ..."
+sync
+
+```
+
+

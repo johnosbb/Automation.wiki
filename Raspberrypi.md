@@ -41,4 +41,11 @@ sync
 
 ```
 
+## Turning on Packages
 
+After turning on a package we may need to force its inclusion in the rootfs, for example
+
+```
+make dropbear-reinstall
+make openssh-reinstall
+```

@@ -69,3 +69,9 @@ These reference a kernel configuration found in
 ./output/build/linux-headers-custom/arch/arm/configs/bcm2709_defconfig
 ./output/build/linux-custom/arch/arm/configs/bcm2709_defconfig
 ```
+
+We can save a modified config with
+
+```
+make linux-savedefconfig
+```

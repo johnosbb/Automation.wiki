@@ -50,3 +50,22 @@ make dropbear-reinstall
 make openssh-reinstall
 make
 ```
+
+## Saving your Configuration
+
+Buildroot will save our configuration in the path set by BR2_DEFCONFIG. So when we do a make savedefconfig that file will be updated.
+
+```BR2_DEFCONFIG="/mnt/500GB/buildroot_pi/buildroot_2025/configs/raspberrypi3_defconfig"```
+
+Our kernel configuration is based on
+
+```
+BR2_LINUX_KERNEL_USE_DEFCONFIG=y
+BR2_LINUX_KERNEL_DEFCONFIG="bcm2709"
+```
+These reference a kernel configuration found in 
+
+```
+./output/build/linux-headers-custom/arch/arm/configs/bcm2709_defconfig
+./output/build/linux-custom/arch/arm/configs/bcm2709_defconfig
+```

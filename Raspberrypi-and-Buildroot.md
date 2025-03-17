@@ -73,7 +73,7 @@ These reference a kernel configuration found in
 We can save a modified config with
 
 ```
-make linux-savedefconfig
+make linux-update-defconfig
 ```
 
 make linux-update-defconfig saves the linux configuration to the path specified by BR2_LINUX_KERNEL_CUSTOM_CONFIG_FILE. It simplifies the config file by removing default values. However, this only works with kernels starting from 2.6.33. 

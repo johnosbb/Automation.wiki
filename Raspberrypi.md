@@ -43,9 +43,10 @@ sync
 
 ## Turning on Packages
 
-After turning on a package we may need to force its inclusion in the rootfs, for example
+Buildroot can be a little unpredictable about wether newly added packages are included in the rootfs, so after turning on a package we may need to force its inclusion in the rootfs, for example, to enable ssh access I had to do.
 
 ```
 make dropbear-reinstall
 make openssh-reinstall
+make
 ```

@@ -5,6 +5,8 @@
 ```
 make raspberrypi3_defconfig
 ```
+## Customizing the Configuration
+
 
 Create an overlay directory
 
@@ -13,8 +15,13 @@ cd buildroot_pi
 mkdir overlay
 mkdir -p overlay/etc/network
 ```
+Configure the overlay location in menuconfig. Under __System Configuration__ select the option for overlay.
 
-Configuring for static configuration
+
+![image](https://github.com/user-attachments/assets/4d67e18f-10a7-4055-a557-42cacfcd5366)
+
+
+## Configuring for a Static IP Address
 
 place an interfaces file in ```overlay/etc/network```
 

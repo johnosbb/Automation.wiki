@@ -20,6 +20,8 @@ Configure the overlay location in menuconfig. Under __System Configuration__ sel
 
 ![image](https://github.com/user-attachments/assets/4d67e18f-10a7-4055-a557-42cacfcd5366)
 
+![image](https://github.com/user-attachments/assets/2447baed-d87e-4005-8e91-563578bd5f0e)
+
 
 ## Configuring for a Static IP Address
 

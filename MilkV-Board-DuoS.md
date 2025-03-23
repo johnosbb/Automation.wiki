@@ -213,7 +213,16 @@ Use an FTDI converter to connect the board to a usb port.
 
 ![image](https://github.com/user-attachments/assets/4e10c2a6-1afc-44e2-92f1-123dc61bc010)
 
+## GPIO Mappings
 
+![image](https://github.com/user-attachments/assets/10ae9810-8278-4aab-b24b-ea63c930b081)
+
+![image](https://github.com/user-attachments/assets/d43629f7-051c-4548-a018-af341aabc4bd)
+
+![image](https://github.com/user-attachments/assets/86720e56-28a1-428e-bbd1-deed3d9c80db)
+
+
+![image](https://github.com/user-attachments/assets/284949ea-92a4-4d80-b4ef-22c37341cbb5)
 
 ## Sample TDL SDK Applications
 

@@ -224,6 +224,52 @@ Use an FTDI converter to connect the board to a usb port.
 
 ![image](https://github.com/user-attachments/assets/284949ea-92a4-4d80-b4ef-22c37341cbb5)
 
+
+### Mapping Input
+
+```sh
+#!/bin/sh
+# A18 (Pin 22): Can be configured as XGPIOA (SG2000 NUM 498)
+INPUT_PIN=498
+INPUT_GPIO=/sys/class/gpio/gpio${INPUT_PIN}
+# Export the GPIO if not already exported
+if [ ! -d "${INPUT_GPIO}" ]; then
+    echo ${INPUT_PIN} > /sys/class/gpio/export
+    sleep 1  # Give some time for export to complete
+fi
+# Set the direction to input
+echo in > ${INPUT_GPIO}/direction
+# Enable internal pull-up resistor (if supported)
+# echo high > ${INPUT_GPIO}/direction
+# Loop to read input value
+while true; do
+    VALUE=$(cat ${INPUT_GPIO}/value)
+    echo "GPIO ${INPUT_PIN} Value: ${VALUE}"
+    sleep 1
+done
+```
+
+### Output Example
+
+```sh
+#!/bin/sh
+# A20 Pin 16 - SG2000 Num 500
+LED_PIN=500
+LED_GPIO=/sys/class/gpio/gpio${LED_PIN}
+if test -d ${LED_GPIO}; then
+    echo "PIN ${LED_PIN} already exported"
+else
+    echo ${LED_PIN} > /sys/class/gpio/export
+fi
+echo out > ${LED_GPIO}/direction
+while true; do
+    echo 0 > ${LED_GPIO}/value
+    sleep 0.5
+    echo 1 > ${LED_GPIO}/value
+    sleep 0.5
+done
+```
+
 ## Sample TDL SDK Applications
 
 ### General Setup

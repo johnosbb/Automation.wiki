@@ -185,6 +185,20 @@ We can check the target file system in:
 ls /mnt/500GB/MilkVDuoS/duo-buildroot-sdk-v2/buildroot-2024.02/output/milkv-duos-glibc-arm64-sd/target
 ```
 
+#### Build Directory
+
+build files for individual packages can be found in : 
+
+```
+output/milkv-duos-glibc-arm64-sd/build/
+```
+
+and the corresponding source
+
+```
+buildroot-2024.02/output/milkv-duos-glibc-arm64-sd/build/duo-wiringx-1.0.3/src
+```
+
 #### Running Scripts at Startup
 
 Scripts can be called from

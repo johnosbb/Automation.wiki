@@ -207,6 +207,47 @@ Scripts can be called from
 /mnt/system/auto.sh
 ```
 
+## Setting up USB-NCM
+
+You can use any private IP range as long as it doesn’t conflict with your existing network.
+
+On your windows machine you will see an USB-NCM device entry under Network Adapters when you plugin your Duos
+
+![image](https://github.com/user-attachments/assets/b9d107db-5b93-45bc-a8cf-4a8a72ef028c)
+
+On Windows:
+- Open Network Connections (Win + R → ncpa.cpl → Enter).
+- Right-click USB-NCM Network Adapter → Properties.
+- Select Internet Protocol Version 4 (TCP/IPv4) → Properties.
+
+Set:
+- IP Address: 192.168.41.2
+- Subnet Mask: 255.255.255.0
+- Default Gateway: (Leave blank or set to 192.168.41.2 if needed)
+
+
+
+![image](https://github.com/user-attachments/assets/381aada3-6d8c-44f4-9ccb-734221e38e9a)
+
+On the Duos
+
+```
+ip addr add 192.168.41.1/24 dev usb0
+[root@milkv-duo]~# ip link set usb0 up
+```
+
+You should see
+
+```
+4: usb0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast qlen 1000
+    link/ether 06:8c:94:fd:f4:13 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.42.1/24 brd 192.168.42.255 scope global usb0
+       valid_lft forever preferred_lft forever
+    inet 192.168.41.1/24 scope global usb0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::48c:94ff:fefd:f413/64 scope link
+       valid_lft forever preferred_lft forever
+```
 ## Booting the Board
 
 The large core of DuoS can choose to use RISC-V or ARM processor, which can be set through the switch on the board. Before attempting to boot ensure you have set the architecture to match you firmware.

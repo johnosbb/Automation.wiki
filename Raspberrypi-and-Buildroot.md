@@ -92,3 +92,4 @@ make linux-update-defconfig can be configured to save the linux configuration to
 ## References
 
 - [Buildroot Manual](https://buildroot.org/downloads/manual/manual.html)
+- [Kernel Module Example](https://github.com/Efinix-Inc/br2-efinix/blob/main/kernel_modules/helloworld/helloworld.mk)

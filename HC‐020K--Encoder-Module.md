@@ -8,6 +8,8 @@ This HC-020K encoder is very useful to sense the motor’s position and velocity
 
 ![image](https://github.com/user-attachments/assets/7119e03c-96f7-4b04-ab5d-c99c6d49c9d4)
 
+![image](https://github.com/user-attachments/assets/f0add385-6ac6-4030-8f17-feabc268375b)
+
 
 ## References
 

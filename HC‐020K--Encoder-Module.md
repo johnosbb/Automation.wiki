@@ -6,6 +6,8 @@
 
 This HC-020K encoder is very useful to sense the motor’s position and velocity. It can be connected to any microcontroller via the 3-pin header. Most HC-020K modules operate with 5V and produce a digital output within the range of 0V to 5V. It will provide a 5V output when the beam is blocked, and a 0V output when the beam is unblocked. Arduino can read the pulse train to determine how far the motor has travelled at what velocity.
 
+![image](https://github.com/user-attachments/assets/7119e03c-96f7-4b04-ab5d-c99c6d49c9d4)
+
 
 ## References
 

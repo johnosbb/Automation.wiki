@@ -325,6 +325,13 @@ while true; do
 done
 ```
 
+
+## Pinmux
+
+Many pin functions of the Duo series are multiplexed. When using applications (such as wiringX, pinpong) to control the functions of each pin, it is important to confirm the current state of the pin to ensure it matches the desired functionality. If it doesn't, you can use the duo-pinmux command to switch it to the desired function.
+
+- [Pinmux Documentation](https://milkv.io/docs/duo/application-development/pinmux)
+
 ## Sample TDL SDK Applications
 
 ### General Setup

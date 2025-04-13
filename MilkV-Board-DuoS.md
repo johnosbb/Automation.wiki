@@ -40,6 +40,7 @@ SG2000 (Duo S)
 - [Milk-V-Duo-S-User-Guide-Total](https://spotpear.com/wiki/Milk-V-Duo-S-User-Guide-Total.html)
 - [Tutorial](https://www.youtube.com/watch?v=rby8a_DsSYc)
 - [Andreas Spiess Tutorial](https://www.youtube.com/watch?v=SeExddxWdNs)
+- [Arduino Branch](https://github.com/milkv-duo/duo-buildroot-sdk/tree/arduino)
 
 ## Buildroot
 

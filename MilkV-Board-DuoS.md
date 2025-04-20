@@ -359,6 +359,19 @@ network={
         key_mgmt=WPA-PSK
 }
 ```
+### Trouble-shooting the Wlan0 Interface
+
+```
+iw dev wlan0 link
+Connected to 20:23:51:73:5c:0f (on wlan0)
+        SSID: ssid_name_appears_herez
+        freq: 5220
+        RX: 411475 bytes (2290 packets)
+        TX: 13108 bytes (168 packets)
+        signal: -47 dBm
+        rx bitrate: (unknown)
+        tx bitrate: 180.0 MBit/s VHT-MCS 9 40MHz VHT-NSS 1
+```
 
 ## Serial Communication
 

@@ -293,6 +293,9 @@ The large core of DuoS can choose to use RISC-V or ARM processor, which can be s
 
 ```
 /usr/bin/start_wlan.sh
+```
+
+```
 interface="wlan0"
 max_attempts=100
 attempt=0

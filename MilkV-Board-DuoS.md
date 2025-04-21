@@ -273,32 +273,24 @@ You can create a script in: ```mnt/system/auto.sh```. This will run on boot up
 
 ```
 #!/bin/sh
-# Check if the ENABLE_USB0 variable is set and not empty
-if [ -n "$ENABLE_USB0" ]; then
-  echo "auto: ENABLE_USB0 is set, proceeding with usb0 bring-up..." > /dev/kmsg
-  # Wait up to 10 seconds for usb0 to appear
-  COUNT=0
-  while ! ip link show usb0 >/dev/null 2>&1; do
+echo "auto: proceeding with usb0 bring-up..." > /dev/kmsg
+# Wait up to 10 seconds for usb0 to appear
+COUNT=0
+while ! ip link show usb0 >/dev/null 2>&1; do
     sleep 1
     COUNT=$((COUNT+1))
     if [ $COUNT -ge 10 ]; then
-      echo "auto: usb0 not found after 10 seconds" > /dev/kmsg
-      exit 1
+        echo "auto: usb0 not found after 10 seconds" > /dev/kmsg
+        exit 1
     fi
-  done
-  echo "auto: usb0 detected, proceeding with IP configuration..." > /dev/kmsg
-  # Now, we can set the IP address
-  echo "auto: setting IP address of usb0 ..." > /dev/kmsg
-  ip link set usb0 up
-  ip addr flush dev usb0
-  ip addr add 192.168.42.250/24 dev usb0
-  echo "auto: Completed usb0 configuration." > /dev/kmsg
-else
-  echo "auto: ENABLE_USB0 is not set, skipping usb0 bring-up." > /dev/kmsg
-fi
-
-echo "auto.sh finished at $(date)" >> /tmp/auto.log
-
+done
+echo "auto: usb0 detected, proceeding with IP configuration..." > /dev/kmsg
+# Now, we can set the IP address
+echo "auto: setting IP address of usb0 ..." > /dev/kmsg
+ip link set usb0 up
+ip addr flush dev usb0
+ip addr add 192.168.42.250/24 dev usb0
+echo "auto: Completed usb0 configuration." > /dev/kmsg
 ```
 ## Booting the Board
 

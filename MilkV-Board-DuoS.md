@@ -207,7 +207,24 @@ Scripts can be called from
 ```
 /mnt/system/auto.sh
 ```
+### Example
 
+```
+# cat /mnt/system/auto.sh
+#!/bin/sh
+
+echo "auto.sh started at $(date)" >> /tmp/auto.log
+echo "auto: waiting for usb0..." > /dev/kmsg
+
+# Put the programs you want to run automatically here
+
+# To enable wlan, run this
+/usr/bin/start_wlan.sh
+
+
+# To enable usb0 lan, run this
+# /usr/bin/start_usb0_lan.sh
+```
 ## Setting up USB-NCM
 
 You can use any private IP range as long as it doesn’t conflict with your existing network.
@@ -297,48 +314,71 @@ The large core of DuoS can choose to use RISC-V or ARM processor, which can be s
 
 ```
 #!/bin/sh
+
 interface="wlan0"
-max_attempts=100
-attempt=0
+wifi_config="/etc/wpa_supplicant.conf"
+static_ip="192.168.1.210"
+netmask="255.255.255.0"
+gateway="192.168.1.254"
 log_file="/var/log/start_wlan.sh.log"
 
-# Continuously attempt to detect if the interface exists, up to $max_attempts times
-echo "Running start_wlan.sh" > "$log_file"
-while [ $attempt -lt $max_attempts ]; do
-    # Check if the wlan0 interface exists
-    ip link show "$interface" > /dev/null 2>&1
-    if [ $? -eq 0 ]; then
-        echo "$(date +'%Y-%m-%d %H:%M:%S') $interface interface exists, starting wpa_supplicant..." >> "$log_file"
-        wpa_supplicant -B -i "$interface" -c /etc/wpa_supplicant.conf >> "$log_file"
-        break  # Exit the loop if the interface is found
-    else
-        echo "$(date +'%Y-%m-%d %H:%M:%S') $interface interface not found, waiting..." >> "$log_file"
-        sleep 1  # Wait for 1 second before checking again
-        attempt=$((attempt + 1))  # Increment the attempt counter
-    fi
-done
+MAX_WAIT=60
+WAIT_INTERVAL=5
+elapsed=0
 
-# If the maximum number of attempts is reached and the interface still not found, output an error message
-if [ $attempt -eq $max_attempts ]; then
-    echo "$(date +'%Y-%m-%d %H:%M:%S') Interface $interface not found after $max_attempts attempts" >> "$log_file"
+echo "$(date +'%Y-%m-%d %H:%M:%S') Running custom wlan startup script..." >> "$log_file"
+
+# Bring down eth0, eth0 appears to interfere with the routing and I have not been able to resolve this.
+echo "$(date +'%Y-%m-%d %H:%M:%S') Bringing down eth0..." >> "$log_file"
+if ifdown eth0; then
+    echo "$(date +'%Y-%m-%d %H:%M:%S') eth0 brought down successfully." >> "$log_file"
+else
+    echo "$(date +'%Y-%m-%d %H:%M:%S') Failed to bring down eth0." >> "$log_file"
 fi
 
+# Wait for wlan0 interface to appear, I notice on the Duos one may have to wait up to 10 seconds.
+echo "$(date +'%Y-%m-%d %H:%M:%S') Waiting for wlan0 interface..." >> "$log_file"
+while [ $elapsed -lt $MAX_WAIT ]; do
+  if ip link show "$interface" > /dev/null 2>&1; then
+    echo "$(date +'%Y-%m-%d %H:%M:%S') wlan0 interface found after $elapsed seconds." >> "$log_file"
+    break
+  fi
+  echo "$(date +'%Y-%m-%d %H:%M:%S') wlan0 not found, waiting $WAIT_INTERVAL seconds..." >> "$log_file"
+  sleep "$WAIT_INTERVAL"
+  elapsed=$((elapsed + WAIT_INTERVAL))
+done
 
-# Wait for wlan0 to be fully up (you can adjust the time based on your network's speed)
-echo "$(date +'%Y-%m-%d %H:%M:%S') waiting before bringing the network up ..." >> "$log_file"
-sleep 10
+if [ $elapsed -ge $MAX_WAIT ]; then
+  echo "$(date +'%Y-%m-%d %H:%M:%S') Timeout: wlan0 interface not found after $MAX_WAIT seconds." >> "$log_file"
+  exit 1
+fi
 
-# Assign static IP
-#echo "Assigning a static IP to wlan0" >> "$log_file"
-#ifconfig wlan0 192.168.1.210 netmask 255.255.255.0 up
+# Start wpa_supplicant in the background
+echo "$(date +'%Y-%m-%d %H:%M:%S') Starting wpa_supplicant..." >> "$log_file"
+wpa_supplicant -B -i "$interface" -c "$wifi_config" >> "$log_file" 2>&1 &
+sleep 5 # Give wpa_supplicant a few seconds to connect
+# One may get a warning:
+# nl80211: kernel reports: Authentication algorithm number required
+# This can be ignored: see (https://www.linuxquestions.org/questions/slackware-14/new-message-at-boot-nl80211-kernel-reports-authentication-algorithm-number-required-4175687556/)
+# Assign static IP address and bring up the interface
+echo "$(date +'%Y-%m-%d %H:%M:%S') Assigning static IP address..." >> "$log_file"
+ifconfig "$interface" "$static_ip" netmask "$netmask" up
+if [ $? -eq 0 ]; then
+    echo "$(date +'%Y-%m-%d %H:%M:%S') Static IP assigned to $interface." >> "$log_file"
 
-#echo "Static IP assigned to wlan0" >> "$log_file"
-#sync
+    # Add default gateway
+    echo "$(date +'%Y-%m-%d %H:%M:%S') Adding default gateway..." >> "$log_file"
+    route add default gw "$gateway" "$interface"
+    if [ $? -eq 0 ]; then
+        echo "$(date +'%Y-%m-%d %H:%M:%S') Default gateway added." >> "$log_file"
+    else
+        echo "$(date +'%Y-%m-%d %H:%M:%S') Failed to add default gateway." >> "$log_file"
+    fi
+else
+    echo "$(date +'%Y-%m-%d %H:%M:%S') Failed to assign static IP address to $interface." >> "$log_file"
+fi
 
-ifup wlan0
-
-# Manually add my gateway to the routing table by specifying its mac address
-arp -s 192.168.1.254 3c:9e:c7:1d:49:19
+echo "$(date +'%Y-%m-%d %H:%M:%S') Custom wlan startup script finished." >> "$log_file"
 ```
 
 This assumes you have created a file in

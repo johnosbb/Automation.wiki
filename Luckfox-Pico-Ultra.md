@@ -34,7 +34,7 @@ Serial connection is via an FTDI connector with the connections shown below
 
 ![image](https://github.com/user-attachments/assets/3e74621e-c006-4a3b-ba58-4bf3d8255295)
 
-![image](https://github.com/user-attachments/assets/6e06a74b-499d-40c2-847c-25092123e930)
+
 
 ## Serial Access via Putty
 

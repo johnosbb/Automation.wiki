@@ -219,6 +219,8 @@ One has to disable the S21appinit script in ```luckfox-pico/output/out/rootfs_uc
 
 We can also disable udhcp in the busybox menuconfig in buildroot. This will allow our static interfaces file determine the network settings.
 
+![image](https://github.com/user-attachments/assets/9e8d901a-6c80-46fb-9265-9a4859525065)
+
 ## File System Overlay
 
 ![image](https://github.com/user-attachments/assets/a24d9573-b168-4c06-928a-536a934c0ba3)

@@ -25,19 +25,23 @@
 |Ethernet port | 10/100M Ethernet controller and embedded PHY |
 |Default Storage | SPI NAND FLASH (256MB) |
 
-![image](https://github.com/user-attachments/assets/5239631e-7496-4d63-afb6-cb5d83a3d076)
+
+![image](https://github.com/user-attachments/assets/193d7a46-9567-4f2e-927e-13640019437c)
 
 ## Serial Connections
 
 Serial connection is via an FTDI connector with the connections shown below
 
-![image](https://github.com/user-attachments/assets/4eaf71a0-38a8-43e6-96a0-64bf2b1e5828)
+![image](https://github.com/user-attachments/assets/3e74621e-c006-4a3b-ba58-4bf3d8255295)
 
 ![image](https://github.com/user-attachments/assets/6e06a74b-499d-40c2-847c-25092123e930)
 
 ## Serial Access via Putty
 
 ![image](https://github.com/user-attachments/assets/1898c095-cad8-4a61-8ec0-295c7eb2bf3b)
+
+![image](https://github.com/user-attachments/assets/44d44ef7-221e-4c76-b543-bf13a3147d6e)
+
 
 Login as root and use the luckfox password you configured in buildroot.
 

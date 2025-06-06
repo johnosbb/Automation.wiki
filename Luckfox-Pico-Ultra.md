@@ -265,8 +265,8 @@ ap_scan=1
 update_config=1
 
 network={
-        ssid="bregenz_hb_2.4GHz"
-        psk="aa81990034ae"
+        ssid="your ssid"
+        psk="your key"
         key_mgmt=WPA-PSK
 }
 ```

@@ -257,6 +257,20 @@ iface wlan0 inet manual
 
 ```
 
+We need to configure our wifi details in ``` /etc/wpa_supplicant.conf ```
+
+```sh
+ctrl_interface=/var/run/wpa_supplicant
+ap_scan=1
+update_config=1
+
+network={
+        ssid="bregenz_hb_2.4GHz"
+        psk="aa81990034ae"
+        key_mgmt=WPA-PSK
+}
+```
+
 One has to disable the S21appinit script in ```luckfox-pico/output/out/rootfs_uclibc_rv1106/etc/init.d``` in order to stop the RKLunch.sh script starting udhcpc and overriding the static assignment.
 
 Alternatively we can disable udhcp in the busybox menuconfig in buildroot. This will allow our static interfaces file determine the network settings.

@@ -216,15 +216,15 @@ __S40network Script__
 ```sh
 #!/bin/sh
 #/etc/init.d/S40network
-echo "Checking for Ethernet link..."
+scho "Checking for Ethernet link..."
 # Wait for other services to initialize
 sleep 3
 # Check if eth0 has a link
-if [ "$(cat /sys/class/net/eth0/carrier 2>/dev/null)" = "1" ]; then
+if [ "$( at /sys/class/net/eth0/carrier 2>/dev/null)" = "1" ]; then
     echo "WLan: Ethernet is connected. Using eth0 instead."
     ifconfig eth0 192.168.1.202 netmask 255.255.255.0 up
-    route del default 2>/dev/null
-    route add default gw 192.168.1.254 eth0
+    ip route del default 2>/dev/null
+    ip route add default via 192.168.1.254 dev eth0
 else
     echo "Wlan: Ethernet not connected. Falling back to Wifi"
     ifconfig eth0 down  # We bring this down as we will not be using it
@@ -235,10 +235,11 @@ else
     sleep 5  # wait for association
     echo "Wlan: Configuring wlan gateway"
     ifconfig wlan0 192.168.1.206 netmask 255.255.255.0 up
-    route del default 2>/dev/null
-    route add default gw 192.168.1.254 wlan0
+    ip route del default 2>/dev/null
+    ip route add default via 192.168.1.254 dev wlan0
     echo "Wlan: Wi-Fi setup complete"
 fi
+echo -e "nameserver 8.8.8.8\nnameserver 1.1.1.1" > /etc/resolv.con
 ```
 
 I then use this modified interfaces file

@@ -346,6 +346,11 @@ video_rkcif           130130  3
 rk_dvbm                 5813  2 mpp_vcodec,video_rkisp
 
 ```
+## Kernel Configuration
+
+vmlinux can be found in: ```/mnt/buildroot_volume/luckfox-pico/sysdrv/out/bin/board_uclibc_rv1106/vmlinux```
+
+Other kernel files can be found in ```./out/bin/board_uclibc_rv1106/```
 
 ## ToolChain File for CMake
 
@@ -386,7 +391,7 @@ SET(CMAKE_EXE_LINKER_FLAGS "-static-libgcc -static-libstdc++")
 ## Toolchain
 
 
-Defualt Toolchain
+Default Toolchain
 
 ```
 ../../../tools/linux/toolchain/arm-rockchip830-linux-uclibcgnueabihf

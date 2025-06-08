@@ -147,6 +147,14 @@ echo "✅ Flash complete. You can now remove the SD card."
 
 ![image](https://github.com/user-attachments/assets/42c86478-c6dc-4afc-9321-e2ca08c220c9)
 
+
+## Kernel Debugging
+
+The __vmlinux__ file can be found in ```./output/build/linux-custom/vmlinux```.
+
+
+
+
 ## References
 
 - [Buildroot Manual](https://buildroot.org/downloads/manual/manual.html)

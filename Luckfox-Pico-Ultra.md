@@ -360,8 +360,24 @@ TARGET_UBOOT_CONFIG=luckfox_rv1106_uboot_defconfig rk-emmc.config
 TARGET_SPL_CONFIG=
 TARGET_KERNEL_CONFIG=luckfox_rv1106_linux_defconfig rv1106-bt.config
 TARGET_KERNEL_DTS=rv1106g-luckfox-pico-ultra-w.dts
+```
 
 ```
+make[1]: Leaving directory '/mnt/buildroot_volume/luckfox-pico/sysdrv/source/kernel'
+make -C /mnt/buildroot_volume/luckfox-pico/sysdrv/source/kernel ARCH=arm savedefconfig
+make[1]: Entering directory '/mnt/buildroot_volume/luckfox-pico/sysdrv/source/kernel'
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTLD  scripts/kconfig/conf
+make[1]: Leaving directory '/mnt/buildroot_volume/luckfox-pico/sysdrv/source/kernel'
+make: Leaving directory '/mnt/buildroot_volume/luckfox-pico/sysdrv'
+[build.sh:info] Kernel Save Defconfig
+make: Entering directory '/mnt/buildroot_volume/luckfox-pico/sysdrv'
+MDEBUG: KERNEL_DIR = /mnt/buildroot_volume/luckfox-pico/sysdrv/source/kernel
+MDEBUG: KERNEL_CFG = luckfox_rv1106_linux_defconfig
+cp  /mnt/buildroot_volume/luckfox-pico/sysdrv/source/kernel/defconfig /mnt/buildroot_volume/luckfox-pico/sysdrv/source/kernel/arch/arm/configs/luckfox_rv1106_linux_defconfig
+make: Leaving directory '/mnt/buildroot_volume/luckfox-pico/sysdrv'
+```
+
 ## ToolChain File for CMake
 
 # toolchain.cmake

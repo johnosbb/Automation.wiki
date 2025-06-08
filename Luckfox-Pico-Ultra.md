@@ -353,6 +353,15 @@ vmlinux can be found in: ```/mnt/buildroot_volume/luckfox-pico/sysdrv/out/bin/bo
 
 Other kernel files can be found in ```./out/bin/board_uclibc_rv1106/```
 
+
+```
+TARGET_ARCH=arm
+TARGET_UBOOT_CONFIG=luckfox_rv1106_uboot_defconfig rk-emmc.config
+TARGET_SPL_CONFIG=
+TARGET_KERNEL_CONFIG=luckfox_rv1106_linux_defconfig rv1106-bt.config
+TARGET_KERNEL_DTS=rv1106g-luckfox-pico-ultra-w.dts
+
+```
 ## ToolChain File for CMake
 
 # toolchain.cmake

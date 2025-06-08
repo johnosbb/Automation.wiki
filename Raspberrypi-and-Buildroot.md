@@ -87,7 +87,65 @@ make linux-update-defconfig
 
 make linux-update-defconfig can be configured to save the linux configuration to a specified path by setting BR2_LINUX_KERNEL_USE_CUSTOM_CONFIG. It simplifies the config file by removing default values. However, this only works with kernels starting from 2.6.33. 
 
+## Flashing Images
 
+```
+#!/bin/bash
+
+# Usage: sudo ./flash_pi_image.sh /path/to/SDCard.img /dev/sdX
+# Example: sudo ./flash_pi_image.sh ./SDCard.img /dev/sde
+
+set -e
+
+IMAGE="$1"
+DEVICE="$2"
+
+# Validate arguments
+if [[ -z "$IMAGE" || -z "$DEVICE" ]]; then
+  echo "Usage: sudo $0 /path/to/SDCard.img /dev/sdX"
+  exit 1
+fi
+
+if [[ ! -f "$IMAGE" ]]; then
+  echo "Error: Image file '$IMAGE' does not exist."
+  exit 1
+fi
+
+if [[ ! -b "$DEVICE" ]]; then
+  echo "Error: Device '$DEVICE' is not a valid block device."
+  exit 1
+fi
+
+# Confirm with user
+echo "⚠️  You are about to write '$IMAGE' to '$DEVICE'"
+echo "This will ERASE all data on $DEVICE!"
+read -rp "Are you sure? (yes/NO): " confirm
+
+if [[ "$confirm" != "yes" ]]; then
+  echo "Aborted."
+  exit 1
+fi
+
+echo "Unmounting any mounted partitions on $DEVICE..."
+for part in $(ls ${DEVICE}?* 2>/dev/null); do
+  sudo umount "$part" 2>/dev/null || true
+done
+
+echo "Writing image..."
+sudo dd if="$IMAGE" of="$DEVICE" bs=4M status=progress conv=fsync
+
+echo "Syncing..."
+sync
+
+echo "Ejecting..."
+sudo eject "$DEVICE"
+
+echo "✅ Flash complete. You can now remove the SD card."
+
+```
+## Serial Port Connection
+
+![image](https://github.com/user-attachments/assets/42c86478-c6dc-4afc-9321-e2ca08c220c9)
 
 ## References
 

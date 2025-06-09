@@ -272,9 +272,24 @@ network={
 }
 ```
 
-One has to disable the S21appinit script in ```luckfox-pico/output/out/rootfs_uclibc_rv1106/etc/init.d``` in order to stop the RKLunch.sh script starting udhcpc and overriding the static assignment.
 
-Alternatively we can disable udhcp in the busybox menuconfig in buildroot. This will allow our static interfaces file determine the network settings.
+I also created a script S99network_fixup, to restorethe default route which appears to get reset by other scripts.
+
+```
+#!/bin/sh
+#/etc/init.d/S99network_fixup
+echo "FIXUP: Fixing Ethernet configuration..."
+echo "[S99network_fixup] Restoring default route for wlan0" >> /var/log/fixroute.log
+echo -e "nameserver 8.8.8.8\nnameserver 1.1.1.1" > /etc/resolv.conf
+ip route del default 2>/dev/null
+ip route add default via 192.168.1.254 dev wlan0
+ip route >> /var/log/fixroute.log
+```
+
+
+The script S21appinit script in ```luckfox-pico/output/out/rootfs_uclibc_rv1106/etc/init.d``` launches the RKLunch.sh script starting udhcpc and overriding the static assignment. However, this script loads the required kernel modules so we cannot disable it without loading those modules by some other means. The modifications above are a better option.
+
+We can disable udhcp in the busybox menuconfig in buildroot. This will allow our static interfaces file determine the network settings, but the scripts above are still required.
 
 ![image](https://github.com/user-attachments/assets/9e8d901a-6c80-46fb-9265-9a4859525065)
 

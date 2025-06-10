@@ -453,6 +453,39 @@ cp  /mnt/buildroot_volume/luckfox-pico/sysdrv/source/kernel/defconfig /mnt/build
 make: Leaving directory '/mnt/buildroot_volume/luckfox-pico/sysdrv'
 ```
 
+
+## Kernel Modules
+
+| Module Name                              | Description                                                                 |
+|------------------------------------------|-----------------------------------------------------------------------------|
+| video_rkcif.ko                           | Rockchip Camera Interface Framework (video capture front-end)              |
+| gspca_main.ko                            | Generic Linux USB webcam driver framework (GSPCA)                          |
+| aic8800_bsp.ko                           | AIC8800 wireless chipset driver (likely Wi-Fi or Bluetooth)                |
+| rknpu.ko                                 | Rockchip Neural Processing Unit (NPU) driver                               |
+| aes_generic.ko                           | Generic AES cryptographic algorithm module                                 |
+| rockit.ko                                | Possibly a proprietary Rockchip module (unclear without further context)   |
+| sc3336.ko                                | Camera sensor driver (likely for SC3336 CMOS sensor)                       |
+| rk_dvbm.ko                               | Rockchip Digital Video Broadcasting (DVB) module                           |
+| mpp_vcodec.ko                            | Rockchip Multi-Media Processing Platform (video codec support)             |
+| mac80211.ko                              | Linux 802.11 MAC layer (wireless networking framework)                     |
+| aic8800_btlpm.ko                         | AIC8800 low-power mode driver                                              |
+| mis5001.ko                               | Camera sensor module (likely for MIS5001 sensor)                           |
+| ctr.ko                                   | Counter mode cryptographic module                                          |
+| rve.ko                                   | Rockchip Video Engine (post-processing, composition)                       |
+| rga3.ko                                  | Rockchip Graphics Acceleration 3 (2D raster acceleration)                  |
+| libarc4.ko                               | ARC4 stream cipher implementation                                          |
+| ghash-generic.ko                         | GHASH algorithm for Galois/Counter Mode (GCM)                              |
+| phy-rockchip-csi2-dphy-hw.ko             | Rockchip MIPI CSI-2 D-PHY hardware interface support                       |
+| ccm.ko                                   | Counter with CBC-MAC (CCM) cryptographic module                            |
+| gf128mul.ko                              | GF(2^128) multiplication support for crypto                                |
+| ipv6.ko                                  | IPv6 network protocol support                                              |
+| cfg80211.ko                              | Linux wireless configuration API                                           |
+| video_rkisp.ko                           | Rockchip Image Signal Processor (ISP) driver                               |
+| gcm.ko                                   | Galois/Counter Mode (GCM) cryptographic support                            |
+| phy-rockchip-csi2-dphy.ko                | Rockchip MIPI CSI-2 D-PHY physical layer driver                            |
+| aic8800_fdrv.ko                          | AIC8800 firmware driver (possibly combined Wi-Fi/BT)                       |
+
+
 ## ToolChain File for CMake
 
 # toolchain.cmake

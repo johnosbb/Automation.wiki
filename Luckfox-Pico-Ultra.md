@@ -615,6 +615,79 @@ Python Host Side Code
 ./rknn-toolkit2/rknn-toolkit2/examples/tflite/mobilenet_v1
 ```
 
+Running the demo
+
+```
+./rknn_mobilenet_demo ./model/RV1106/mobilenet_v1.rknn model/dog_224x224.jpg
+./rknn_mobilenet_demo ./model/RV1106/mobilenet_v1.rknn model/cat_224x224.jpg
+```
+
+Output
+
+```
+
+[DEBUG] Model initialization status: SUCCESS
+rknn_api/rknnrt version: 1.6.0 (2de554906@2024-01-17T14:53:41), driver version: 0.9.2
+model input num: 1, output num: 1
+[DEBUG] Model input/output numbers seem valid.
+input tensors:
+  index=0, name=input:0, n_dims=4, dims=[1, 224, 224, 3], n_elems=150528, size=150528, fmt=NHWC, type=UINT8, qnt_type=AFFINE, zp=0, scale=0.007812
+[DEBUG] Input tensor 0 attributes dumped.
+output tensors:
+  index=0, name=MobilenetV1/Logits/SpatialSqueeze:0, n_dims=4, dims=[1, 1, 1, 1008], n_elems=1008, size=1008, fmt=NHWC, type=INT8, qnt_type=AFFINE, zp=-53, scale=0.108075
+[DEBUG] Output tensor 0 attributes dumped.
+custom string:
+[DEBUG] Loaded image properties:
+[DEBUG] Original image dimensions: 224x224x3
+[DEBUG] Required image dimensions (from model input attr): 224x224x3
+[DEBUG] Image loaded and processed successfully.
+[DEBUG] Input data copied directly (width == stride).
+[DEBUG] Input tensor memory set successfully.
+[DEBUG] Output tensor 0 memory set successfully.
+Begin perf ...
+   0: Elapse Time = 8.93ms, FPS = 112.04
+[DEBUG] RKNN run for loop 0 completed.
+[DEBUG] First few values of output tensor 0: -3.999451, -2.053772, -4.648010...
+19.456787 - 156 - Blenheim spaniel
+16.646362 - 155 - Shih-Tzu
+13.727844 - 205 - flat-coated retriever
+12.430725 - 284 - Siamese cat, Siamese
+10.376953 - 260 - chow, chow chow
+[DEBUG] RKNN input and output memories destroyed.
+[DEBUG] RKNN context destroyed.
+[DEBUG] Input image data freed.
+[DEBUG] Model initialization status: SUCCESS
+rknn_api/rknnrt version: 1.6.0 (2de554906@2024-01-17T14:53:41), driver version: 0.9.2
+model input num: 1, output num: 1
+[DEBUG] Model input/output numbers seem valid.
+input tensors:
+  index=0, name=input:0, n_dims=4, dims=[1, 224, 224, 3], n_elems=150528, size=150528, fmt=NHWC, type=UINT8, qnt_type=AFFINE, zp=0, scale=0.007812
+[DEBUG] Input tensor 0 attributes dumped.
+output tensors:
+  index=0, name=MobilenetV1/Logits/SpatialSqueeze:0, n_dims=4, dims=[1, 1, 1, 1008], n_elems=1008, size=1008, fmt=NHWC, type=INT8, qnt_type=AFFINE, zp=-53, scale=0.108075
+[DEBUG] Output tensor 0 attributes dumped.
+custom string:
+[DEBUG] Loaded image properties:
+[DEBUG] Original image dimensions: 224x224x3
+[DEBUG] Required image dimensions (from model input attr): 224x224x3
+[DEBUG] Image loaded and processed successfully.
+[DEBUG] Input data copied directly (width == stride).
+[DEBUG] Input tensor memory set successfully.
+[DEBUG] Output tensor 0 memory set successfully.
+Begin perf ...
+   0: Elapse Time = 8.90ms, FPS = 112.31
+[DEBUG] RKNN run for loop 0 completed.
+[DEBUG] First few values of output tensor 0: -3.458984, -2.486145, 0.108093...
+12.322632 - 283 - Persian cat
+11.565979 - 282 - tiger cat
+11.565979 - 286 - cougar, puma, catamount, mountain lion, painter, panther, Felis concolor
+10.052673 - 278 - kit fox, Vulpes macrotis
+9.728394 - 279 - Arctic fox, white fox, Alopex lagopus
+[DEBUG] RKNN input and output memories destroyed.
+[DEBUG] RKNN context destroyed.
+[DEBUG] Input image data freed.
+
+```
 ### Yolo5 Demo
 C code for the board is in
 

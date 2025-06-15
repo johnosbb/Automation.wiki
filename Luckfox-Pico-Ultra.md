@@ -630,7 +630,7 @@ insmod rknpu.ko
 ## Dependencies
 
 - The demo currently requires a directory _model_ which contains the list of object classes: _coco_80_labels_list.txt model_
-- Command Line: ```./rknn_yolov5_demo yolov5s-640-640.rknn bus.jpg ```
+- Command Line: ```./rknn_yolov5_demo ./model/RV1106/yolov5s-640-640.rknn model/image_640_640.jpg ./model/coco_80_labels_list.txt ```
 - Expected output:
 
 ```

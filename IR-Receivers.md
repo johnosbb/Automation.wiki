@@ -67,16 +67,10 @@
 
 Different Models have different pinouts. The raw vs18388 part has 
 
-```txt
 Pinout Reminder (for VS1838B):
-Usually, when looking at the flat face of the VS1838B with pins downwards:
 
-OUT (Signal) – Left pin
+![image](https://github.com/user-attachments/assets/8f1666e2-a62d-498a-8220-75cfa01cdeda)
 
-GND – Middle pin
-
-VCC (typically 3.3V–5V) – Right pin
-```
 ## References
 
 - [IRRemote Library](https://docs.arduino.cc/libraries/irremote/)

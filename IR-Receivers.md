@@ -64,6 +64,19 @@
 - Pin 2 positive power
 - Pin 3 is ground
 
+
+Different Models have different pinouts. The raw vs18388 part has 
+
+```txt
+Pinout Reminder (for VS1838B):
+Usually, when looking at the flat face of the VS1838B with pins downwards:
+
+OUT (Signal) – Left pin
+
+GND – Middle pin
+
+VCC (typically 3.3V–5V) – Right pin
+```
 ## References
 
 - [IRRemote Library](https://docs.arduino.cc/libraries/irremote/)

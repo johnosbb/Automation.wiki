@@ -751,4 +751,7 @@ person @ (79 354 122 516) 0.349307
 Releasing rknn memory
 ```
 
+## Camera
+
+- [Information on the Camera](https://wiki.luckfox.com/Luckfox-Pico/Luckfox-Pico-RV1106/Luckfox-Pico-Ultra-W/Luckfox-Pico-pinout/CSI-Camera)
 

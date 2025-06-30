@@ -760,6 +760,7 @@ Releasing rknn memory
 ## OpenCV Compatibility
 
 - [Simple example of capturing image](https://files.luckfox.com/wiki/Luckfox-Pico/Software/opencv-mobile-4.10.0-luckfox-pico.zip)
+- [Examples for OpenCV Mobile](https://wiki.luckfox.com/zh/Luckfox-Pico/Luckfox-Pico-RV1106/Luckfox-Pico-Ultra-W/Luckfox-Pico-opencv-mobile/)
 
 Cmake for the example:
 

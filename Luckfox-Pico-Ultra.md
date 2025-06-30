@@ -8,6 +8,7 @@
 - [Youtube Introduction to Pico Max](https://www.youtube.com/watch?v=j312_PoFurs)
 - [RKNN Model Zoo](https://github.com/airockchip/rknn_model_zoo)
 - [yolov5 on LuckFox](https://github.com/airockchip/yolov5)
+- [OpenCV Mobile](https://github.com/nihui/opencv-mobile)
 - [Computer Vision on Pico Max](https://www.youtube.com/watch?v=PdgeH8H5iN0)
 - [RKMPI-example](https://wiki.luckfox.com/Luckfox-Pico/RKMPI-example/)
 - [Rockchip RKNPU User Guide](https://github.com/luckfox-eng29/luckfox_pico_rknn_example/blob/master/doc/02_Rockchip_RKNPU_User_Guide_RKNN_SDK_V1.6.0_EN.pdf)

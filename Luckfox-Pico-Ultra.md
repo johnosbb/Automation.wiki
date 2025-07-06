@@ -37,6 +37,7 @@ Serial connection is via an FTDI connector with the connections shown below
 
 ![image](https://github.com/user-attachments/assets/3e74621e-c006-4a3b-ba58-4bf3d8255295)
 
+![image](https://github.com/user-attachments/assets/676c64cb-d25e-4c03-9f81-2286da141b8e)
 
 
 ## Serial Access via Putty
@@ -90,7 +91,7 @@ source env_install_toolchain.sh
 ./build.sh buildrootconfig
 ```
 
-
+fserial
 To regenerate the RootfS
 
 ```

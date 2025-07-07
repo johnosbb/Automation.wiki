@@ -852,3 +852,37 @@ int main()
 
 ```
 
+
+## Interboard Comms
+
+### Serial
+
+Run luckfox-config and select UART. Enable Uart4
+
+Then confirm on the board that its available
+
+```bash
+ls /dev/ttyS*
+/dev/ttyS1
+/dev/ttyS3
+```
+
+Use the stty tool to query its communication parameters:
+
+```sh
+# stty -F /dev/ttyS3
+speed 9600 baud; line = 0; -brkint -imaxbel
+````
+
+Modify the baud rate, where ispeed is the input speed, and ospeed is the output speed:
+
+```sh
+# stty -F /dev/ttyS3 ispeed 115200 ospeed 115200
+```
+Disable echo:
+
+```sh
+stty -F /dev/ttyS3 -echo
+```
+
+![image](https://github.com/user-attachments/assets/764ba938-fc53-462f-a764-5dbdfe6ff2c9)

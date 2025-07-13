@@ -2,7 +2,6 @@
 
 Buildroot is an invaluable open-source tool for embedded Linux development, streamlining the creation of highly customized and minimal Linux systems, perfect for resource-constrained devices like the Raspberry Pi. It achieves this by automating the entire build process, from fetching source code to compiling the cross-compilation toolchain, bootloader, Linux kernel, and ultimately generating a root filesystem image. For Raspberry Pi users, Buildroot offers "defconfigs" (default configurations) tailored for various models, such as raspberrypi_defconfig (for older models), raspberrypi3_defconfig, and raspberrypi5_defconfig. These defconfigs provide an excellent starting point, pre-selecting the necessary components and settings to get a functional Linux image for your specific Raspberry Pi hardware, which you can then further customize using make menuconfig to include desired applications and features.
 
-Raspberry Pi models from the original Pi 1 through to the latest Pi 5 are well-supported, allowing you create highly optimized and compact embedded systems for a wide range of applications.
 
 ## Downloading Buildroot
 
@@ -10,7 +9,11 @@ You can download buildroot from [here](https://gitlab.com/buildroot.org/buildroo
 
 ## Configuring for a specific Pi Model
 
-```
+Raspberry Pi models from the original Pi 1 through to the latest Pi 5 are well-supported, allowing you create highly optimized and compact embedded systems for a wide range of applications.
+
+To configure for the Raspberry Pi 3 model we would run:
+
+```bash
 make raspberrypi3_defconfig
 ```
 ## Customizing the Configuration

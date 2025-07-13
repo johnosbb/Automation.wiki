@@ -67,9 +67,11 @@ iface eth0 inet static
 
 
 
-## Turning on Packages
+## Buildroot Packages
 
-Buildroot can be a little unpredictable about wether newly added packages are included in the rootfs, so after turning on a package we may need to force its inclusion in the rootfs, for example, to enable ssh access one would run the commands below:
+In Buildroot, the concept of "packages" is central to building your embedded Linux system. A package represents a piece of software (like BusyBox, OpenSSH, or a custom application) that Buildroot can download, configure, compile, and install onto your target device's root filesystem. Buildroot provides a vast collection of pre-defined packages, each with its own .mk file (Makefile fragment) that specifies its version, download location, dependencies, and build steps. Users enable or disable these packages primarily through Buildroot's intuitive make menuconfig interface. Navigating the hierarchical menus, typically under "Target packages," allows you to select or deselect specific software components. When a package is enabled (marked with [*]), Buildroot automatically ensures all its necessary build-time and run-time dependencies are also included. Conversely, disabling a package removes it and any of its unique dependencies, resulting in a smaller, more optimized final image. This granular control over packages empowers developers to create highly customized and minimal systems, only including what's strictly required for their application, thereby saving valuable flash and RAM resources on embedded devices like the Raspberry Pi.
+
+Buildroot can be a little unpredictable about when newly added packages are included in the rootfs, so after turning on a package we may need to force its inclusion in the rootfs, for example, to enable ssh access one would run the commands below:
 
 ```
 make dropbear-reinstall

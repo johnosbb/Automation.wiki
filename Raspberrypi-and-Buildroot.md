@@ -1,5 +1,13 @@
 # Buildroot Configuration
 
+Buildroot is an invaluable open-source tool for embedded Linux development, streamlining the creation of highly customized and minimal Linux systems, perfect for resource-constrained devices like the Raspberry Pi. It achieves this by automating the entire build process, from fetching source code to compiling the cross-compilation toolchain, bootloader, Linux kernel, and ultimately generating a root filesystem image. For Raspberry Pi users, Buildroot offers "defconfigs" (default configurations) tailored for various models, such as raspberrypi_defconfig (for older models), raspberrypi3_defconfig, and raspberrypi5_defconfig. These defconfigs provide an excellent starting point, pre-selecting the necessary components and settings to get a functional Linux image for your specific Raspberry Pi hardware, which you can then further customize using make menuconfig to include desired applications and features.
+
+Raspberry Pi models from the original Pi 1 through to the latest Pi 5 are well-supported, allowing you create highly optimized and compact embedded systems for a wide range of applications.
+
+## Downloading Buildroot
+
+You can download buildroot from [here](https://gitlab.com/buildroot.org/buildroot/). Or, you can download stable releases as compressed tarballs from the official Buildroot website's download page: [buildroot downloads](https://buildroot.org/downloads/)
+
 ## Configuring for a specific Pi Model
 
 ```
@@ -89,7 +97,14 @@ make linux-update-defconfig can be configured to save the linux configuration to
 
 ## Flashing Images
 
+The most straightforward way of flashing your image to the board is to use the [pri-imager](https://www.raspberrypi.com/software/). On Ubuntu this can be installed with 
+```bash
+sudo apt install rpi-imager
 ```
+
+You can also flash the image using a script built around the _dd_ command as shown below.
+
+```bash
 #!/bin/bash
 
 # Usage: sudo ./flash_pi_image.sh /path/to/SDCard.img /dev/sdX

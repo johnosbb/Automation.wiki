@@ -66,7 +66,7 @@ iface eth0 inet static
 
 ## Turning on Packages
 
-Buildroot can be a little unpredictable about wether newly added packages are included in the rootfs, so after turning on a package we may need to force its inclusion in the rootfs, for example, to enable ssh access I had to do.
+Buildroot can be a little unpredictable about wether newly added packages are included in the rootfs, so after turning on a package we may need to force its inclusion in the rootfs, for example, to enable ssh access one would run the commands below:
 
 ```
 make dropbear-reinstall

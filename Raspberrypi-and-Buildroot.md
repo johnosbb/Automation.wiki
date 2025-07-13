@@ -44,19 +44,7 @@ iface eth0 inet static
     hostname $(hostname)
 ```
 
-## Flashing the Buildroot Image
 
-```
-IMAGE=sdcard.img
-SDCARD_LOCATION=/dev/sde
-IMAGE_PATH=/mnt/500GB/buildroot_pi/buildroot_2025/output/images/
-#rm -rf $IMAGE_PATH/*.img
-echo "Writing image $IMAGE ..."
-sudo dd if=$IMAGE_PATH/$IMAGE of=$SDCARD_LOCATION bs=4M status=progress
-echo "Syncing changes ..."
-sync
-
-```
 
 ## Turning on Packages
 
@@ -104,6 +92,21 @@ sudo apt install rpi-imager
 
 You can also flash the image using a script built around the _dd_ command as shown below.
 
+
+```
+IMAGE=sdcard.img
+SDCARD_LOCATION=/dev/sde
+IMAGE_PATH=/mnt/500GB/buildroot_pi/buildroot_2025/output/images/
+#rm -rf $IMAGE_PATH/*.img
+echo "Writing image $IMAGE ..."
+sudo dd if=$IMAGE_PATH/$IMAGE of=$SDCARD_LOCATION bs=4M status=progress
+echo "Syncing changes ..."
+sync
+
+```
+
+You can extend this to be more elaborate with error checking and warnings as shown in the next script:
+
 ```bash
 #!/bin/bash
 
@@ -132,7 +135,7 @@ if [[ ! -b "$DEVICE" ]]; then
 fi
 
 # Confirm with user
-echo "⚠️  You are about to write '$IMAGE' to '$DEVICE'"
+echo "You are about to write '$IMAGE' to '$DEVICE'"
 echo "This will ERASE all data on $DEVICE!"
 read -rp "Are you sure? (yes/NO): " confirm
 
@@ -155,7 +158,7 @@ sync
 echo "Ejecting..."
 sudo eject "$DEVICE"
 
-echo "✅ Flash complete. You can now remove the SD card."
+echo "Flash complete. You can now remove the SD card."
 
 ```
 ## Serial Port Connection

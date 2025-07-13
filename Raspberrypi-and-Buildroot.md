@@ -15,8 +15,26 @@ make raspberrypi3_defconfig
 ```
 ## Customizing the Configuration
 
+In Buildroot, an overlay is a mechanism that allows you to customize your build without directly modifying the Buildroot source code. Think of it as a transparent layer placed on top of the standard Buildroot directories. When Buildroot goes to look for a file (like a package definition, a board configuration, or a root filesystem file), it first checks your overlay directories. If the file exists there, Buildroot uses the version from your overlay; otherwise, it falls back to its own internal files. This "lookup" order is crucial.
 
-Create an overlay directory
+The simplist form of overlay is the _Root Filesystem Overlay_ (BR2_ROOTFS_OVERLAY). This is a simpler type of overlay specifically for the root filesystem. The directory specified by BR2_ROOTFS_OVERLAY (or multiple directories separated by spaces) contains files and directories that will be copied directly on top of the generated root filesystem.
+
+For example, if you have:
+
+```
+my_rootfs_overlay/
+├── etc/
+│   └── my_custom_file.conf
+└── usr/
+    └── bin/
+        └── my_script.sh
+```
+
+These files will end up in ```/etc/my_custom_file.conf``` and ```/usr/bin/my_script.sh``` on your target device, potentially overwriting existing files in the root filesystem if they have the same path.
+
+You configure this in make menuconfig under ```"Filesystem images" -> "Root filesystem overlays"```.
+
+Creating an _Root Filesystem Overlay_ directory overlay:
 
 ```
 cd buildroot_pi

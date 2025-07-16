@@ -12,5 +12,6 @@ The basic use instructions can be found [here](https://www.waveshare.com/wiki/WA
 ## References
 - [Waveshare Rover Wiki](https://www.waveshare.com/wiki/WAVE_ROVER)
 - [WaveShare Website](https://www.waveshare.com/wave-rover.htm)
+- [General Driver Board For Robots](https://www.waveshare.com/General-Driver-for-Robots.htm)
 
 

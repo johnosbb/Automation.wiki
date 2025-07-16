@@ -2,6 +2,8 @@
 
 WAVE ROVER Flexible And Expandable 4WD Mobile Robot Chassis, Full Metal Body, Multiple Hosts Support, With Onboard ESP32 Module
 
+<img width="418" height="301" alt="image" src="https://github.com/user-attachments/assets/10267415-bebc-4c38-baa3-bd0f523c3535" />
+
 
 ## Basic Use
 

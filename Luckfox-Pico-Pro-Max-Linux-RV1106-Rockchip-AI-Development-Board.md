@@ -1,6 +1,8 @@
 # Luckfox Pico Pro Max Linux RV1106 Rockchip AI Development Board
 
 
+## References
+
 - [Manufacturers Website](https://www.luckfox.com/Luckfox-Pico-Max)
 - [Quick Start Guide](https://wiki.luckfox.com/Luckfox-Pico/Luckfox-Pico-quick-start/)
 - [Firmware Link](https://drive.google.com/drive/folders/1sFUWjYpDDisf92q9EwP1Ia7lHgp9PaFS)
@@ -475,5 +477,6 @@ bus @ (94 130 553 464) 0.697389
 person @ (79 354 122 516) 0.349307
 Releasing rknn memory
 ```
+
 
 

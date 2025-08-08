@@ -73,3 +73,5 @@ void loop() {
   Serial.println("cm");
 }
 ```
+
+<img width="1126" height="505" alt="image" src="https://github.com/user-attachments/assets/9de180c6-6495-4cb5-b00a-a324442c6c24" />

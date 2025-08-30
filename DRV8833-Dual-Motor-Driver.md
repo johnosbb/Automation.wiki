@@ -282,7 +282,7 @@ void rotateLeft(int /*lD1*/, int /*lD2*/, int /*lSpeed*/,
   updateMotorStatus();
 }
 
-
+```
 ### Direction + PWM rule for DRV8833
 
 - Forward: IN1=LOW, IN2=PWM(duty)

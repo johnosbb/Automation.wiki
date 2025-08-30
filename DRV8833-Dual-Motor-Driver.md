@@ -59,6 +59,7 @@ STBY: To active Standby mode, it should be HIGH
 NC: Not used
 ```
 
+
 ## References
 
 - [DRV8833 Tutorial](https://electropeak.com/learn/interfacing-drv8833-dual-motor-driver-module-with-arduino/?srsltid=AfmBOorIDL-MR9hFs7B0aEM6XPwyeIgc9Ey8eWhaEksl5SLFefcD7R5a)

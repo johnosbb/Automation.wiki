@@ -221,6 +221,7 @@ __S40network Script__
 ```sh
 #!/bin/sh
 # /etc/init.d/S40network
+
 LOG_FILE="/tmp/S40network.log"
 
 log() {
@@ -229,7 +230,7 @@ log() {
 
 log "=== Starting S40network ==="
 log "=== Disabling USB networking ==="
-rm  -rf /etc/init.d/S99usb0config
+rm -rf /etc/init.d/S99usb0config
 
 log "=== Copying Customized files ==="
 cp /customised/resolv.conf /etc/
@@ -237,7 +238,7 @@ cp /customised/wpa_supplicant.conf /etc/
 
 log "=== Starting S40network ==="
 log "Checking for Ethernet link..."
-sleep 3
+sleep 5
 
 CARRIER=$(cat /sys/class/net/eth0/carrier 2>/dev/null)
 log "eth0 carrier = $CARRIER"
@@ -249,44 +250,47 @@ if [ "$CARRIER" = "1" ]; then
     ip route add default via 192.168.1.254 dev eth0
 else
     log "Ethernet not connected. Falling back to Wifi."
-    
+
     ifconfig eth0 down
-    
+
     log "Killing any existing wpa_supplicant..."
     killall wpa_supplicant 2>/dev/null
-    
-    log "Starting wpa_supplicant with retry..."
-    MAX_RETRIES=3
-    TRY=1
-    while [ $TRY -le $MAX_RETRIES ]; do
-        log "Attempt $TRY: Starting wpa_supplicant..."
-        wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant.conf
-        sleep 5
-        
-        STATUS=$(iw wlan0 link)
-        echo "$STATUS" | tee -a "$LOG_FILE"
-        echo "$STATUS" | grep -q "Connected"
-        if [ $? -eq 0 ]; then
-            log "wpa_supplicant connected successfully."
+
+    log "Starting wpa_supplicant (multiple SSIDs handled by /etc/wpa_supplicant.conf)..."
+    wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant.conf
+
+    # Wait up to 30 seconds for WPA state COMPLETED
+    TIMEOUT=30
+    ELAPSED=0
+    WPA_STATE=""
+    while :; do
+        WPA_STATE=$(wpa_cli -i wlan0 status 2>/dev/null | awk -F= '/^wpa_state=/{print $2}')
+        if [ "$WPA_STATE" = "COMPLETED" ]; then
             break
-        else
-            log "wpa_supplicant not connected, killing and retrying..."
-            killall wpa_supplicant 2>/dev/null
         fi
-        TRY=$((TRY + 1))
+        if [ $ELAPSED -ge $TIMEOUT ]; then
+            break
+        fi
+        sleep 1
+        ELAPSED=$((ELAPSED + 1))
     done
-    
-    if [ $TRY -gt $MAX_RETRIES ]; then
-        log "[ERROR] Failed to connect to Wi-Fi after $MAX_RETRIES attempts."
+
+    if [ "$WPA_STATE" != "COMPLETED" ]; then
+        log "[ERROR] Wi-Fi did not connect within ${TIMEOUT}s."
         exit 1
     fi
-    
+
+    SSID=$(wpa_cli -i wlan0 status 2>/dev/null | awk -F= '/^ssid=/{print $2}')
+    BSSID=$(wpa_cli -i wlan0 status 2>/dev/null | awk -F= '/^bssid=/{print $2}')
+    IPREADY=$(ip addr show wlan0 2>/dev/null | grep -q "inet " && echo yes || echo no)
+    log "Connected to SSID: ${SSID:-unknown} (BSSID: ${BSSID:-unknown})"
+
     log "Configuring wlan0 IP"
     ifconfig wlan0 192.168.1.206 netmask 255.255.255.0 up
-    
+
     log "Deleting existing default route if any"
     ip route del default 2>/dev/null
-    
+
     log "Setting default route for wlan0"
     ip route add default via 192.168.1.254 dev wlan0
     if [ $? -ne 0 ]; then
@@ -294,10 +298,10 @@ else
     else
         log "Default route set successfully"
     fi
-    
+
     log "Current route:"
     ip route show | tee -a "$LOG_FILE"
-    
+
     log "Wi-Fi setup complete"
 fi
 
@@ -305,6 +309,7 @@ log "Writing resolv.conf"
 echo -e "nameserver 8.8.8.8\nnameserver 1.1.1.1" > /etc/resolv.conf
 
 log "S40network script complete."
+
 ```
 
 I then use this modified interfaces file
@@ -337,6 +342,53 @@ network={
 }
 ```
 
+We can also create a version of this which handles multiple network options as follows
+
+```bash
+ctrl_interface=/var/run/wpa_supplicant
+update_config=1
+ap_scan=1
+country=IE
+
+# Highest priority. If present, this wins over others even if RSSI is a bit weaker.
+network={
+        ssid="HomeNet_5G"
+        psk="home_password"
+        key_mgmt=WPA-PSK
+        priority=30
+        # If this SSID is hidden:
+        # scan_ssid=1
+        # Optional: force a specific AP if you need it
+        # bssid=aa:bb:cc:dd:ee:ff
+        # Encourage roaming if signal drops
+        bgscan="simple:30:-55:120"
+}
+
+# Same priority as next network. Among these, strongest signal will be chosen.
+network={
+        ssid="OfficeNet"
+        psk="office_password"
+        key_mgmt=WPA-PSK
+        priority=20
+        bgscan="simple:30:-55:120"
+}
+
+network={
+        ssid="LabNet"
+        psk="lab_password"
+        key_mgmt=WPA-PSK
+        priority=20
+        bgscan="simple:30:-55:120"
+}
+
+# Optional open fallback
+network={
+        ssid="GuestOpen"
+        key_mgmt=NONE
+        priority=5
+}
+
+```
 
 I also created a script S99network_fixup, to restorethe default route which appears to get reset by other scripts.
 

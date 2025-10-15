@@ -29,6 +29,10 @@ The basic use instructions can be found [here](https://www.waveshare.com/wiki/WA
 <img width="808" height="634" alt="image" src="https://github.com/user-attachments/assets/7556d645-be83-4ce8-9096-f28eabc0bfd1" />
 
 
+## Configuration
+
+### Web API ipaddress: 192.168.1.40
+
 ## References
 - [Waveshare Rover Wiki](https://www.waveshare.com/wiki/WAVE_ROVER)
 - [WaveShare Website](https://www.waveshare.com/wave-rover.htm)

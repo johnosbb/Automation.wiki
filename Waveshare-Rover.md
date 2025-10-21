@@ -28,6 +28,7 @@ The basic use instructions can be found [here](https://www.waveshare.com/wiki/WA
 
 <img width="808" height="634" alt="image" src="https://github.com/user-attachments/assets/7556d645-be83-4ce8-9096-f28eabc0bfd1" />
 
+[Schematic for Driver Board](https://files.waveshare.com/upload/3/37/General_Driver_for_Robots.pdf)
 
 ## Configuration
 

@@ -32,6 +32,14 @@ The basic use instructions can be found [here](https://www.waveshare.com/wiki/WA
 
 <img width="1248" height="1172" alt="image" src="https://github.com/user-attachments/assets/984d61a6-a011-4936-895e-630faa6ec6fe" />
 
+
+## Uploading a New Image
+
+<img width="434" height="406" alt="image" src="https://github.com/user-attachments/assets/fb77422e-956b-41dc-933c-857caeed47b7" />
+
+- Press and hold the button titled "Boot" (shown as 6 in the diagram above) while applying power.
+- The board should enter download mode.
+
 ## Configuration
 
 ### Web API ipaddress: 192.168.1.40

@@ -34,7 +34,7 @@ The basic use instructions can be found [here](https://www.waveshare.com/wiki/WA
 
 ## Restoring the Factory Image
 
-<img width="1214" height="675" alt="image" src="https://github.com/user-attachments/assets/5b710441-1f90-4030-8ef5-12965ea74564" />
+<img width="2546" height="674" alt="image" src="https://github.com/user-attachments/assets/cce035e4-8a8e-4e35-95bf-d5a5f4aee8d9" />
 
 ## Uploading a New Image
 

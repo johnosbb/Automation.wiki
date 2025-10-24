@@ -30,6 +30,8 @@ The basic use instructions can be found [here](https://www.waveshare.com/wiki/WA
 
 [Schematic for Driver Board](https://files.waveshare.com/upload/3/37/General_Driver_for_Robots.pdf)
 
+<img width="1248" height="1172" alt="image" src="https://github.com/user-attachments/assets/984d61a6-a011-4936-895e-630faa6ec6fe" />
+
 ## Configuration
 
 ### Web API ipaddress: 192.168.1.40

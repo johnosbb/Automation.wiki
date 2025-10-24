@@ -40,6 +40,7 @@ The basic use instructions can be found [here](https://www.waveshare.com/wiki/WA
 - [Waveshare Rover Wiki](https://www.waveshare.com/wiki/WAVE_ROVER)
 - [WaveShare Website](https://www.waveshare.com/wave-rover.htm)
 - [General Driver Board For Robots](https://www.waveshare.com/General-Driver-for-Robots.htm)
+- [General Driver Board for Robots Wiki](https://www.waveshare.com/wiki/General_Driver_for_Robots)
 - [Wave Rover Serial](https://github.com/msanterre/wave_rover_serial)
 
 

@@ -32,6 +32,11 @@ The basic use instructions can be found [here](https://www.waveshare.com/wiki/WA
 
 <img width="1248" height="1172" alt="image" src="https://github.com/user-attachments/assets/984d61a6-a011-4936-895e-630faa6ec6fe" />
 
+
+## ESP wroom 32eu Pinout
+
+<img width="1441" height="762" alt="image" src="https://github.com/user-attachments/assets/9cb3e843-05c6-4283-8e6d-10203108e0f8" />
+
 ## Restoring the Factory Image
 
 <img width="2546" height="674" alt="image" src="https://github.com/user-attachments/assets/cce035e4-8a8e-4e35-95bf-d5a5f4aee8d9" />

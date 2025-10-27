@@ -925,7 +925,7 @@ This does momentarily darken the stream, but it immediately recovers back to its
 It appears that when rkisp starts working, it uses the 3A algorithm to take over the control of gain and exposure time. It cannot then be directly controlled using v4l2-ctl.
 To disable this you can try modifying the file ```/etc/iqfiles/sc3336_CMK-OT2119-PC1_30IRC-F16.json```
 
-There is a section in that for setting ``` main_scene -> ae_calib -> Enable```
+There is a section in that for setting ``` main_scene -> ae_calib -> Enable```, set this to 0 as shown below (the default is 1)
 
 
 ```json

@@ -932,9 +932,7 @@ This disables the automatic control, you can then set the exposure manually by a
 ```bash
 
 v4l2-ctl -d /dev/v4l-subdev2 --set-ctrl=exposure=250
-v4l2-ctl -d /dev/v4l-subdev2 --set-ctrl=exposure=350
-v4l2-ctl -d /dev/v4l-subdev2 --set-ctrl=exposure=450
-v4l2-ctl -d /dev/v4l-subdev2 --set-ctrl=exposure=550
+v4l2-ctl -d /dev/v4l-subdev2 --set-ctrl=analogue_gain=300
 
 ```
 

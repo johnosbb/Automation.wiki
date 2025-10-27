@@ -929,19 +929,19 @@ There is a section in that for setting ``` main_scene -> ae_calib -> Enable```
 
 
 ```json
-        "main_scene":   [{^M
-                        "name": "normal",^M
-                        "sub_scene":    [{^M
-                                        "name": "day",^M
-                                        "scene_isp32":  {^M
-                                                "ae_calib":     {^M
-                                                        "CommCtrl":     {^M
-                                                                "Enable":       0,^M
-                                                                "AecRunInterval":       0,^M
-                                                                "AecOpType":    "RK_AIQ_OP_MODE_AUTO",^M
-                                                                "HistStatsMode":        "CAM_HISTV2_MODE_Y",^M
-                                                                "RawStatsMode": "CAM_RAWSTATSV2_MODE_Y",^M
-                                                                "YRangeMode":   "CAM_YRANGEV2_MODE_FULL",^M
+        "main_scene":   [{
+                        "name": "normal",
+                        "sub_scene":    [{
+                                        "name": "day",
+                                        "scene_isp32":  {
+                                                "ae_calib":     {
+                                                        "CommCtrl":     {
+                                                                "Enable":       0,
+                                                                "AecRunInterval":       0,
+                                                                "AecOpType":    "RK_AIQ_OP_MODE_AUTO",
+                                                                "HistStatsMode":        "CAM_HISTV2_MODE_Y",
+                                                                "RawStatsMode": "CAM_RAWSTATSV2_MODE_Y",
+                                                                "YRangeMode":   "CAM_YRANGEV2_MODE_FULL",
                                                                 "AecGridWeight":
 
 ```

@@ -312,6 +312,14 @@ log "S40network script complete."
 
 ```
 
+Note, the script above copies customised versions of resolv.conf and wpa_supplicant.conf from the /customised directory. These overwrite the current contents of /etc, so any changes to these files should be made in the customised folder.
+
+
+```bash  
+cp /customised/resolv.conf /etc/
+cp /customised/wpa_supplicant.conf /etc/
+```
+
 I then use this modified interfaces file
 
 ```

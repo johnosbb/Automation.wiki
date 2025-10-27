@@ -927,6 +927,25 @@ To disable this you can try modifying the file ```/etc/iqfiles/sc3336_CMK-OT2119
 
 There is a section in that for setting ``` main_scene -> ae_calib -> Enable```
 
+
+```json
+        "main_scene":   [{^M
+                        "name": "normal",^M
+                        "sub_scene":    [{^M
+                                        "name": "day",^M
+                                        "scene_isp32":  {^M
+                                                "ae_calib":     {^M
+                                                        "CommCtrl":     {^M
+                                                                "Enable":       0,^M
+                                                                "AecRunInterval":       0,^M
+                                                                "AecOpType":    "RK_AIQ_OP_MODE_AUTO",^M
+                                                                "HistStatsMode":        "CAM_HISTV2_MODE_Y",^M
+                                                                "RawStatsMode": "CAM_RAWSTATSV2_MODE_Y",^M
+                                                                "YRangeMode":   "CAM_YRANGEV2_MODE_FULL",^M
+                                                                "AecGridWeight":
+
+```
+
 This disables the automatic control, you can then set the exposure manually by adjusting the analogue_gain and exposure afterwards. For example: 
 
 ```bash

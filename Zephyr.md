@@ -67,5 +67,42 @@ Time for more tea!
 cd zephyr
 # we should now be in D:\ESP32Zephyr\zephyrproject\zephyr
 west sdk install
-
 ```
+
+## Build for the ESP32-S3-DevKitC-1
+
+
+Obtain all esp32 blobs:
+
+```bash
+west blobs fetch hal_espressif
+```
+
+### Building Blinky
+
+To build Blinky for the ESP32-s3 Devkit C you will need to modify the device tree to add a definition for the onboard led
+
+```bash
+	aliases {
+		i2c-0 = &i2c0;
+		watchdog0 = &wdt0;
+		led0 = &onboard_led;
+	};
+
+	leds {
+		compatible = "gpio-leds"; 
+		onboard_led: led_0 {
+				gpios = <&gpio0 2 GPIO_ACTIVE_LOW>;
+		};
+    };
+```
+
+```bash
+west build -p always -b esp32s3_devkitc/esp32s3/procpu samples\basic\blinky
+```
+
+
+```bash
+ west build -p always -b esp32s3_devkitc/esp32s3/procpu .\samples\hello_world
+```
+

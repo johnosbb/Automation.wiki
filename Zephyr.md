@@ -46,4 +46,26 @@ west update
 
 Now go and make some tea!
 
+We now need to export a Zephyr CMake Package to allow us build the boilerplate code.
 
+```bash
+west zephyr-export
+```
+
+Install additional Python dependencies
+
+```bash
+west packages pip --install
+```
+
+Time for more tea!
+
+
+## Install the Zephyr SDK
+
+```bash
+cd zephyr
+# we should now be in D:\ESP32Zephyr\zephyrproject\zephyr
+west sdk install
+
+```

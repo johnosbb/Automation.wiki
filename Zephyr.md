@@ -80,26 +80,45 @@ west blobs fetch hal_espressif
 
 ### Building Blinky
 
-To build Blinky for the ESP32-s3 Devkit C you will need to modify the device tree to add a definition for the onboard led
+To build Blinky for the ESP32-s3 Devkit C you will need to modify the device tree to add an overlay for the device tree that defines the onboard led
+
+Create a file: esp32s3_devkitc_procpu.overlay in the boards directory. D:\ESP32Zephyr\zephyrproject\zephyr\boards with the content below. Zephyr will automatically apply the overlay that matches the qualified board name.
 
 ```bash
-	aliases {
-		i2c-0 = &i2c0;
-		watchdog0 = &wdt0;
-		led0 = &onboard_led;
-	};
-
-	leds {
-		compatible = "gpio-leds"; 
-		onboard_led: led_0 {
-				gpios = <&gpio0 2 GPIO_ACTIVE_LOW>;
-		};
+/ {
+    aliases {
+        i2c-0 = &i2c0;
+        watchdog0 = &wdt0;
+        led0 = &onboard_led;
     };
+
+    leds {
+        compatible = "gpio-leds";
+
+        onboard_led: led_0 {
+            gpios = <&gpio0 2 GPIO_ACTIVE_LOW>;
+            label = "Onboard LED";
+        };
+    };
+};
+
 ```
+
+
+A few quick rules of thumb when creating overlays:
+
+* Use / { ... } when you add or modify things that live under the root (e.g. aliases, chosen, new top-level nodes like leds).
+* Use &some_label { ... } when you want to modify an existing labeled node (e.g. &gpio0, &i2c0).
+* We can have both in the same overlay (as we did): / { aliases { ... }; leds { ... }; }; plus references like gpios = <&gpio0 2 ...>;.
+* Without the / { ... } wrapper, the overlay wouldn’t know where to place aliases (and it would fail to parse or end up in the wrong scope).
+
+We can then build
 
 ```bash
 west build -p always -b esp32s3_devkitc/esp32s3/procpu samples\basic\blinky
 ```
+
+Or for a simpler example:
 
 
 ```bash

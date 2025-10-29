@@ -43,3 +43,7 @@ west init zephyrproject
 cd zephyrproject
 west update
 ```
+
+Now go and make some tea!
+
+

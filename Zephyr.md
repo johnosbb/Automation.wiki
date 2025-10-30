@@ -125,3 +125,40 @@ Or for a simpler example:
  west build -p always -b esp32s3_devkitc/esp32s3/procpu .\samples\hello_world
 ```
 
+But, continuing with blinky for now, lets flash our new image.
+
+### Flashing Blinky
+
+Connect the esp32 to your development machine using a USB cable and then confirm the associated Com port in Device Manager.
+
+<img width="379" height="57" alt="image" src="https://github.com/user-attachments/assets/63eba046-9aa2-4fc7-8d49-01a91f3c8d03" />
+
+
+To flash the newly built image we can use. ```west flash```. It will search for connected devices and automatically copy the image to the board.
+
+
+```bash
+(.venv) PS D:\ESP32Zephyr\zephyrproject\zephyr>
+-- west flash: rebuilding
+ninja: no work to do.
+-- west flash: using runner esp32
+-- runners.esp32: reset after flashing requested
+-- runners.esp32: Flashing esp32 chip on None (921600bps)
+esptool v5.1.0
+Connected to ESP32-S3 on COM11:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                d8:3b:da:a4:c5:7c
+
+Stub flasher running.
+Changing baud rate to 921600...
+Changed.
+
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00021fff...
+Wrote 147456 bytes at 0x00000000 in 1.9 seconds (616.7 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+```

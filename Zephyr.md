@@ -164,13 +164,10 @@ Hard resetting via RTS pin...
 ```
 
 
-### Building led_strip
+### Building our own Application
 
-This time we will specify a build directory "build-ledstrip"
+The easiest way to get started with the example-application repository within an existing Zephyr workspace is to build a Workspace Application.
+
 ```bash
-west build --pristine=always `
-  -b esp32s3_devkitc/esp32s3/procpu `
-  -s samples\drivers\led\led_strip `
-  -d build-ledstrip `
-  -- "-DDTC_OVERLAY_FILE=D:/ESP32Zephyr/zephyrproject/my_overlays/esp32s3_devkitc_procpu.overlay"
+ git clone https://github.com/zephyrproject-rtos/example-application esp32s3_demo
 ```

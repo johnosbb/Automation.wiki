@@ -162,3 +162,15 @@ Hash of data verified.
 
 Hard resetting via RTS pin...
 ```
+
+
+### Building led_strip
+
+This time we will specify a build directory "build-ledstrip"
+```bash
+west build --pristine=always `
+  -b esp32s3_devkitc/esp32s3/procpu `
+  -s samples\drivers\led\led_strip `
+  -d build-ledstrip `
+  -- "-DDTC_OVERLAY_FILE=D:/ESP32Zephyr/zephyrproject/my_overlays/esp32s3_devkitc_procpu.overlay"
+```

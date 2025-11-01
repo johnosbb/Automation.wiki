@@ -314,8 +314,6 @@ Use "monitor" to view the serial output. Use "Ctrl + [" to exit.
 west espressif monitor 
 ```
 
-
-
 ### Also Noteworthy
 
   - esp32s3_demo/sample.yaml:1 — Twister/CI metadata for building/testing the sample; defines variants and an optional

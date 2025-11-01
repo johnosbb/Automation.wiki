@@ -7,9 +7,12 @@
 - [Zephyr Using NXP MCUXpresso Extension for VSCode](https://www.youtube.com/watch?v=-RHmk5il8iI)
 - [Zephyr Device Trees](https://www.youtube.com/watch?v=Rk8p3OyW5A8)
 - [Introduction to Zephyr Part 1: Getting Started - Installation and Blink | DigiKey](https://www.youtube.com/watch?v=mTJ_vKlMS_4&list=PLEBQazB0HUyTmK2zdwhaf8bLwuEaDH-52)
+- [Zephyr esp32s3_devkitc](https://docs.zephyrproject.org/latest/boards/espressif/esp32s3_devkitc/doc/index.html)
 
 
-## Getting started
+## Zephyr ESP32-S3
+
+### Getting started
 
 Create a virtual environment in your chosen directory
 
@@ -61,7 +64,7 @@ west packages pip --install
 Time for more tea!
 
 
-## Install the Zephyr SDK
+### Install the Zephyr SDK
 
 ```bash
 cd zephyr
@@ -69,7 +72,7 @@ cd zephyr
 west sdk install
 ```
 
-## Build for the ESP32-S3-DevKitC-1
+### Build for the ESP32-S3-DevKitC-1
 
 
 Obtain all esp32 blobs:
@@ -78,7 +81,7 @@ Obtain all esp32 blobs:
 west blobs fetch hal_espressif
 ```
 
-### Building Blinky
+#### Building Blinky
 
 To build Blinky for the ESP32-s3 Devkit C you will need to modify the device tree to add an overlay for the device tree that defines the onboard led
 
@@ -127,7 +130,7 @@ Or for a simpler example:
 
 But, continuing with blinky for now, lets flash our new image.
 
-### Flashing Blinky
+#### Flashing Blinky
 
 Connect the esp32 to your development machine using a USB cable and then confirm the associated Com port in Device Manager.
 
@@ -164,7 +167,7 @@ Hard resetting via RTS pin...
 ```
 
 
-### Building our own Application
+#### Building our own Application
 
 The easiest way to get started with the example-application repository within an existing Zephyr workspace is to build a Workspace Application.
 
@@ -314,7 +317,7 @@ Use "monitor" to view the serial output. Use "Ctrl + [" to exit.
 west espressif monitor 
 ```
 
-### Also Noteworthy
+#### Also Noteworthy
 
   - esp32s3_demo/sample.yaml:1 — Twister/CI metadata for building/testing the sample; defines variants and an optional
     debug build overlay.
@@ -325,8 +328,9 @@ west espressif monitor
   - esp32s3_demo/zephyr/module.yml:1 — Module descriptor for this repo context when used as a Zephyr module. Points
     board_root/dts_root to the repo so custom boards/bindings are discoverable and registers a custom runner script.
 
-### The relationship between prj.conf and kconfig
+#### The relationship between prj.conf and kconfig
 
 When you run west build, CMake runs the Zephyr Kconfig system (same as Linux’s menuconfig). Zephyr reads aAll upstream Kconfig files from the kernel, subsystems, and drivers. The app’s own Kconfig (if present) and the app’s prj.conf and then merges everything into a single generated configuration:
 ```build/zephyr/.config```. That file is the final resolved configuration used to compile the app. During the build, Zephyr generates: ```build/zephyr/include/generated/autoconf.h```
 
+Note: only Kconfig files can define new symbols. 

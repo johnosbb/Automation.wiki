@@ -172,29 +172,17 @@ The easiest way to get started with the example-application repository within an
  git clone https://github.com/zephyrproject-rtos/example-application esp32s3_demo
 ```
 
-Add an application-local zephyr/module.yml under esp32s3_demo to register this repository as a module during the build, so Kconfig sees BLINK and CMake pulls in drivers and includes.
 
-• What happened
-
-  - The error means CONFIG_BLINK=y in esp32s3_demo/prj.conf:7 refers to symbol BLINK that Kconfig didn’t know about yet.
-    That symbol is defined in this repo’s module Kconfig (drivers/blink/Kconfig, pulled in by the repo root Kconfig),
-    but it wasn’t being included in your build.
-
-  Why it occurred
-
-  - You’re building the workspace application from esp32s3_demo, but Zephyr didn’t register the repository root as a
-    module for this build. Without the module, Kconfig can’t see BLINK and CMake won’t add the driver sources or include
-    paths.
-
-  Fix applied
-
-  - Added esp32s3_demo/zephyr/module.yml that points to the repository-level Kconfig and CMakeLists.txt:
-      - esp32s3_demo/zephyr/module.yml:1
-      - This makes the application act as a Zephyr module during the build, so BLINK (and other module options) are
-        defined and drivers are compiled.
 
 Build the application
 
 ```bash
-D:\ESP32Zephyr\zephyrproject\applications> west build -b esp32s3_devkitc/esp32s3/procpu esp32s3_demo
+Remove-Item -Recurse -Force build\esp32s3_demo -ErrorAction SilentlyContinue
+
+west build -p always `
+  -b esp32s3_devkitc/esp32s3/procpu `
+  -d build\esp32s3_demo `
+  esp32s3_demo `
+  -- `
+  "-DDTC_OVERLAY_FILE=boards/esp32s3_devkitc.overlay"
 ```

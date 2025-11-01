@@ -324,3 +324,9 @@ west espressif monitor
     during the build.
   - esp32s3_demo/zephyr/module.yml:1 — Module descriptor for this repo context when used as a Zephyr module. Points
     board_root/dts_root to the repo so custom boards/bindings are discoverable and registers a custom runner script.
+
+### The relationship between prj.conf and kconfig
+
+When you run west build, CMake runs the Zephyr Kconfig system (same as Linux’s menuconfig). Zephyr reads aAll upstream Kconfig files from the kernel, subsystems, and drivers. The app’s own Kconfig (if present) and the app’s prj.conf and then merges everything into a single generated configuration:
+```build/zephyr/.config```. That file is the final resolved configuration used to compile the app. During the build, Zephyr generates: ```build/zephyr/include/generated/autoconf.h```
+

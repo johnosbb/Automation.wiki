@@ -172,9 +172,101 @@ The easiest way to get started with the example-application repository within an
  git clone https://github.com/zephyrproject-rtos/example-application esp32s3_demo
 ```
 
+I renamed the provided sample structure as follows:
+
+```bash
+D:\ESP32Zephyr\zephyrproject\applications\
+└── esp32s3_demo/
+    ├── src/main.c
+    ├── prj.conf
+    ├── CMakeLists.txt
+    └── boards/esp32s3_devkitc.overlay
+```
+
+CMakeLists.txt
+
+```make
+cmake_minimum_required(VERSION 3.13.1)
+set(BOARD esp32s3)
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(app LANGUAGES C)
+target_sources(app PRIVATE src/main.c)
+```
+
+prj.conf
+
+```
+# esp32s3_demo/prj.conf
+CONFIG_BLINK=y
+CONFIG_GPIO=y
+CONFIG_LOG=y
+CONFIG_LOG_DEFAULT_LEVEL=3
+CONFIG_MAIN_STACK_SIZE=4096
+
+```
+
+src/main.c
+
+```c
+/*
+ * Minimal LED blinker for ESP32-S3 with Zephyr
+ */
+#include <zephyr/kernel.h>
+#include <zephyr/drivers/gpio.h>
+#include <zephyr/sys/printk.h>
+
+#if !DT_NODE_HAS_STATUS(DT_ALIAS(led0), okay)
+#error "No alias 'led0' in devicetree. Add a board overlay to define it."
+#endif
+
+static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(DT_ALIAS(led0), gpios);
+
+int main(void)
+{
+    int ret;
+
+    if (!device_is_ready(led.port)) {
+        printk("LED device not ready\n");
+        return 0;
+    }
+
+    ret = gpio_pin_configure_dt(&led, GPIO_OUTPUT_INACTIVE);
+    if (ret) {
+        printk("gpio_pin_configure_dt failed: %d\n", ret);
+        return 0;
+    }
+
+    while (1) {
+        gpio_pin_toggle_dt(&led);
+        k_sleep(K_MSEC(500));
+    }
+}
+
+```
+
+Device tree overlay file
+
+boards/esp32s3_devkitc.overlay
 
 
-Build the application
+```
+/ {
+    aliases {
+        led0 = &onboard_led;
+    };
+
+    leds {
+        compatible = "gpio-leds";
+
+        onboard_led: led_0 {
+            gpios = <&gpio0 2 GPIO_ACTIVE_LOW>;
+            label = "Onboard LED";
+        };
+    };
+};
+```
+
+Build the application (Note: we will be running our commands from D:\ESP32Zephyr\zephyrproject\applications>)
 
 ```bash
 Remove-Item -Recurse -Force build\esp32s3_demo -ErrorAction SilentlyContinue
@@ -186,3 +278,21 @@ west build -p always `
   -- `
   "-DDTC_OVERLAY_FILE=boards/esp32s3_devkitc.overlay"
 ```
+
+Use "monitor" to view the serial output. Use "Ctrl + [" to exit.
+
+```bash
+west espressif monitor 
+```
+
+zephyr -> module.yaml
+build:
+  # Use the repository-level Kconfig and CMake so module options and sources are included
+  kconfig: ../Kconfig
+  cmake: ..
+  settings:
+    # Ensure custom boards and DTS/bindings at repo root are discovered
+    board_root: ..
+    dts_root: ..
+runners:
+  - file: ../../scripts/example_runner.py

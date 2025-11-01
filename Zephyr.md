@@ -192,7 +192,7 @@ project(app LANGUAGES C)
 target_sources(app PRIVATE src/main.c)
 ```
 
-esp32s3_demo/prj.conf:1 — Default Kconfig for this app. Enables GPIO, logging, blink feature, and sets main stack size.
+esp32s3_demo/prj.conf: The Default Kconfig for this app. Enables GPIO, logging, blink feature, and sets main stack size.
 
 ```
 # esp32s3_demo/prj.conf

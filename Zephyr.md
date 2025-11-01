@@ -266,6 +266,37 @@ boards/esp32s3_devkitc.overlay
 };
 ```
 
+
+KConfig
+
+```
+
+# Copyright (c) 2021 Nordic Semiconductor ASA
+# SPDX-License-Identifier: Apache-2.0
+#
+# This file is the application Kconfig entry point. All application Kconfig
+# options can be defined here or included via other application Kconfig files.
+# You can browse these options using the west targets menuconfig (terminal) or
+# guiconfig (GUI).
+
+menu "Zephyr"
+source "Kconfig.zephyr"
+endmenu
+
+module = APP
+module-str = APP
+source "subsys/logging/Kconfig.template.log_config"
+
+
+# New: application-specific options
+menu "Application options"
+config BLINK
+    bool "Enable blink logic"
+    default y
+    help
+      Enable the LED blink loop in the application.
+endmenu
+```
 Build the application (Note: we will be running our commands from D:\ESP32Zephyr\zephyrproject\applications>)
 
 ```bash

@@ -183,17 +183,16 @@ D:\ESP32Zephyr\zephyrproject\applications\
     └── boards/esp32s3_devkitc.overlay
 ```
 
-CMakeLists.txt
+esp32s3_demo/CMakeLists.txt: The Build recipe. Finds Zephyr, defines project(app) and adds src/main.c. The Board type is normally selected via west build -b, and not hardcoded into the CMakeLists.txt file..
 
 ```make
 cmake_minimum_required(VERSION 3.13.1)
-set(BOARD esp32s3)
 find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 project(app LANGUAGES C)
 target_sources(app PRIVATE src/main.c)
 ```
 
-prj.conf
+esp32s3_demo/prj.conf:1 — Default Kconfig for this app. Enables GPIO, logging, blink feature, and sets main stack size.
 
 ```
 # esp32s3_demo/prj.conf
@@ -205,7 +204,7 @@ CONFIG_MAIN_STACK_SIZE=4096
 
 ```
 
-src/main.c
+esp32s3_demo/src/main.c: This is the App entry. Minimal LED blinker using DT_ALIAS(led0); toggles the pin via gpio_dt_spec.
 
 ```c
 /*
@@ -244,9 +243,7 @@ int main(void)
 
 ```
 
-Device tree overlay file
-
-boards/esp32s3_devkitc.overlay
+esp32s3_demo/boards/esp32s3_devkitc.overlay: The Devicetree overlay for ESP32-S3 DevKitC. Adds a gpio-leds node and aliases { led0 = &onboard_led; }, wiring the LED used by the app.
 
 
 ```
@@ -267,7 +264,8 @@ boards/esp32s3_devkitc.overlay
 ```
 
 
-KConfig
+esp32s3_demo/Kconfig. This is the App’s Kconfig entry point. Pulls in Kconfig.zephyr, sets up logging template, and defines
+    CONFIG_BLINK under “Application options”.
 
 ```
 
@@ -316,3 +314,15 @@ Use "monitor" to view the serial output. Use "Ctrl + [" to exit.
 west espressif monitor 
 ```
 
+
+
+### Also Noteworthy
+
+  - esp32s3_demo/sample.yaml:1 — Twister/CI metadata for building/testing the sample; defines variants and an optional
+    debug build overlay.
+  - esp32s3_demo/debug.conf:1 — Kconfig overlay to enable debug-friendly options (e.g., CONFIG_DEBUG_OPTIMIZATIONS and
+    verbose app logging). Use via -DOVERLAY_CONFIG=debug.conf.
+  - esp32s3_demo/VERSION:1 — Application version file (major/minor/patch). Used to set project/app version metadata
+    during the build.
+  - esp32s3_demo/zephyr/module.yml:1 — Module descriptor for this repo context when used as a Zephyr module. Points
+    board_root/dts_root to the repo so custom boards/bindings are discoverable and registers a custom runner script.

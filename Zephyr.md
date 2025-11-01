@@ -285,14 +285,3 @@ Use "monitor" to view the serial output. Use "Ctrl + [" to exit.
 west espressif monitor 
 ```
 
-zephyr -> module.yaml
-build:
-  # Use the repository-level Kconfig and CMake so module options and sources are included
-  kconfig: ../Kconfig
-  cmake: ..
-  settings:
-    # Ensure custom boards and DTS/bindings at repo root are discovered
-    board_root: ..
-    dts_root: ..
-runners:
-  - file: ../../scripts/example_runner.py

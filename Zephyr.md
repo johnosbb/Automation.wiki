@@ -8,6 +8,7 @@
 - [Zephyr Device Trees](https://www.youtube.com/watch?v=Rk8p3OyW5A8)
 - [Introduction to Zephyr Part 1: Getting Started - Installation and Blink | DigiKey](https://www.youtube.com/watch?v=mTJ_vKlMS_4&list=PLEBQazB0HUyTmK2zdwhaf8bLwuEaDH-52)
 - [Zephyr esp32s3_devkitc](https://docs.zephyrproject.org/latest/boards/espressif/esp32s3_devkitc/doc/index.html)
+- [Zephyr esp32s3_devkitc - schematic](https://dl.espressif.com/dl/schematics/SCH_ESP32-S3-DevKitC-1_V1.1_20220413.pdf)
 
 
 ## Zephyr ESP32-S3

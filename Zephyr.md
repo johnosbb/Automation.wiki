@@ -84,7 +84,7 @@ west blobs fetch hal_espressif
 
 #### Building Blinky
 
-To build Blinky for the ESP32-s3 Devkit C you will need to modify the device tree to add an overlay for the device tree that defines the onboard led
+To build Blinky for the ESP32-s3 Devkit C you will need to modify the device tree to add an overlay for the device tree that defines the onboard led. The ESP32-S3 actually features an RDG led and not a standard onboard led like other Arduino style devices, so for this example we will drive an led on GPIO pin 8.
 
 Create a file: esp32s3_devkitc_procpu.overlay in the boards directory. D:\ESP32Zephyr\zephyrproject\zephyr\boards with the content below. Zephyr will automatically apply the overlay that matches the qualified board name.
 
@@ -100,8 +100,8 @@ Create a file: esp32s3_devkitc_procpu.overlay in the boards directory. D:\ESP32Z
         compatible = "gpio-leds";
 
         onboard_led: led_0 {
-            gpios = <&gpio0 2 GPIO_ACTIVE_LOW>;
-            label = "Onboard LED";
+            gpios = <&gpio0 8 GPIO_ACTIVE_LOW>;
+            label = "GPIO LED";
         };
     };
 };
@@ -113,7 +113,7 @@ A few quick rules of thumb when creating overlays:
 
 * Use / { ... } when you add or modify things that live under the root (e.g. aliases, chosen, new top-level nodes like leds).
 * Use &some_label { ... } when you want to modify an existing labeled node (e.g. &gpio0, &i2c0).
-* We can have both in the same overlay (as we did): / { aliases { ... }; leds { ... }; }; plus references like gpios = <&gpio0 2 ...>;.
+* We can have both in the same overlay (as we did): / { aliases { ... }; leds { ... }; }; plus references like gpios = <&gpio0 8 ...>;.
 * Without the / { ... } wrapper, the overlay wouldn’t know where to place aliases (and it would fail to parse or end up in the wrong scope).
 
 We can then build
@@ -212,38 +212,54 @@ esp32s3_demo/src/main.c: This is the App entry. Minimal LED blinker using DT_ALI
 
 ```c
 /*
- * Minimal LED blinker for ESP32-S3 with Zephyr
+ * Copyright (c) 2025 John O'Sullivan
+ *
+ * SPDX-License-Identifier: Apache-2.0
  */
+
+#include <stdio.h>
 #include <zephyr/kernel.h>
 #include <zephyr/drivers/gpio.h>
-#include <zephyr/sys/printk.h>
 
-#if !DT_NODE_HAS_STATUS(DT_ALIAS(led0), okay)
-#error "No alias 'led0' in devicetree. Add a board overlay to define it."
-#endif
+/* 1000 msec = 1 sec */
+#define SLEEP_TIME_MS   2000
 
-static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(DT_ALIAS(led0), gpios);
+/* The devicetree node identifier for the "led0" alias. */
+#define LED0_NODE DT_ALIAS(led0)
+
+/*
+ * A build error on this line means your board is unsupported.
+ * See the sample documentation for information on how to fix this.
+ */
+static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(LED0_NODE, gpios);
 
 int main(void)
 {
-    int ret;
+	int ret;
+	bool led_state = true;
 
-    if (!device_is_ready(led.port)) {
-        printk("LED device not ready\n");
-        return 0;
-    }
+	if (!gpio_is_ready_dt(&led)) {
+		return 0;
+	}
 
-    ret = gpio_pin_configure_dt(&led, GPIO_OUTPUT_INACTIVE);
-    if (ret) {
-        printk("gpio_pin_configure_dt failed: %d\n", ret);
-        return 0;
-    }
+	ret = gpio_pin_configure_dt(&led, GPIO_OUTPUT_ACTIVE);
+	if (ret < 0) {
+		return 0;
+	}
 
-    while (1) {
-        gpio_pin_toggle_dt(&led);
-        k_sleep(K_MSEC(500));
-    }
+	while (1) {
+		ret = gpio_pin_toggle_dt(&led);
+		if (ret < 0) {
+			return 0;
+		}
+
+		led_state = !led_state;
+		printf("LED state: %s\n", led_state ? "ON" : "OFF");
+		k_msleep(SLEEP_TIME_MS);
+	}
+	return 0;
 }
+
 
 ```
 
@@ -260,11 +276,12 @@ esp32s3_demo/boards/esp32s3_devkitc.overlay: The Devicetree overlay for ESP32-S3
         compatible = "gpio-leds";
 
         onboard_led: led_0 {
-            gpios = <&gpio0 2 GPIO_ACTIVE_LOW>;
-            label = "Onboard LED";
+            gpios = <&gpio0 8 GPIO_ACTIVE_HIGH>;
+            label = "GPIO-8 LED";
         };
     };
 };
+
 ```
 
 

@@ -86,6 +86,9 @@ west blobs fetch hal_espressif
 
 To build Blinky for the ESP32-s3 Devkit C you will need to modify the device tree to add an overlay for the device tree that defines the onboard led. The ESP32-S3 actually features an RDG led and not a standard onboard led like other Arduino style devices, so for this example we will drive an led on GPIO pin 8.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7ae6efd3-b436-4aac-89d5-bb21ec36e87f" />
+
+
 Create a file: esp32s3_devkitc_procpu.overlay in the boards directory. D:\ESP32Zephyr\zephyrproject\zephyr\boards with the content below. Zephyr will automatically apply the overlay that matches the qualified board name.
 
 ```bash
@@ -122,7 +125,7 @@ We can then build
 west build -p always -b esp32s3_devkitc/esp32s3/procpu samples\basic\blinky
 ```
 
-Or for a simpler example:
+Or for a simpler example you could try:
 
 
 ```bash

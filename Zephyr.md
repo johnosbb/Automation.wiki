@@ -380,5 +380,6 @@ After install we should see a new serial port under com ports and under Universa
 
 <img width="749" height="447" alt="image" src="https://github.com/user-attachments/assets/fc4b5ed3-fcf4-48fb-8f7a-552ccb39acb4" />
 
+<img width="746" height="110" alt="image" src="https://github.com/user-attachments/assets/8d844d94-7498-47e7-8041-a530c0ff0cf0" />
 
 

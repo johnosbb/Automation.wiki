@@ -355,3 +355,8 @@ When you run west build, CMake runs the Zephyr Kconfig system (same as Linux’s
 ```build/zephyr/.config```. That file is the final resolved configuration used to compile the app. During the build, Zephyr generates: ```build/zephyr/include/generated/autoconf.h```
 
 Note: only Kconfig files can define new symbols. 
+
+
+## Installing OpenOCD
+
+ - [OpenOCD Binaries](https://github.com/xpack-dev-tools/openocd-xpack/releases)

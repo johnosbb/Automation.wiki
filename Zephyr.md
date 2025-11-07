@@ -360,3 +360,25 @@ Note: only Kconfig files can define new symbols.
 ## Installing OpenOCD
 
  - [OpenOCD Binaries](https://github.com/xpack-dev-tools/openocd-xpack/releases)
+
+Copy the unzipped folder to Program Files
+
+```bash
+C:\Program Files\xpack-openocd-0.12.0-7
+```
+Add this to our path
+
+<img width="408" height="462" alt="image" src="https://github.com/user-attachments/assets/b9c3a2cf-dc15-425f-a6e4-491f321d00f2" />
+
+Go to [zadig](https://zadig.akeo.ie/)
+
+Select the option for USB JTAG/serial debug uint (interface 2) - you will need to downgrade to WinUSB V6.1.xxxxx
+
+<img width="568" height="251" alt="image" src="https://github.com/user-attachments/assets/6d3899e2-9461-4ba1-9131-fce91136f1df" />
+
+After install we should see a new serial port under com ports and under Universal Serial Bus Devices we should see a JTAG option.
+
+<img width="749" height="447" alt="image" src="https://github.com/user-attachments/assets/fc4b5ed3-fcf4-48fb-8f7a-552ccb39acb4" />
+
+
+

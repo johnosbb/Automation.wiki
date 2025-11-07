@@ -380,6 +380,44 @@ After install we should see a new serial port under com ports and under Universa
 
 <img width="749" height="447" alt="image" src="https://github.com/user-attachments/assets/fc4b5ed3-fcf4-48fb-8f7a-552ccb39acb4" />
 
+Check that we have no errors
+
 <img width="746" height="110" alt="image" src="https://github.com/user-attachments/assets/8d844d94-7498-47e7-8041-a530c0ff0cf0" />
+
+Then try and run the service (if you get a port conflict then change the port)
+
+```bash
+openocd -f board/esp32s3-builtin.cfg -c "tcl port 6667"
+```
+
+You should see
+
+```bash
+xPack Open On-Chip Debugger 0.12.0+dev-02228-ge5888bda3-dirty (2025-10-04-22:44)
+Licensed under GNU GPL v2
+For bug reports, read
+        http://openocd.org/doc/doxygen/bugs.html
+Info : esp_usb_jtag: VID set to 0x303a and PID to 0x1001
+Info : esp_usb_jtag: capabilities descriptor set to 0x2000
+Info : [esp32s3.cpu0] Hardware thread awareness created
+Info : [esp32s3.cpu1] Hardware thread awareness created
+force hard breakpoints
+adapter speed: 40000 kHz
+Info : Listening on port 6667 for tcl connections
+Info : Listening on port 4444 for telnet connections
+Info : esp_usb_jtag: Device found. Base speed 40000KHz, div range 1 to 255
+Info : clock speed 40000 kHz
+Warn : DEPRECATED: auto-selecting transport "jtag". Use 'transport select jtag' to suppress this message.
+Info : JTAG tap: esp32s3.cpu0 tap/device found: 0x120034e5 (mfg: 0x272 (Tensilica), part: 0x2003, ver: 0x1)
+Info : JTAG tap: esp32s3.cpu1 tap/device found: 0x120034e5 (mfg: 0x272 (Tensilica), part: 0x2003, ver: 0x1)
+Info : [esp32s3.cpu0] Examination succeed
+Info : [esp32s3.cpu1] Examination succeed
+Info : [esp32s3.cpu0] starting gdb server on 3333
+Info : Listening on port 3333 for gdb connections
+Info : [esp32s3.cpu0] Debug controller was reset.
+Info : [esp32s3.cpu0] Core was reset.
+Info : [esp32s3.cpu1] Debug controller was reset.
+Info : [esp32s3.cpu1] Core was reset.
+```
 
 

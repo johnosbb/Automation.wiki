@@ -424,5 +424,14 @@ Info : [esp32s3.cpu1] Core was reset.
 I had installed my SDK here
 
 ```bash
+west sdk install
+```
+or
+
+Download zephyr-sdk-0.17.4-x86_64-windows.exe or similar,
+
+
+
+```bash
 c:/users/johno/zephyr-sdk-0.17.4/xtensa-espressif_esp32s3_zephyr-elf
 ```

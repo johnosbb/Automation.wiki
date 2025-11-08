@@ -432,3 +432,53 @@ My gdb is located here
 ```bash
 c:/users/johno/zephyr-sdk-0.17.4/xtensa-espressif_esp32s3_zephyr-elf/bin/xtensa-espressif_esp32s3_zephyr-elf-gdb.exe
 ```
+
+We can invoke with
+
+```bash
+c:/users/johno/zephyr-sdk-0.17.4/xtensa-espressif_esp32s3_zephyr-elf/bin/xtensa-espressif_esp32s3_zephyr-elf-gdb.exe .\build\esp32s3_demo_advanced\zephyr\zephyr.elf
+```
+
+Then in the gdb console
+
+```bash
+target extended-remote localhost:3333
+```
+
+We should see something like
+
+
+```bash
+(gdb) target extended-remote localhost:3333
+Remote debugging using localhost:3333
+warning: multi-threaded target stopped without sending a thread-id, using first non-exited thread
+0x40376f28 in arch_cpu_idle () at D:/ESP32Zephyr/zephyrproject/zephyr/arch/xtensa/core/cpu_idle.c:14
+14      }
+```
+
+And in the OCD console
+
+```bash
+
+Info : accepting 'gdb' connection on tcp/3333
+Info : Set GDB target to 'esp32s3.cpu0'
+Info : New GDB Connection: 1, Target esp32s3.cpu0, state: halted
+```
+
+We can monitor serial output and debug with just a single cable. The cable should be plugged into the JTAG port and we can than adjust our device tree overlay to direct serial output to USB Serial/JTAG by adding the section below:
+
+```dts
+/ {
+    chosen {
+        zephyr,console = &usb_serial;
+        zephyr,shell-uart = &usb_serial;
+    };
+};
+
+&usb_serial {
+    status = "okay";
+};
+
+```
+
+

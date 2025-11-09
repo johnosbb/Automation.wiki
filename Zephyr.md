@@ -532,7 +532,18 @@ es with ',': TimeMS,Temperature,Humidity
 
 ```
 
+### Edge Impulse Dashboard
+
+## Options for a Captured Sample
+
 <img width="665" height="576" alt="image" src="https://github.com/user-attachments/assets/7373d58f-becd-4315-bfd2-a474d1b2ae14" />
 
+
+### Capturing Samples
+
 <img width="671" height="475" alt="image" src="https://github.com/user-attachments/assets/b7b16127-b159-4283-931d-17b1c0830458" />
+
+Graphical view of data
+
+<img width="671" height="401" alt="image" src="https://github.com/user-attachments/assets/1ce237f4-6525-4ee7-988f-9ecc03f53516" />
 

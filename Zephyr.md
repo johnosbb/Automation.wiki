@@ -531,3 +531,8 @@ es with ',': TimeMS,Temperature,Humidity
 [WS ] Go to https://studio.edgeimpulse.com/studio/821779/acquisition/training to build your machine learning model!
 
 ```
+
+<img width="665" height="576" alt="image" src="https://github.com/user-attachments/assets/7373d58f-becd-4315-bfd2-a474d1b2ae14" />
+
+<img width="671" height="475" alt="image" src="https://github.com/user-attachments/assets/b7b16127-b159-4283-931d-17b1c0830458" />
+

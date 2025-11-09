@@ -481,4 +481,53 @@ We can monitor serial output and debug with just a single cable. The cable shoul
 
 ```
 
+## EdgeImpulse
 
+Create a new project on [Edge Impulse](https://studio.edgeimpulse.com/studio/821779).
+
+Install the edge impulse cli
+
+```bash
+npm install -g edge-impulse-cli
+```
+
+https://studio.edgeimpulse.com/studio/821779
+
+Our program should now output
+
+```bash
+9345,19.274814,67.552291
+9454,19.274814,67.523681
+9564,19.264133,67.548477
+9673,19.253452,67.519866
+9782,19.266803,67.502700
+9892,19.266803,67.558013
+10001,19.258793,67.527496
+10111,19.266803,67.542755
+10220,19.250782,67.542755
+```
+
+
+```bash
+PS C:\Users\johno> edge-impulse-data-forwarder
+Edge Impulse data forwarder v1.35.1
+Endpoints:
+    Websocket: wss://remote-mgmt.edgeimpulse.com
+    API:       https://studio.edgeimpulse.com
+    Ingestion: https://ingestion.edgeimpulse.com
+
+[SER] Connecting to COM12
+[SER] Serial is connected (D8::3:B::DA::A:4::C5::7:C)
+[WS ] Connecting to wss://remote-mgmt.edgeimpulse.com
+[WS ] Connected to wss://remote-mgmt.edgeimpulse.com
+
+? To which project do you want to connect this device? (🔍 type to search) 821779
+[SER] Detecting data frequency...
+[SER] Detected data frequency: 10Hz
+? 3 sensor axes detected (example values: [518055,19.477759,67.353927]). What do you want to call them? Separate the nam
+es with ',': TimeMS,Temperature,Humidity
+? What name do you want to give this device? ESP32S3_Monitor
+[WS ] Device "ESP32S3_Monitor" is now connected to project "TempHumidityESP32S3". To connect to another project, run `edge-impulse-data-forwarder --clean`.
+[WS ] Go to https://studio.edgeimpulse.com/studio/821779/acquisition/training to build your machine learning model!
+
+```

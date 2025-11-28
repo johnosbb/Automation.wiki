@@ -481,6 +481,44 @@ We can monitor serial output and debug with just a single cable. The cable shoul
 
 ```
 
+
+## Integrating with VSCode
+
+
+```
+{
+    "configurations": [
+        {
+            "name": "Debug ESP32-S3",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${input:elfPath}",
+            "args": [],
+            "stopAtEntry": true,
+            "cwd":  "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "c:/users/johno/zephyr-sdk-0.17.4/xtensa-espressif_esp32s3_zephyr-elf/bin/xtensa-espressif_esp32s3_zephyr-elf-gdb.exe",
+            "miDebuggerServerAddress": "localhost:3333",
+            "setupCommands": [
+                {
+                    "description": "Pretty print for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ],
+    "inputs": [
+        {
+            "id": "elfPath",
+            "type": "promptString",
+            "description": "Enter the path to the ELF file",
+        }
+    ]
+}
+
+```
+
 ## EdgeImpulse
 
 Create a new project on [Edge Impulse](https://studio.edgeimpulse.com/studio/821779).

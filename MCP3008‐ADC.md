@@ -21,7 +21,16 @@
 
 <img width="484" height="391" alt="image" src="https://github.com/user-attachments/assets/7250709c-5344-4c4a-8469-c0b25fadc7df" />
 
+## Wiring
 
+* MCP3008 VDD -> 3.3V (red)
+* MCP3008 VREF -> 3.3V (red)
+* MCP3008 AGND -> GND (black)
+* MCP3008 CLK -> SCLK (yellow)
+* MCP3008 DOUT -> MISO (purple)
+* MCP3008 DIN -> MOSI (white)
+* MCP3008 CS -> #22 (green)
+* MCP3008 DGND -> GND (black)
 
 ## References
 

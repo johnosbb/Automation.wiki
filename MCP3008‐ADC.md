@@ -32,11 +32,14 @@
 * MCP3008 CS -> #22 (green)
 * MCP3008 DGND -> GND (black)
 
-| **SPI Bus (BMP820 – SPI)** |                                  |              |
+
+| **SPI Bus (BMP820 – SPI)** | 
+| --- | --- | --- |                                |              |
 | SPI SCLK (SCL)                  | SPI clock   - MCP3008 CLK                         | GPIO12       |
 | SPI MOSI (SDA)                  | Master-out, slave-in    MCP3008 DIN -> MOSI             | GPIO11       |
 | SPI MISO (SDO)                  | Master-in, slave-out    MCP3008 DOUT -> MISO             | GPIO13      |
 | SPI CS (CS)                     | Chip select        MCP3008 CS                  | GPIO17     |
+
 
 
 ## References

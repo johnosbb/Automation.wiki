@@ -9,12 +9,13 @@ The ST7735R is a small, low-cost SPI display controller commonly found in color 
 - Military-grade process standards, long-term stable work
 - Provide underlying driver technical support
 
-<img width="318" height="264" alt="image" src="https://github.com/user-attachments/assets/82eaa554-b604-409e-8a10-9fe92f7ba36e" />
+
 
 
 <img width="454" height="483" alt="image" src="https://github.com/user-attachments/assets/864981f8-5860-46e6-bf8c-63091eac3acb" />
 
 <img width="390" height="337" alt="image" src="https://github.com/user-attachments/assets/8fb44fb3-6de1-4548-bf7e-180bbf4fe31d" />
+
 | Name | Parameter |
 |------|-----------|
 | Display Color | 16BIT RGB 65K color |

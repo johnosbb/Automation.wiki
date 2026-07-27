@@ -24,3 +24,4 @@ All three models are equipped with UART communication capabilities, allowing the
 ## Reference
 
 - [LD2410C Human Presence Sensor](https://www.youtube.com/watch?v=HNAYNNVoA9M)
+- [Configurator](https://ld2410.albert.nz/.)

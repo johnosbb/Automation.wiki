@@ -21,6 +21,14 @@ All three models are equipped with UART communication capabilities, allowing the
 - GND – Ground
 - VCC – 5 to 12 VDC
 
+
+Human Presence Sensor Module FMCW 24GHz HLK-LD2410 Heartbeat Detection Sensor Intelligent Millimeter Wave Radar Sensing
+
+<img width="405" height="89" alt="image" src="https://github.com/user-attachments/assets/724c96c0-ff12-4d7d-b1b4-908fe47a8aeb" />
+
+<img width="404" height="271" alt="image" src="https://github.com/user-attachments/assets/fb27570f-9fc3-4f7c-9dab-af32e5e4f806" />
+
+
 ## Reference
 
 - [LD2410C Human Presence Sensor](https://www.youtube.com/watch?v=HNAYNNVoA9M)
